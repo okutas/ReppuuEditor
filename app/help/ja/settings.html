@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>設定のしくみ - 烈風エディタ ヘルプ</title>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="top">
+<nav>
+<span class="product">烈風エディタ ヘルプ</span>
+<a href="index.html">目次</a>
+<a href="search.html">キーワード検索</a>
+<a href="commands.html">コマンド一覧</a>
+</nav>
+</header>
+<main>
+<h1>設定のしくみ</h1>
+<p>設定の画面の使い方と、設定がどこに残るか、設定を何組も使い分ける方法を説明します。</p>
+<!-- generated:begin -->
+<nav class="toc">
+<p>このページの内容</p>
+<ul>
+<li><a href="#dialogs">2 つの設定の画面</a></li>
+<li><a href="#type">タイプ（ファイルの種類）</a></li>
+<li><a href="#type-list">タイプ別設定一覧</a></li>
+<li><a href="#place">設定の置き場所</a></li>
+<li><a href="#file">設定ファイルを直接書き換える</a></li>
+<li><a href="#portable">設定を持ち歩く</a></li>
+<li><a href="#move">設定を別のパソコンに移す</a></li>
+<li><a href="#profile">プロファイル</a></li>
+<li><a href="#history">履歴とお気に入り</a></li>
+</ul>
+</nav>
+<!-- generated:end -->
+
+<h2 id="dialogs">2 つの設定の画面</h2>
+<div class="table">
+<table>
+<thead><tr><th>画面</th><th>決めること</th><th>開き方</th></tr></thead>
+<tbody>
+<tr><td>共通設定</td><td>すべてのファイルに共通のこと</td><td>ツール ▸ 共通設定...（<kbd>Ctrl+6</kbd>）</td></tr>
+<tr><td>タイプ別設定</td><td>ファイルの種類ごとのこと</td><td>ツール ▸ タイプ別設定...（<kbd>Ctrl+5</kbd>）</td></tr>
+</tbody>
+</table>
+</div>
+<ul>
+<li>左の一覧で、ページを切り替えます。左上の「設定を検索」に語を入れると、その語のある項目だけが出ます。</li>
+<li>「OK」を押すと、変えたものがすぐに効きます。「キャンセル」を押すと、何も変わりません。</li>
+<li><kbd>F1</kbd> か「ヘルプ」で、見ているページの説明が開きます。</li>
+</ul>
+
+<h2 id="type">タイプ（ファイルの種類）</h2>
+<p>タイプは、「テキスト」「C/C++」「HTML」「CSV/TSV」のような、ファイルの種類です。ファイルの拡張子で決まり、タブの幅や色分けなどを、タイプごとに変えられます。どれにも当てはまらないファイルは「基本」になります。</p>
+
+<h2 id="type-list">タイプ別設定一覧</h2>
+<p>「ツール ▸ タイプ別設定一覧...」（<kbd>Ctrl+4</kbd>）で、すべてのタイプを見て、足したり消したりできます。</p>
+<div class="table">
+<table>
+<thead><tr><th>ボタン</th><th>働き</th></tr></thead>
+<tbody>
+<tr><td>設定を変更...</td><td>選んだタイプの設定の画面を開きます</td></tr>
+<tr><td>一時的に適用</td><td>今の文書だけを、選んだタイプとして扱います。拡張子の無いファイルに色を付けたいときなどに使います</td></tr>
+<tr><td>追加</td><td>新しいタイプを作ります</td></tr>
+<tr><td>複製</td><td>選んだタイプと同じ設定で、新しいタイプを作ります</td></tr>
+<tr><td>初期化</td><td>はじめからあるタイプを、はじめの設定に戻します</td></tr>
+<tr><td>削除</td><td>選んだタイプを消します。「基本」は消せません</td></tr>
+<tr><td>↑・↓</td><td>順番を変えます。拡張子が重なるときは、上のタイプが選ばれます</td></tr>
+<tr><td>エクスポート...・インポート...</td><td>タイプの設定をファイルに書く、ファイルから読む。色は入りません</td></tr>
+</tbody>
+</table>
+</div>
+<p class="note">「設定を変更...」「一時的に適用」「エクスポート...」のほかは、押すとすぐに保存されます。「キャンセル」で閉じても戻りません。</p>
+<p>下のチェックは、<a href="external.html#association">エクスプローラーから開けるようにする</a>ためのものです。</p>
+
+<h2 id="place">設定の置き場所</h2>
+<p>設定は、普通は <code>%APPDATA%\Reppuu</code> フォルダーに残ります。共通設定の左下の「設定フォルダー &gt;&gt;」から「開く」を選ぶと、エクスプローラーで開けます。</p>
+<div class="table">
+<table>
+<thead><tr><th>ファイル</th><th>中身</th></tr></thead>
+<tbody>
+<tr><td><code>settings.toml</code></td><td>共通設定と、色</td></tr>
+<tr><td><code>types.toml</code></td><td>タイプ別設定と、強調キーワード</td></tr>
+<tr><td><code>keys.toml</code></td><td>キー割り当て</td></tr>
+<tr><td><code>menus.toml</code></td><td>カスタムメニュー</td></tr>
+<tr><td><code>mainmenu.toml</code></td><td>メインメニュー</td></tr>
+<tr><td><code>toolbar.toml</code></td><td>ツールバー</td></tr>
+<tr><td><code>history.toml</code></td><td>最近使ったファイルや、検索した文字などの履歴</td></tr>
+<tr><td><code>profiles.toml</code></td><td>プロファイルの一覧</td></tr>
+</tbody>
+</table>
+</div>
+<p>ファイルは、必要になったときに作られます。変えていないものは、ファイルがありません。</p>
+<p class="note">Microsoft Store から入れたときは、設定は Windows がアプリごとに用意するフォルダーに残ります。場所は、上の「開く」で確かめられます。烈風エディタをアンインストールすると、設定と履歴も消えます。残したいときは、先にこのフォルダーの中身を別の場所にコピーしてください。</p>
+
+<h2 id="file">設定ファイルを直接書き換える</h2>
+<p>共通設定とタイプ別設定の左下の「設定ファイルを開く」で、設定のファイルを文字のまま開けます。それぞれの行に説明が付いています。書き換えて保存すると、すぐに効きます。</p>
+<p>書き方を間違えた行は、はじめの値として扱い、どの行かを知らせます。設定の項目の説明にある「設定ファイルのキー」が、このファイルの中の名前です。<code>view.toolbar</code> は、<code>[view]</code> の下の <code>toolbar</code> のことです。</p>
+
+<h2 id="portable">設定を持ち歩く</h2>
+<p>烈風エディタの実行ファイルと同じフォルダーに <code>settings.toml</code> を置くと、設定も履歴も、すべてそのフォルダーに残ります。USB メモリーに入れて持ち歩くときに使います。中身は空のファイルでかまいません。Microsoft Store から入れたときは使えません。</p>
+
+<h2 id="move">設定を別のパソコンに移す</h2>
+<p>まるごと移すときは、烈風エディタを終えてから、設定のフォルダーの中身を、別のパソコンの同じ場所にコピーします。一部だけを移すときは、次の画面の「エクスポート...」と「インポート...」を使います。</p>
+<div class="table">
+<table>
+<thead><tr><th>移すもの</th><th>画面</th></tr></thead>
+<tbody>
+<tr><td>キー割り当て、カスタムメニュー、メインメニュー、強調キーワード</td><td>共通設定の、それぞれのページ</td></tr>
+<tr><td>色、正規表現キーワード、キーワードヘルプ</td><td>タイプ別設定の、それぞれのページ</td></tr>
+<tr><td>タイプの設定</td><td>タイプ別設定一覧</td></tr>
+<tr><td>ファイルツリー</td><td>ファイルツリーの設定</td></tr>
+</tbody>
+</table>
+</div>
+
+<h2 id="profile">プロファイル</h2>
+<p>「仕事用」「家用」のように、設定を何組も作って使い分けられます。設定と履歴は、プロファイルごとに別になります。</p>
+<ol>
+<li>「ツール ▸ プロファイルマネージャ...」を開き、「新規作成...」で名前を付けます。</li>
+<li>一覧で選んで「起動」を押すと、そのプロファイルで新しい烈風エディタが開きます。はじめは、すべての設定がはじめの値です。</li>
+</ol>
+<ul>
+<li>プロファイルを作ると、次から、起動するときにどれを使うかを選ぶ画面が出ます。いつも同じものを使うときは、選んで「起動時の既定にする」を押すと、画面は出なくなります。</li>
+<li>「削除」は、一覧から外すだけです。設定のフォルダーは残ります。</li>
+<li>起動するときに <code>-PROF=名前</code> を付けて、決めることもできます（<a href="windows.html#command-line">起動するときの指定</a>）。</li>
+</ul>
+
+<h2 id="history">履歴とお気に入り</h2>
+<p>「ツール ▸ 履歴の管理...」で、最近使ったファイルや検索した文字の記録を、見たり消したりできます。</p>
+<ul>
+<li>ファイルとフォルダーは、★ を付けるとお気に入りになり、新しいものに押されて消えることがなくなります。</li>
+<li>「削除」の右のボタンで、まとめて消せます。「存在しない項目...」は、もう無いファイルだけを消します。</li>
+<li>「除外リスト」に書いたファイルとフォルダーは、これから履歴に残りません。<code>C:\temp\*</code> のように <code>*</code> も使えます。</li>
+</ul>
+<p class="note">履歴の管理で消したものは、すぐに消えて、元に戻せません。</p>
+</main>
+</body>
+</html>

@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>共通設定: 強調キーワード - 烈風エディタ ヘルプ</title>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="top">
+<nav>
+<span class="product">烈風エディタ ヘルプ</span>
+<a href="index.html">目次</a>
+<a href="search.html">キーワード検索</a>
+<a href="commands.html">コマンド一覧</a>
+</nav>
+</header>
+<main>
+<h1>共通設定: 強調キーワード</h1>
+<p>決めた語に色を付けるための、語の集まり（セット）を作ります。「ツール ▸ 共通設定...」（<kbd>Ctrl+6</kbd>）の「強調キーワード」で開きます。</p>
+<p>どのファイルの種類でどのセットを使うかは、<a href="type-color.html#keywords">タイプ別設定の「カラー」</a>で選びます。ここでセットを作っただけでは、色は付きません。</p>
+<!-- generated:begin -->
+<nav class="toc">
+<p>このページの内容</p>
+<ul>
+<li><a href="#sets">セット</a></li>
+<li><a href="#words">語</a></li>
+<li><a href="#file">ファイルから読む・ファイルに書く</a></li>
+</ul>
+</nav>
+<!-- generated:end -->
+
+<h2 id="sets">セット</h2>
+<ul>
+<li>「セットを追加...」で、名前を付けて新しいセットを作ります。</li>
+<li>「名前を変更」「セットを削除...」で、選んでいるセットを変えます。はじめからあるセットも変えられます。</li>
+</ul>
+
+<h2 id="words">語</h2>
+<ul>
+<li>「追加...」で語を足します。空白を含む語は使えません。1 つの語は 63 文字までです。</li>
+<li>「編集...」か、語のダブルクリックで直します。「削除」か <kbd>Delete</kbd> で消します。</li>
+<li>「大文字と小文字を区別する」は、選んでいるセットだけの設定です。切のときは、英字の大文字と小文字を同じものとして色を付けます。</li>
+<li>「整理」は、使えない語と重なった語を消して、並べ直します。何語を消したかを知らせます。</li>
+</ul>
+
+<h2 id="file">ファイルから読む・ファイルに書く</h2>
+<ul>
+<li>「インポート...」は、1 行に 1 語ずつ書いたファイルを読んで、今のセットに足します。今ある語は消えません。<code>//</code> で始まる行は読み飛ばします。</li>
+<li>「エクスポート...」は、選んでいるセットの語を、1 行に 1 語ずつファイルに書きます。</li>
+</ul>
+<p>どの変更も、「OK」を押すまでは「キャンセル」で取り消せます。</p>
+</main>
+</body>
+</html>

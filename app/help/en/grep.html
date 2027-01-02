@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Grep and Grep replace - Reppuu Editor Help</title>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="top">
+<nav>
+<span class="product">Reppuu Editor Help</span>
+<a href="index.html">Contents</a>
+<a href="search.html">Search</a>
+<a href="commands.html">Command List</a>
+</nav>
+</header>
+<main>
+<h1>Grep and Grep replace</h1>
+<p>Grep searches all the files in a folder at once. Grep replace changes the text it finds in all of those files.</p>
+<!-- generated:begin -->
+<nav class="toc">
+<p>On this page</p>
+<ul>
+<li><a href="#grep">Search with Grep</a></li>
+<li><a href="#result">Read the results</a></li>
+<li><a href="#files">Specify files and folders</a></li>
+<li><a href="#options">Other options</a></li>
+<li><a href="#replace">Grep replace</a></li>
+</ul>
+</nav>
+<!-- generated:end -->
+
+<h2 id="grep">Search with Grep</h2>
+<ol>
+<li>Choose <b>Search ▸ Grep...</b> (<kbd>Ctrl+G</kbd>) to show the panel.</li>
+<li>Enter the text to find in <b>Find what</b> and the folder to search in <b>Look in</b>. Click <b>...</b> to choose a folder. Click <b>Current Folder</b> to use the folder that contains the current file.</li>
+<li>In <b>Filters</b>, enter the kinds of files to search. For all files, enter <code>*.*</code>.</li>
+<li>Click <b>Find</b>. The results appear in a new window.</li>
+</ol>
+<p>To stop a search, press <kbd>Esc</kbd> in the results window.</p>
+
+<h2 id="result">Read the results</h2>
+<p>By default, each match is shown on one line like this.</p>
+<pre>C:\work\memo.txt(12,5)  [UTF-8]: the text of the line that was found</pre>
+<p>The numbers in parentheses are the line and the column. Double-click the line or press <kbd>Enter</kbd> to open that place in the file. To return to the results, choose <b>Go ▸ Tag jump back</b> (<kbd>Shift+F12</kbd>).</p>
+
+<h2 id="files">Specify files and folders</h2>
+<div class="table">
+<table>
+<thead><tr><th>Box</th><th>What to enter</th><th>Example</th></tr></thead>
+<tbody>
+<tr><td>Look in</td><td>Separate several folders with <code>;</code></td><td><code>C:\work;D:\data</code></td></tr>
+<tr><td>Filters</td><td><code>*</code> stands for any number of characters, and <code>?</code> for one character. Separate several patterns with spaces or <code>;</code></td><td><code>*.txt *.md</code></td></tr>
+<tr><td>Exclude Files</td><td>Files not to search. Separate them with <code>;</code></td><td><code>*.bak;*.log</code></td></tr>
+<tr><td>Exclude Folders</td><td>Names of folders not to look inside. Separate them with <code>;</code></td><td><code>.git;node_modules</code></td></tr>
+</tbody>
+</table>
+</div>
+<ul>
+<li>If you select <b>Regex</b> next to <b>Exclude Files</b>, you can enter a regular expression that is matched against the full path.</li>
+<li>If you leave <b>Find what</b> empty, the contents of the files are not read, and only the paths of the matching files are listed.</li>
+<li>Files that are not text, such as images and programs, are skipped automatically.</li>
+</ul>
+
+<h2 id="options">Other options</h2>
+<div class="table">
+<table>
+<thead><tr><th>Item</th><th>What it does</th></tr></thead>
+<tbody>
+<tr><td>This file only</td><td>Searches only the current file. Unsaved changes are not searched</td></tr>
+<tr><td>Include Subfolders</td><td>Also searches the folders inside the folder</td></tr>
+<tr><td>Current Folder as Default</td><td>The next time you open the panel, <b>Look in</b> is set to the folder that contains the current file</td></tr>
+<tr><td>Encoding</td><td>Normally leave this set to <b>Auto</b>. If Japanese text that should be found is not found, select the encoding of the files</td></tr>
+<tr><td>First Match per File</td><td>Moves on to the next file after finding one match in a file</td></tr>
+<tr><td>Result Output</td><td><b>Matched Line</b> shows the lines that match, <b>Matched Part</b> shows only the matching text, and <b>Unmatched Line</b> shows the lines that do not match</td></tr>
+<tr><td>Output Format</td><td><b>Normal</b> shows one match on each line, <b>Each File</b> groups the matches by file, and <b>Result Only</b> shows only the text. You cannot open files from the results of <b>Result Only</b></td></tr>
+<tr><td>Output Each Folder, Output with Relative Path</td><td>Shows folder names as headings and shortens the paths of the files</td></tr>
+</tbody>
+</table>
+</div>
+
+<h2 id="replace">Grep replace</h2>
+<p><b>Search ▸ Grep replace...</b> replaces text in many files at once.</p>
+<p class="note"><strong>Grep replace cannot be reversed with Undo.</strong> If you select <b>Make Backup</b>, the previous version of each file is kept as <code>original-name.bak</code>. It is a good idea to run Grep first and check what will be replaced.</p>
+<ul>
+<li>You are not asked to confirm. Replacing starts as soon as you click <b>Replace</b>.</li>
+<li>Files that are open in Reppuu Editor with unsaved changes are not changed.</li>
+<li>Files that could not be written, for example because they are read-only, are skipped and listed at the end of the results.</li>
+<li>If you stop partway, the files that have already been changed stay changed.</li>
+</ul>
+</main>
+</body>
+</html>

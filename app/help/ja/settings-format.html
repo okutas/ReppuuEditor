@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>共通設定: 書式 - 烈風エディタ ヘルプ</title>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="top">
+<nav>
+<span class="product">烈風エディタ ヘルプ</span>
+<a href="index.html">目次</a>
+<a href="search.html">キーワード検索</a>
+<a href="commands.html">コマンド一覧</a>
+</nav>
+</header>
+<main>
+<h1>共通設定: 書式</h1>
+<p>「編集 ▸ 挿入」で入れる日付と時刻の形、引用符、アウトラインの見出しの決め方を決めます。「ツール ▸ 共通設定...」（<kbd>Ctrl+6</kbd>）の「書式」で開きます。</p>
+<!-- generated:begin -->
+<nav class="toc">
+<p>このページの内容</p>
+<ul>
+<li><a href="#date-format">日付の書式</a></li>
+<li><a href="#time-format">時刻の書式</a></li>
+<li><a href="#header-numbering">見出し記号</a></li>
+<li><a href="#quote">引用符</a></li>
+<li><a href="#outline">アウトライン</a></li>
+<li><a href="#date-time">日付と時刻の書式</a></li>
+</ul>
+</nav>
+<h2 id="date-format">日付の書式</h2>
+<div class="table">
+<table class="settings">
+<thead><tr><th>項目</th><th>説明</th><th>はじめの値</th><th>設定ファイルのキー</th></tr></thead>
+<tbody>
+<tr><td>日付書式</td><td>「標準」は、Windows の長い日付の形です。「カスタム」は、下の書式で自由に決めます。</td><td>標準</td><td><code>format.date_kind</code></td></tr>
+<tr><td>書式</td><td>「カスタム」のときの、日付の書き方です。下に、今日の日付での例が出ます。</td><td>yyyy'年'M'月'd'日('dddd')'</td><td><code>format.date</code></td></tr>
+</tbody>
+</table>
+</div>
+<h2 id="time-format">時刻の書式</h2>
+<div class="table">
+<table class="settings">
+<thead><tr><th>項目</th><th>説明</th><th>はじめの値</th><th>設定ファイルのキー</th></tr></thead>
+<tbody>
+<tr><td>時刻書式</td><td>「標準」は、Windows の時刻の形です。「カスタム」は、下の書式で自由に決めます。</td><td>標準</td><td><code>format.time_kind</code></td></tr>
+<tr><td>書式</td><td>「カスタム」のときの、時刻の書き方です。下に、今の時刻での例が出ます。</td><td>tthh'時'mm'分'ss'秒'</td><td><code>format.time</code></td></tr>
+</tbody>
+</table>
+</div>
+<h2 id="header-numbering">見出し記号</h2>
+<div class="table">
+<table class="settings">
+<thead><tr><th>項目</th><th>説明</th><th>はじめの値</th><th>設定ファイルのキー</th></tr></thead>
+<tbody>
+<tr><td>アウトラインの見出しの記号</td><td>普通の文章でアウトラインを作るとき、見出しにする行の最初の文字です。並べて書いた文字のどれかで始まる行が見出しになります。</td><td>■□◆◇●○◎▲△▼▽★☆※§【［[</td><td><code>outline.heading_marks</code></td></tr>
+<tr><td>番号(1. 1.2 ① 一、 (1) 第1章 など)で始まる行も見出しにする</td><td>「1.」「(1)」「第1章」のような番号で始まる行も、見出しにします。</td><td>入</td><td><code>outline.numbered_headings</code></td></tr>
+</tbody>
+</table>
+</div>
+<h2 id="quote">引用符</h2>
+<div class="table">
+<table class="settings">
+<thead><tr><th>項目</th><th>説明</th><th>はじめの値</th><th>設定ファイルのキー</th></tr></thead>
+<tbody>
+<tr><td>引用符</td><td>「編集 ▸ コピーの形式 ▸ 引用符を付けてコピー」（<kbd>Ctrl+.</kbd>）で、行の先頭に付ける文字です。</td><td>&gt;</td><td><code>format.quote</code></td></tr>
+</tbody>
+</table>
+</div>
+<h2 id="outline">アウトライン</h2>
+<div class="table">
+<table class="settings">
+<thead><tr><th>項目</th><th>説明</th><th>はじめの値</th><th>設定ファイルのキー</th></tr></thead>
+<tbody>
+<tr><td>項目を選択したらアウトラインウィンドウを閉じる</td><td>アウトラインウィンドウで項目を選択したら、アウトラインウィンドウを閉じます。</td><td>切</td><td><code>outline.auto_close</code></td></tr>
+<tr><td>項目を選択したら本文にフォーカスを移す</td><td>アウトラインウィンドウで項目を選択したら、すぐに本文を書ける状態にします。切のときは、アウトラインウィンドウで続けて選べます。自動で閉じるときは選べません。</td><td>入</td><td><code>outline.focus_on_jump</code></td></tr>
+<tr><td>アウトラインの並び</td><td>アウトラインの項目を、文書に出てくる順に並べるか、名前の順に並べるかです。</td><td>出現順</td><td><code>outline.sort</code></td></tr>
+<tr><td>ブックマークの一覧で空行を無視する</td><td>ブックマークの一覧に、何も書いていない行を出しません。</td><td>切</td><td><code>outline.ignore_blank_bookmarks</code></td></tr>
+</tbody>
+</table>
+</div>
+<!-- generated:end -->
+
+<h2 id="date-time">日付と時刻の書式</h2>
+<div class="table">
+<table>
+<thead><tr><th>書き方</th><th>意味</th><th>例</th></tr></thead>
+<tbody>
+<tr><td><code>yyyy</code>・<code>yy</code></td><td>西暦 4 けた、下 2 けた</td><td>2026、26</td></tr>
+<tr><td><code>M</code>・<code>MM</code></td><td>月</td><td>4、04</td></tr>
+<tr><td><code>d</code>・<code>dd</code></td><td>日</td><td>5、05</td></tr>
+<tr><td><code>ddd</code>・<code>dddd</code></td><td>曜日</td><td>日、日曜日</td></tr>
+<tr><td><code>H</code>・<code>HH</code></td><td>時（24 時間）</td><td>9、09</td></tr>
+<tr><td><code>h</code>・<code>hh</code></td><td>時（12 時間）</td><td>9、09</td></tr>
+<tr><td><code>m</code>・<code>mm</code></td><td>分</td><td>7、07</td></tr>
+<tr><td><code>s</code>・<code>ss</code></td><td>秒</td><td>3、03</td></tr>
+<tr><td><code>tt</code></td><td>午前か午後</td><td>午前</td></tr>
+<tr><td><code>'文字'</code></td><td>囲んだ文字をそのまま出す</td><td></td></tr>
+</tbody>
+</table>
+</div>
+<p>月は大文字の <code>M</code>、分は小文字の <code>m</code> です。例: <code>yyyy/MM/dd</code> は「2026/04/05」、<code>yyyy'年'M'月'd'日'</code> は「2026年4月5日」になります。</p>
+</main>
+</body>
+</html>

@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Moving and selecting - Reppuu Editor Help</title>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="top">
+<nav>
+<span class="product">Reppuu Editor Help</span>
+<a href="index.html">Contents</a>
+<a href="search.html">Search</a>
+<a href="commands.html">Command List</a>
+</nav>
+</header>
+<main>
+<h1>Moving and selecting</h1>
+<p>This page explains how to move the cursor and select text, including how to select a rectangular area and how to use several cursors at once.</p>
+<!-- generated:begin -->
+<nav class="toc">
+<p>On this page</p>
+<ul>
+<li><a href="#move">Move the cursor</a></li>
+<li><a href="#select">Select text</a></li>
+<li><a href="#box">Select a rectangular area (box selection)</a></li>
+<li><a href="#multi">Use several cursors at once</a></li>
+<li><a href="#mouse">What you can do with the mouse</a></li>
+</ul>
+</nav>
+<!-- generated:end -->
+
+<h2 id="move">Move the cursor</h2>
+<div class="table">
+<table>
+<thead><tr><th>To move here</th><th>Press</th></tr></thead>
+<tbody>
+<tr><td>One character or one line</td><td><kbd>←</kbd>, <kbd>→</kbd>, <kbd>↑</kbd>, <kbd>↓</kbd></td></tr>
+<tr><td>The next word on either side</td><td><kbd>Ctrl+←</kbd>, <kbd>Ctrl+→</kbd></td></tr>
+<tr><td>The start or end of the line</td><td><kbd>Home</kbd>, <kbd>End</kbd></td></tr>
+<tr><td>One page up or down</td><td><kbd>PageUp</kbd>, <kbd>PageDown</kbd></td></tr>
+<tr><td>Half a page up or down</td><td><kbd>Ctrl+PageUp</kbd>, <kbd>Ctrl+PageDown</kbd></td></tr>
+<tr><td>The top or bottom of the file</td><td><kbd>Ctrl+Home</kbd>, <kbd>Ctrl+End</kbd></td></tr>
+</tbody>
+</table>
+</div>
+<ul>
+<li>To scroll without moving the cursor, press <kbd>Ctrl+↑</kbd> or <kbd>Ctrl+↓</kbd>, or use the mouse wheel.</li>
+<li><b>Go ▸ Cursor ▸ Center current line</b> (<kbd>Ctrl+H</kbd>) shows the current line in the middle of the screen.</li>
+<li>Commands that move by paragraph are also in <b>Go ▸ Cursor</b>. A paragraph is a block of text separated by empty lines.</li>
+<li>For jumping to a certain line or to a bookmark, see <a href="jump.html">Jumping</a>.</li>
+</ul>
+
+<h2 id="select">Select text</h2>
+<div class="table">
+<table>
+<thead><tr><th>What to select</th><th>Mouse</th><th>Keys</th></tr></thead>
+<tbody>
+<tr><td>Any range</td><td>Drag. Or click where it begins, and hold down <kbd>Shift</kbd> and click where it ends</td><td>Hold down <kbd>Shift</kbd> and press the keys that move the cursor</td></tr>
+<tr><td>A word</td><td>Double-click</td><td><kbd>Ctrl+W</kbd></td></tr>
+<tr><td>A line</td><td>Triple-click, or click the line number</td><td></td></tr>
+<tr><td>Several lines</td><td>Drag over the line numbers</td><td></td></tr>
+<tr><td>Everything</td><td>Click four times in a row</td><td><kbd>Ctrl+A</kbd></td></tr>
+</tbody>
+</table>
+</div>
+<p>Press <kbd>Esc</kbd> to clear the selection.</p>
+<h3 id="select-mode">Selection mode</h3>
+<p>After you press <kbd>F6</kbd>, the keys that move the cursor extend the selection without your having to hold down <kbd>Shift</kbd>. This is handy for selecting a large range. Press <kbd>F6</kbd> again or <kbd>Esc</kbd> to leave this mode.</p>
+
+<h2 id="box">Select a rectangular area (box selection)</h2>
+<p>You can select only the part that lines up vertically, like a column of a table.</p>
+<ul>
+<li>Mouse: hold down <kbd>Alt</kbd> and drag.</li>
+<li>Keyboard: hold down <kbd>Alt</kbd> and press the arrow keys. After you press <kbd>Shift+F6</kbd>, the arrow keys alone extend the box.</li>
+</ul>
+<p>You can then do the following.</p>
+<div class="table">
+<table>
+<thead><tr><th>Action</th><th>What happens</th></tr></thead>
+<tbody>
+<tr><td>Type</td><td>The same text is inserted in every selected line. This also works with a box that has no width (a vertical line), so you can add text in the middle of many lines at once</td></tr>
+<tr><td><kbd>Delete</kbd></td><td>Deletes only what is inside the box, and moves the text on the right to the left</td></tr>
+<tr><td>Copy and paste</td><td>The text is pasted in the same rectangular shape</td></tr>
+<tr><td>Sort</td><td>Sorts the lines by comparing the text inside the box</td></tr>
+</tbody>
+</table>
+</div>
+
+<h2 id="multi">Use several cursors at once</h2>
+<p>You can type the same text in several separate places at the same time.</p>
+<div class="table">
+<table>
+<thead><tr><th>To do this</th><th>Do this</th></tr></thead>
+<tbody>
+<tr><td>Add a cursor anywhere</td><td>Hold down <kbd>Ctrl</kbd> and click. Click the same place again to remove it</td></tr>
+<tr><td>Add a cursor with a selection</td><td>Hold down <kbd>Ctrl</kbd> and drag or double-click</td></tr>
+<tr><td>Select the same text one after another</td><td>Edit ▸ Also select next match (<kbd>Shift+Ctrl+W</kbd>). Each press adds one more</td></tr>
+<tr><td>Put a cursor at the end of every selected line</td><td>Edit ▸ Make cursors at line ends (<kbd>Shift+Alt+I</kbd>)</td></tr>
+<tr><td>Go back to one cursor</td><td>Press <kbd>Esc</kbd>, or just click</td></tr>
+</tbody>
+</table>
+</div>
+<ul>
+<li>Typing, deleting, moving, copying, and pasting work at every cursor. If the number of copied lines is the same as the number of cursors, one line is pasted at each cursor.</li>
+<li>If you use another function, such as finding or sorting, only one cursor remains.</li>
+<li>A single Undo reverses the change at every cursor.</li>
+</ul>
+
+<h2 id="mouse">What you can do with the mouse</h2>
+<div class="table">
+<table>
+<thead><tr><th>Action</th><th>What happens</th></tr></thead>
+<tbody>
+<tr><td>Wheel</td><td>Scrolls up and down</td></tr>
+<tr><td><kbd>Shift</kbd> + wheel</td><td>Scrolls left and right</td></tr>
+<tr><td><kbd>Ctrl</kbd> + wheel</td><td>Makes the text larger or smaller</td></tr>
+<tr><td>Middle button (press the wheel)</td><td>The screen keeps scrolling in the direction you move the mouse. Press anything to stop</td></tr>
+<tr><td>Double-click a URL</td><td>Opens it in your browser or another program</td></tr>
+<tr><td>Right-click</td><td>Shows a menu</td></tr>
+</tbody>
+</table>
+</div>
+<p>You can change what the buttons do in <a href="settings-keys.html#mouse">Key bindings</a>.</p>
+</main>
+</body>
+</html>

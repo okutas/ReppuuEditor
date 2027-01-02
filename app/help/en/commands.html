@@ -1,0 +1,506 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Command List - Reppuu Editor Help</title>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="top">
+<nav>
+<span class="product">Reppuu Editor Help</span>
+<a href="index.html">Contents</a>
+<a href="search.html">Search</a>
+<a href="commands.html">Command List</a>
+</nav>
+</header>
+<main>
+<h1>Command List</h1>
+<p>Every command in Reppuu Editor. The keys shown are the default ones. To see the keys as you have set them, choose <b>Tools ▸ Copy key bindings list</b> and paste the result into a document.</p>
+<p>The identifier is the name used in the settings files and in key macro files. You can ignore it if you only use the menus and dialogs. To change the keys, see <a href="settings-keys.html">Key bindings</a>.</p>
+<!-- generated:begin -->
+<nav class="toc">
+<p>On this page</p>
+<ul>
+<li><a href="#file">File</a></li>
+<li><a href="#edit">Edit</a></li>
+<li><a href="#search">Search</a></li>
+<li><a href="#go">Go</a></li>
+<li><a href="#view">View</a></li>
+<li><a href="#tools">Tools</a></li>
+<li><a href="#window">Window</a></li>
+<li><a href="#help">Help</a></li>
+<li><a href="#menu">Menus</a></li>
+<li><a href="#table">Table view</a></li>
+</ul>
+</nav>
+<h2 id="file">File</h2>
+<div class="table">
+<table class="commands">
+<thead><tr><th>Command</th><th>Key</th><th>Identifier</th></tr></thead>
+<tbody>
+<tr><td>New</td><td><kbd>Ctrl+N</kbd></td><td><code>File.New</code></td></tr>
+<tr><td>New window</td><td></td><td><code>File.NewWindow</code></td></tr>
+<tr><td>Open</td><td><kbd>Ctrl+O</kbd></td><td><code>File.Open</code></td></tr>
+<tr><td>Open header/source by name</td><td><kbd>Shift+Ctrl+H</kbd></td><td><code>File.OpenHeaderSource</code></td></tr>
+<tr><td>Save</td><td><kbd>Ctrl+S</kbd></td><td><code>File.Save</code></td></tr>
+<tr><td>Save as</td><td><kbd>Shift+Ctrl+S</kbd></td><td><code>File.SaveAs</code></td></tr>
+<tr><td>Save all</td><td></td><td><code>File.SaveAll</code></td></tr>
+<tr><td>Save, then close</td><td></td><td><code>File.SaveAndClose</code></td></tr>
+<tr><td>Reopen ▸ Current encoding</td><td></td><td><code>File.ReopenCurrent</code></td></tr>
+<tr><td>Reopen ▸ SJIS</td><td><kbd>Ctrl+Alt+F12</kbd></td><td><code>File.ReopenSjis</code></td></tr>
+<tr><td>Reopen ▸ JIS</td><td><kbd>Ctrl+Alt+F11</kbd></td><td><code>File.ReopenJis</code></td></tr>
+<tr><td>Reopen ▸ EUC</td><td><kbd>Ctrl+Alt+F10</kbd></td><td><code>File.ReopenEuc</code></td></tr>
+<tr><td>Reopen ▸ Latin1</td><td></td><td><code>File.ReopenLatin1</code></td></tr>
+<tr><td>Reopen ▸ UTF-16</td><td><kbd>Ctrl+Alt+F9</kbd></td><td><code>File.ReopenUtf16</code></td></tr>
+<tr><td>Reopen ▸ UTF-16BE</td><td></td><td><code>File.ReopenUtf16Be</code></td></tr>
+<tr><td>Reopen ▸ UTF-8</td><td><kbd>Ctrl+Alt+F8</kbd></td><td><code>File.ReopenUtf8</code></td></tr>
+<tr><td>Reopen ▸ CESU-8</td><td></td><td><code>File.ReopenCesu8</code></td></tr>
+<tr><td>Reopen ▸ UTF-7</td><td><kbd>Ctrl+Alt+F7</kbd></td><td><code>File.ReopenUtf7</code></td></tr>
+<tr><td>Reopen ▸ Code page</td><td></td><td><code>File.ReopenCodePage</code></td></tr>
+<tr><td>Set encoding</td><td></td><td><code>File.SetEncoding</code></td></tr>
+<tr><td>File properties</td><td><kbd>Alt+Enter</kbd></td><td><code>File.FileProperties</code></td></tr>
+<tr><td>Open in default app</td><td><kbd>Ctrl+B</kbd></td><td><code>File.OpenInDefaultApp</code></td></tr>
+<tr><td>Open containing folder</td><td></td><td><code>File.OpenContainingFolder</code></td></tr>
+<tr><td>Open in terminal ▸ Command Prompt</td><td></td><td><code>File.TerminalCmd</code></td></tr>
+<tr><td>Open in terminal ▸ PowerShell</td><td></td><td><code>File.TerminalPowerShell</code></td></tr>
+<tr><td>Open in terminal ▸ Command Prompt (admin)</td><td></td><td><code>File.TerminalCmdAdmin</code></td></tr>
+<tr><td>Open in terminal ▸ PowerShell (admin)</td><td></td><td><code>File.TerminalPowerShellAdmin</code></td></tr>
+<tr><td>Close</td><td></td><td><code>File.Close</code></td></tr>
+<tr><td>Close and new</td><td></td><td><code>File.CloseAndNew</code></td></tr>
+<tr><td>Close and open</td><td><kbd>Shift+Ctrl+F4</kbd></td><td><code>File.CloseAndOpen</code></td></tr>
+<tr><td>Close group</td><td></td><td><code>File.CloseGroup</code></td></tr>
+<tr><td>Exit</td><td><kbd>Ctrl+Alt+F4</kbd></td><td><code>File.Exit</code></td></tr>
+<tr><td>Close all and quit</td><td></td><td><code>File.CloseAllAndQuit</code></td></tr>
+<tr><td>Open (list)</td><td></td><td><code>File.OpenList</code></td></tr>
+</tbody>
+</table>
+</div>
+<h2 id="edit">Edit</h2>
+<div class="table">
+<table class="commands">
+<thead><tr><th>Command</th><th>Key</th><th>Identifier</th></tr></thead>
+<tbody>
+<tr><td>Undo</td><td><kbd>Ctrl+Z</kbd></td><td><code>Edit.Undo</code></td></tr>
+<tr><td>Redo</td><td><kbd>Ctrl+Y</kbd> <kbd>Shift+Ctrl+Z</kbd></td><td><code>Edit.Redo</code></td></tr>
+<tr><td>Cut</td><td><kbd>Ctrl+X</kbd> <kbd>F7</kbd> <kbd>Shift+Delete</kbd> <kbd>Shift+Ctrl+X</kbd></td><td><code>Edit.Cut</code></td></tr>
+<tr><td>Copy</td><td><kbd>Ctrl+C</kbd> <kbd>F8</kbd> <kbd>Ctrl+Insert</kbd> <kbd>Shift+Ctrl+C</kbd></td><td><code>Edit.Copy</code></td></tr>
+<tr><td>Paste</td><td><kbd>Ctrl+V</kbd> <kbd>F9</kbd> <kbd>Shift+Insert</kbd> <kbd>Shift+Ctrl+V</kbd></td><td><code>Edit.Paste</code></td></tr>
+<tr><td>Paste as box</td><td><kbd>Shift+F9</kbd></td><td><code>Edit.PasteBox</code></td></tr>
+<tr><td>Delete</td><td><kbd>Delete</kbd> <kbd>Alt+Delete</kbd> <kbd>Shift+Alt+Delete</kbd></td><td><code>Edit.Delete</code></td></tr>
+<tr><td>Backspace</td><td><kbd>Backspace</kbd> <kbd>Shift+Backspace</kbd> <kbd>Alt+Backspace</kbd> <kbd>Shift+Alt+Backspace</kbd></td><td><code>Edit.Backspace</code></td></tr>
+<tr><td>Select all</td><td><kbd>Ctrl+A</kbd> <kbd>QuadClick</kbd> <kbd>Shift+QuadClick</kbd> <kbd>Ctrl+QuadClick</kbd> <kbd>Shift+Ctrl+QuadClick</kbd> <kbd>Shift+Ctrl+A</kbd></td><td><code>Edit.SelectAll</code></td></tr>
+<tr><td>Select word</td><td><kbd>Ctrl+W</kbd> <kbd>DoubleClick</kbd> <kbd>Shift+DoubleClick</kbd> <kbd>Ctrl+DoubleClick</kbd> <kbd>Shift+Ctrl+DoubleClick</kbd></td><td><code>Edit.SelectWord</code></td></tr>
+<tr><td>Also select next match</td><td><kbd>Shift+Ctrl+W</kbd></td><td><code>Edit.SelectNextMatch</code></td></tr>
+<tr><td>Make cursors at line ends</td><td><kbd>Shift+Alt+I</kbd></td><td><code>Edit.CursorsAtLineEnds</code></td></tr>
+<tr><td>Copy as ▸ Copy with CRLF</td><td><kbd>Shift+F8</kbd></td><td><code>Edit.CopyCrlf</code></td></tr>
+<tr><td>Copy as ▸ Copy with wrap breaks</td><td></td><td><code>Edit.CopyWrapBreaks</code></td></tr>
+<tr><td>Copy as ▸ Copy selected lines</td><td><kbd>Ctrl+@</kbd> <kbd>Shift+Ctrl+2</kbd> <kbd>Shift+Ctrl+@</kbd></td><td><code>Edit.CopySelectedLines</code></td></tr>
+<tr><td>Copy as ▸ Copy quoted</td><td><kbd>Ctrl+.</kbd></td><td><code>Edit.CopyQuoted</code></td></tr>
+<tr><td>Copy as ▸ Copy with line numbers</td><td><kbd>Ctrl+:</kbd> <kbd>Shift+Ctrl+:</kbd></td><td><code>Edit.CopyNumbered</code></td></tr>
+<tr><td>Copy as ▸ Copy as colored HTML</td><td></td><td><code>Edit.CopyHtml</code></td></tr>
+<tr><td>Copy as ▸ Copy as colored HTML with line numbers</td><td></td><td><code>Edit.CopyHtmlNumbered</code></td></tr>
+<tr><td>Copy as ▸ Copy file name</td><td><kbd>Ctrl+-</kbd> <kbd>Ctrl+Num -</kbd></td><td><code>Edit.CopyFileName</code></td></tr>
+<tr><td>Copy as ▸ Copy path</td><td><kbd>Ctrl+\</kbd></td><td><code>Edit.CopyFilePath</code></td></tr>
+<tr><td>Copy as ▸ Copy path and position</td><td><kbd>Ctrl+^</kbd> <kbd>Shift+Ctrl+6</kbd> <kbd>Shift+Ctrl+^</kbd></td><td><code>Edit.CopyPathWithPosition</code></td></tr>
+<tr><td>Insert ▸ Date</td><td><kbd>Alt+;</kbd></td><td><code>Edit.InsertDate</code></td></tr>
+<tr><td>Insert ▸ Time</td><td><kbd>Alt+:</kbd> <kbd>Shift+Alt+:</kbd></td><td><code>Edit.InsertTime</code></td></tr>
+<tr><td>Insert ▸ Control code</td><td></td><td><code>Edit.InsertControlCode</code></td></tr>
+<tr><td>Insert ▸ Recent files list</td><td></td><td><code>Edit.InsertRecentFiles</code></td></tr>
+<tr><td>Insert ▸ Recent folders list</td><td></td><td><code>Edit.InsertRecentFolders</code></td></tr>
+<tr><td>Line ▸ Duplicate line</td><td><kbd>Ctrl+I</kbd> <kbd>Shift+F10</kbd></td><td><code>Edit.DuplicateLine</code></td></tr>
+<tr><td>Line ▸ Move line up</td><td><kbd>Shift+Alt+↑</kbd></td><td><code>Edit.MoveLineUp</code></td></tr>
+<tr><td>Line ▸ Move line down</td><td><kbd>Shift+Alt+↓</kbd></td><td><code>Edit.MoveLineDown</code></td></tr>
+<tr><td>Line ▸ Sort ascending</td><td><kbd>Alt+A</kbd></td><td><code>Edit.SortAscending</code></td></tr>
+<tr><td>Line ▸ Sort descending</td><td><kbd>Alt+D</kbd></td><td><code>Edit.SortDescending</code></td></tr>
+<tr><td>Line ▸ Remove consecutive duplicates</td><td><kbd>Alt+M</kbd></td><td><code>Edit.RemoveConsecutiveDuplicates</code></td></tr>
+<tr><td>Delete and cut ▸ Delete word</td><td><kbd>Shift+Ctrl+D</kbd></td><td><code>Edit.DeleteWord</code></td></tr>
+<tr><td>Delete and cut ▸ Cut word</td><td><kbd>Ctrl+D</kbd></td><td><code>Edit.CutWord</code></td></tr>
+<tr><td>Delete and cut ▸ Delete to word start</td><td><kbd>Ctrl+Backspace</kbd> <kbd>Shift+Ctrl+Backspace</kbd> <kbd>Ctrl+Alt+Backspace</kbd> <kbd>Shift+Ctrl+Alt+Backspace</kbd></td><td><code>Edit.DeleteToWordStart</code></td></tr>
+<tr><td>Delete and cut ▸ Delete to word end</td><td><kbd>Ctrl+Delete</kbd> <kbd>Shift+Ctrl+Delete</kbd> <kbd>Ctrl+Alt+Delete</kbd> <kbd>Shift+Ctrl+Alt+Delete</kbd></td><td><code>Edit.DeleteToWordEnd</code></td></tr>
+<tr><td>Delete and cut ▸ Delete to line beginning</td><td><kbd>Shift+Ctrl+U</kbd></td><td><code>Edit.DeleteToLineStart</code></td></tr>
+<tr><td>Delete and cut ▸ Delete to line end</td><td><kbd>Shift+Ctrl+K</kbd></td><td><code>Edit.DeleteToLineEnd</code></td></tr>
+<tr><td>Delete and cut ▸ Cut to line beginning</td><td><kbd>Ctrl+U</kbd></td><td><code>Edit.CutToLineStart</code></td></tr>
+<tr><td>Delete and cut ▸ Cut to line end</td><td><kbd>Ctrl+K</kbd></td><td><code>Edit.CutToLineEnd</code></td></tr>
+<tr><td>Delete and cut ▸ Delete line</td><td><kbd>Shift+Ctrl+E</kbd></td><td><code>Edit.DeleteLine</code></td></tr>
+<tr><td>Delete and cut ▸ Cut line</td><td><kbd>Ctrl+E</kbd></td><td><code>Edit.CutLine</code></td></tr>
+<tr><td>Indent and whitespace ▸ Indent with tab</td><td><kbd>Tab</kbd> <kbd>Alt+Tab</kbd></td><td><code>Edit.IndentWithTab</code></td></tr>
+<tr><td>Indent and whitespace ▸ Outdent with tab</td><td><kbd>Shift+Tab</kbd></td><td><code>Edit.OutdentWithTab</code></td></tr>
+<tr><td>Indent and whitespace ▸ Indent with spaces</td><td><kbd>Space</kbd></td><td><code>Edit.IndentWithSpaces</code></td></tr>
+<tr><td>Indent and whitespace ▸ Outdent with spaces</td><td><kbd>Shift+Space</kbd></td><td><code>Edit.OutdentWithSpaces</code></td></tr>
+<tr><td>Indent and whitespace ▸ Trim leading whitespace</td><td><kbd>Alt+L</kbd></td><td><code>Edit.TrimLeadingWhitespace</code></td></tr>
+<tr><td>Indent and whitespace ▸ Trim trailing whitespace</td><td><kbd>Alt+R</kbd></td><td><code>Edit.TrimTrailingWhitespace</code></td></tr>
+<tr><td>Indent and whitespace ▸ Convert tabs to spaces</td><td><kbd>Ctrl+Alt+F5</kbd></td><td><code>Edit.TabsToSpaces</code></td></tr>
+<tr><td>Indent and whitespace ▸ Convert spaces to tabs</td><td><kbd>Shift+Ctrl+Alt+F5</kbd></td><td><code>Edit.SpacesToTabs</code></td></tr>
+<tr><td>Convert ▸ Reconvert (IME)</td><td></td><td><code>Edit.Reconvert</code></td></tr>
+<tr><td>Convert ▸ Lowercase</td><td><kbd>Ctrl+F6</kbd> <kbd>Ctrl+Alt+L</kbd></td><td><code>Edit.Lowercase</code></td></tr>
+<tr><td>Convert ▸ Uppercase</td><td><kbd>Ctrl+F7</kbd> <kbd>Shift+Ctrl+Alt+L</kbd></td><td><code>Edit.Uppercase</code></td></tr>
+<tr><td>Convert ▸ Full width to half width</td><td><kbd>Ctrl+F8</kbd></td><td><code>Edit.FullToHalfWidth</code></td></tr>
+<tr><td>Convert ▸ To full-width katakana</td><td><kbd>Ctrl+F9</kbd></td><td><code>Edit.ToFullKatakana</code></td></tr>
+<tr><td>Convert ▸ To full-width hiragana</td><td><kbd>Ctrl+F10</kbd></td><td><code>Edit.ToFullHiragana</code></td></tr>
+<tr><td>Convert ▸ Alphanumerics to half width</td><td></td><td><code>Edit.AlnumToHalfWidth</code></td></tr>
+<tr><td>Convert ▸ Alphanumerics to full width</td><td></td><td><code>Edit.AlnumToFullWidth</code></td></tr>
+<tr><td>Convert ▸ Katakana to half width</td><td></td><td><code>Edit.KatakanaToHalfWidth</code></td></tr>
+<tr><td>Convert ▸ Half-width katakana to full width</td><td><kbd>Ctrl+F11</kbd></td><td><code>Edit.HalfKatakanaToFullKatakana</code></td></tr>
+<tr><td>Convert ▸ Half-width katakana to hiragana</td><td><kbd>Ctrl+F12</kbd></td><td><code>Edit.HalfKatakanaToHiragana</code></td></tr>
+<tr><td>Convert ▸ Code conversion ▸ Auto-detect to SJIS</td><td><kbd>Alt+F12</kbd></td><td><code>Edit.CodeAutoToSjis</code></td></tr>
+<tr><td>Convert ▸ Code conversion ▸ Mail (JIS) to SJIS</td><td><kbd>Alt+F11</kbd></td><td><code>Edit.CodeMailToSjis</code></td></tr>
+<tr><td>Convert ▸ Code conversion ▸ EUC to SJIS</td><td><kbd>Alt+F10</kbd></td><td><code>Edit.CodeEucToSjis</code></td></tr>
+<tr><td>Convert ▸ Code conversion ▸ UTF-16 to SJIS</td><td><kbd>Alt+F9</kbd></td><td><code>Edit.CodeUtf16ToSjis</code></td></tr>
+<tr><td>Convert ▸ Code conversion ▸ UTF-16BE to SJIS</td><td></td><td><code>Edit.CodeUtf16BeToSjis</code></td></tr>
+<tr><td>Convert ▸ Code conversion ▸ UTF-8 to SJIS</td><td><kbd>Alt+F8</kbd></td><td><code>Edit.CodeUtf8ToSjis</code></td></tr>
+<tr><td>Convert ▸ Code conversion ▸ UTF-7 to SJIS</td><td><kbd>Alt+F7</kbd></td><td><code>Edit.CodeUtf7ToSjis</code></td></tr>
+<tr><td>Convert ▸ Code conversion ▸ SJIS to JIS</td><td><kbd>Shift+Alt+F11</kbd></td><td><code>Edit.CodeSjisToJis</code></td></tr>
+<tr><td>Convert ▸ Code conversion ▸ SJIS to EUC</td><td><kbd>Shift+Alt+F10</kbd></td><td><code>Edit.CodeSjisToEuc</code></td></tr>
+<tr><td>Convert ▸ Code conversion ▸ SJIS to UTF-8</td><td><kbd>Shift+Alt+F8</kbd></td><td><code>Edit.CodeSjisToUtf8</code></td></tr>
+<tr><td>Convert ▸ Code conversion ▸ SJIS to UTF-7</td><td><kbd>Shift+Alt+F7</kbd></td><td><code>Edit.CodeSjisToUtf7</code></td></tr>
+<tr><td>Convert ▸ Code conversion ▸ Decode Base64 and save</td><td><kbd>Alt+F6</kbd></td><td><code>Edit.DecodeBase64AndSave</code></td></tr>
+<tr><td>Convert ▸ Code conversion ▸ Uudecode and save</td><td><kbd>Alt+F5</kbd></td><td><code>Edit.DecodeUuAndSave</code></td></tr>
+<tr><td>Table rows and columns ▸ Insert rows</td><td></td><td><code>Edit.InsertRows</code></td></tr>
+<tr><td>Table rows and columns ▸ Delete rows</td><td></td><td><code>Edit.DeleteRows</code></td></tr>
+<tr><td>Table rows and columns ▸ Insert columns</td><td></td><td><code>Edit.InsertColumns</code></td></tr>
+<tr><td>Table rows and columns ▸ Delete columns</td><td></td><td><code>Edit.DeleteColumns</code></td></tr>
+<tr><td>Table rows and columns ▸ Autofit column width</td><td></td><td><code>Edit.FitColumns</code></td></tr>
+<tr><td>Table sort and filter ▸ Sort ascending</td><td><kbd>Alt+A</kbd> (table)</td><td><code>Edit.SortTableAscending</code></td></tr>
+<tr><td>Table sort and filter ▸ Sort descending</td><td><kbd>Alt+D</kbd> (table)</td><td><code>Edit.SortTableDescending</code></td></tr>
+<tr><td>Table sort and filter ▸ Filter</td><td></td><td><code>Edit.Filter</code></td></tr>
+<tr><td>Table sort and filter ▸ Filter this column</td><td><kbd>Alt+↓</kbd> (table)</td><td><code>Edit.FilterColumn</code></td></tr>
+<tr><td>Table sort and filter ▸ Filter by selected cell value</td><td></td><td><code>Edit.FilterBySelectedValue</code></td></tr>
+<tr><td>Table sort and filter ▸ Remove filter</td><td></td><td><code>Edit.RemoveFilter</code></td></tr>
+<tr><td>Table sort and filter ▸ Reapply filter</td><td></td><td><code>Edit.ReapplyFilter</code></td></tr>
+<tr><td>Insert mode</td><td><kbd>Insert</kbd> <kbd>Alt+Insert</kbd></td><td><code>Edit.InsertMode</code></td></tr>
+<tr><td>View mode</td><td></td><td><code>Edit.ViewMode</code></td></tr>
+<tr><td>Input line ending ▸ CRLF</td><td></td><td><code>Edit.InputEolCrlf</code></td></tr>
+<tr><td>Input line ending ▸ LF</td><td></td><td><code>Edit.InputEolLf</code></td></tr>
+<tr><td>Input line ending ▸ CR</td><td></td><td><code>Edit.InputEolCr</code></td></tr>
+<tr><td>New line</td><td><kbd>Enter</kbd> <kbd>Shift+Enter</kbd> <kbd>Shift+Alt+Enter</kbd></td><td><code>Edit.Newline</code></td></tr>
+<tr><td>Cancel mode</td><td><kbd>Esc</kbd> (also with Shift, Ctrl, or Alt)</td><td><code>Edit.CancelMode</code></td></tr>
+<tr><td>Select line</td><td><kbd>TripleClick</kbd> <kbd>Shift+TripleClick</kbd> <kbd>Ctrl+TripleClick</kbd> <kbd>Shift+Ctrl+TripleClick</kbd></td><td><code>Edit.SelectLine</code></td></tr>
+<tr><td>Copy folder name of this file</td><td></td><td><code>Edit.CopyFolderName</code></td></tr>
+</tbody>
+</table>
+</div>
+<h2 id="search">Search</h2>
+<div class="table">
+<table class="commands">
+<thead><tr><th>Command</th><th>Key</th><th>Identifier</th></tr></thead>
+<tbody>
+<tr><td>Find</td><td><kbd>Ctrl+F</kbd></td><td><code>Search.Find</code></td></tr>
+<tr><td>Find next</td><td><kbd>F3</kbd> <kbd>Alt+F3</kbd></td><td><code>Search.FindNext</code></td></tr>
+<tr><td>Find previous</td><td><kbd>Shift+F3</kbd> <kbd>Shift+Alt+F3</kbd></td><td><code>Search.FindPrevious</code></td></tr>
+<tr><td>Replace</td><td><kbd>Ctrl+R</kbd></td><td><code>Search.Replace</code></td></tr>
+<tr><td>Incremental search ▸ Next</td><td></td><td><code>Search.ISearchNext</code></td></tr>
+<tr><td>Incremental search ▸ Previous</td><td></td><td><code>Search.ISearchPrevious</code></td></tr>
+<tr><td>Incremental search ▸ Regex next</td><td></td><td><code>Search.ISearchRegexNext</code></td></tr>
+<tr><td>Incremental search ▸ Regex previous</td><td></td><td><code>Search.ISearchRegexPrevious</code></td></tr>
+<tr><td>Incremental search ▸ Migemo next</td><td></td><td><code>Search.ISearchMigemoNext</code></td></tr>
+<tr><td>Incremental search ▸ Migemo previous</td><td></td><td><code>Search.ISearchMigemoPrevious</code></td></tr>
+<tr><td>Toggle search marks</td><td><kbd>Ctrl+F3</kbd> <kbd>Ctrl+Alt+F3</kbd></td><td><code>Search.ToggleSearchMarks</code></td></tr>
+<tr><td>Back to search start</td><td><kbd>Shift+Ctrl+F3</kbd></td><td><code>Search.BackToSearchStart</code></td></tr>
+<tr><td>Grep</td><td><kbd>Ctrl+G</kbd></td><td><code>Search.Grep</code></td></tr>
+<tr><td>Grep replace</td><td></td><td><code>Search.GrepReplace</code></td></tr>
+<tr><td>Go to search box</td><td></td><td><code>Search.GoToSearchBox</code></td></tr>
+</tbody>
+</table>
+</div>
+<h2 id="go">Go</h2>
+<div class="table">
+<table class="commands">
+<thead><tr><th>Command</th><th>Key</th><th>Identifier</th></tr></thead>
+<tbody>
+<tr><td>Back</td><td><kbd>Alt+P</kbd></td><td><code>Go.JumpBack</code></td></tr>
+<tr><td>Forward</td><td><kbd>Alt+N</kbd></td><td><code>Go.JumpForward</code></td></tr>
+<tr><td>Add position to history</td><td></td><td><code>Go.AddJumpPosition</code></td></tr>
+<tr><td>Go to line</td><td><kbd>Ctrl+J</kbd></td><td><code>Go.GoToLine</code></td></tr>
+<tr><td>Matching bracket</td><td><kbd>Ctrl+[</kbd> <kbd>Ctrl+]</kbd></td><td><code>Go.MatchingBracket</code></td></tr>
+<tr><td>Tag jump</td><td><kbd>F12</kbd> <kbd>Ctrl+T</kbd></td><td><code>Go.TagJump</code></td></tr>
+<tr><td>Tag jump back</td><td><kbd>Shift+F12</kbd> <kbd>Shift+Ctrl+T</kbd></td><td><code>Go.TagJumpBack</code></td></tr>
+<tr><td>Direct tag jump</td><td></td><td><code>Go.DirectTagJump</code></td></tr>
+<tr><td>Tag jump by keyword</td><td></td><td><code>Go.KeywordTagJump</code></td></tr>
+<tr><td>Create tag file</td><td></td><td><code>Go.MakeTagFile</code></td></tr>
+<tr><td>Bookmarks ▸ Toggle bookmark</td><td><kbd>Ctrl+F2</kbd></td><td><code>Go.ToggleBookmark</code></td></tr>
+<tr><td>Bookmarks ▸ Next bookmark</td><td><kbd>F2</kbd></td><td><code>Go.NextBookmark</code></td></tr>
+<tr><td>Bookmarks ▸ Previous bookmark</td><td><kbd>Shift+F2</kbd></td><td><code>Go.PreviousBookmark</code></td></tr>
+<tr><td>Bookmarks ▸ Remove all bookmarks</td><td><kbd>Shift+Ctrl+F2</kbd></td><td><code>Go.ClearBookmarks</code></td></tr>
+<tr><td>Bookmarks ▸ Bookmark list</td><td><kbd>Alt+F2</kbd></td><td><code>Go.BookmarkList</code></td></tr>
+<tr><td>Next change</td><td></td><td><code>Go.NextChange</code></td></tr>
+<tr><td>Previous change</td><td></td><td><code>Go.PreviousChange</code></td></tr>
+<tr><td>Next difference</td><td></td><td><code>Go.NextDifference</code></td></tr>
+<tr><td>Previous difference</td><td></td><td><code>Go.PreviousDifference</code></td></tr>
+<tr><td>Next outline item</td><td></td><td><code>Go.NextOutlineItem</code></td></tr>
+<tr><td>Previous outline item</td><td></td><td><code>Go.PreviousOutlineItem</code></td></tr>
+<tr><td>Cursor ▸ Up 2 lines</td><td></td><td><code>Go.CursorUp2</code></td></tr>
+<tr><td>Cursor ▸ Down 2 lines</td><td></td><td><code>Go.CursorDown2</code></td></tr>
+<tr><td>Cursor ▸ Word left</td><td><kbd>Ctrl+←</kbd></td><td><code>Go.CursorWordLeft</code></td></tr>
+<tr><td>Cursor ▸ Word right</td><td><kbd>Ctrl+→</kbd></td><td><code>Go.CursorWordRight</code></td></tr>
+<tr><td>Cursor ▸ Previous paragraph</td><td></td><td><code>Go.CursorPreviousParagraph</code></td></tr>
+<tr><td>Cursor ▸ Next paragraph</td><td></td><td><code>Go.CursorNextParagraph</code></td></tr>
+<tr><td>Cursor ▸ Line start</td><td><kbd>Home</kbd></td><td><code>Go.CursorLineStart</code></td></tr>
+<tr><td>Cursor ▸ Line end</td><td><kbd>End</kbd></td><td><code>Go.CursorLineEnd</code></td></tr>
+<tr><td>Cursor ▸ Page up</td><td><kbd>PageUp</kbd></td><td><code>Go.CursorPageUp</code></td></tr>
+<tr><td>Cursor ▸ Page down</td><td><kbd>PageDown</kbd></td><td><code>Go.CursorPageDown</code></td></tr>
+<tr><td>Cursor ▸ Top of file</td><td><kbd>Ctrl+Home</kbd></td><td><code>Go.CursorTopOfFile</code></td></tr>
+<tr><td>Cursor ▸ Bottom of file</td><td><kbd>Ctrl+End</kbd></td><td><code>Go.CursorBottomOfFile</code></td></tr>
+<tr><td>Cursor ▸ Center current line</td><td><kbd>Ctrl+H</kbd></td><td><code>Go.CenterLine</code></td></tr>
+<tr><td>Select while moving ▸ Selection mode</td><td><kbd>F6</kbd></td><td><code>Go.SelectMode</code></td></tr>
+<tr><td>Select while moving ▸ Up 2 lines</td><td><kbd>Shift+Ctrl+↑</kbd></td><td><code>Go.SelectUp2</code></td></tr>
+<tr><td>Select while moving ▸ Down 2 lines</td><td><kbd>Shift+Ctrl+↓</kbd></td><td><code>Go.SelectDown2</code></td></tr>
+<tr><td>Select while moving ▸ Word left</td><td><kbd>Shift+Ctrl+←</kbd></td><td><code>Go.SelectWordLeft</code></td></tr>
+<tr><td>Select while moving ▸ Word right</td><td><kbd>Shift+Ctrl+→</kbd></td><td><code>Go.SelectWordRight</code></td></tr>
+<tr><td>Select while moving ▸ Previous paragraph</td><td></td><td><code>Go.SelectPreviousParagraph</code></td></tr>
+<tr><td>Select while moving ▸ Next paragraph</td><td></td><td><code>Go.SelectNextParagraph</code></td></tr>
+<tr><td>Select while moving ▸ Line start</td><td><kbd>Shift+Home</kbd></td><td><code>Go.SelectLineStart</code></td></tr>
+<tr><td>Select while moving ▸ Line end</td><td><kbd>Shift+End</kbd></td><td><code>Go.SelectLineEnd</code></td></tr>
+<tr><td>Select while moving ▸ Page up</td><td><kbd>Shift+PageUp</kbd></td><td><code>Go.SelectPageUp</code></td></tr>
+<tr><td>Select while moving ▸ Page down</td><td><kbd>Shift+PageDown</kbd></td><td><code>Go.SelectPageDown</code></td></tr>
+<tr><td>Select while moving ▸ Top of file</td><td><kbd>Shift+Ctrl+Home</kbd></td><td><code>Go.SelectTopOfFile</code></td></tr>
+<tr><td>Select while moving ▸ Bottom of file</td><td><kbd>Shift+Ctrl+End</kbd></td><td><code>Go.SelectBottomOfFile</code></td></tr>
+<tr><td>Select while moving ▸ Next change</td><td></td><td><code>Go.SelectNextChange</code></td></tr>
+<tr><td>Select while moving ▸ Previous change</td><td></td><td><code>Go.SelectPreviousChange</code></td></tr>
+<tr><td>Box select while moving ▸ Box selection mode</td><td><kbd>Shift+F6</kbd></td><td><code>Go.BoxMode</code></td></tr>
+<tr><td>Box select while moving ▸ Up 2 lines</td><td></td><td><code>Go.BoxUp2</code></td></tr>
+<tr><td>Box select while moving ▸ Down 2 lines</td><td></td><td><code>Go.BoxDown2</code></td></tr>
+<tr><td>Box select while moving ▸ Word left</td><td><kbd>Ctrl+Alt+←</kbd> <kbd>Shift+Ctrl+Alt+←</kbd></td><td><code>Go.BoxWordLeft</code></td></tr>
+<tr><td>Box select while moving ▸ Word right</td><td><kbd>Ctrl+Alt+→</kbd></td><td><code>Go.BoxWordRight</code></td></tr>
+<tr><td>Box select while moving ▸ Start of unwrapped line</td><td></td><td><code>Go.BoxLogicalLineStart</code></td></tr>
+<tr><td>Box select while moving ▸ Line start</td><td><kbd>Alt+Home</kbd> <kbd>Shift+Alt+Home</kbd></td><td><code>Go.BoxLineStart</code></td></tr>
+<tr><td>Box select while moving ▸ Line end</td><td><kbd>Alt+End</kbd> <kbd>Shift+Alt+End</kbd></td><td><code>Go.BoxLineEnd</code></td></tr>
+<tr><td>Box select while moving ▸ Page up</td><td><kbd>Alt+PageUp</kbd> <kbd>Shift+Alt+PageUp</kbd></td><td><code>Go.BoxPageUp</code></td></tr>
+<tr><td>Box select while moving ▸ Page down</td><td><kbd>Alt+PageDown</kbd> <kbd>Shift+Alt+PageDown</kbd></td><td><code>Go.BoxPageDown</code></td></tr>
+<tr><td>Box select while moving ▸ Top of file</td><td><kbd>Ctrl+Alt+Home</kbd> <kbd>Shift+Ctrl+Alt+Home</kbd></td><td><code>Go.BoxTopOfFile</code></td></tr>
+<tr><td>Box select while moving ▸ Bottom of file</td><td><kbd>Ctrl+Alt+End</kbd> <kbd>Shift+Ctrl+Alt+End</kbd></td><td><code>Go.BoxBottomOfFile</code></td></tr>
+<tr><td>Cursor ▸ Left</td><td><kbd>←</kbd></td><td><code>Go.CursorLeft</code></td></tr>
+<tr><td>Cursor ▸ Right</td><td><kbd>→</kbd></td><td><code>Go.CursorRight</code></td></tr>
+<tr><td>Cursor ▸ Up</td><td><kbd>↑</kbd></td><td><code>Go.CursorUp</code></td></tr>
+<tr><td>Cursor ▸ Down</td><td><kbd>↓</kbd></td><td><code>Go.CursorDown</code></td></tr>
+<tr><td>Select while moving ▸ Left</td><td><kbd>Shift+←</kbd></td><td><code>Go.SelectLeft</code></td></tr>
+<tr><td>Select while moving ▸ Right</td><td><kbd>Shift+→</kbd></td><td><code>Go.SelectRight</code></td></tr>
+<tr><td>Select while moving ▸ Up</td><td><kbd>Shift+↑</kbd></td><td><code>Go.SelectUp</code></td></tr>
+<tr><td>Select while moving ▸ Down</td><td><kbd>Shift+↓</kbd></td><td><code>Go.SelectDown</code></td></tr>
+<tr><td>Box select while moving ▸ Left</td><td><kbd>Alt+←</kbd> <kbd>Shift+Alt+←</kbd></td><td><code>Go.BoxLeft</code></td></tr>
+<tr><td>Box select while moving ▸ Right</td><td><kbd>Alt+→</kbd> <kbd>Shift+Alt+→</kbd></td><td><code>Go.BoxRight</code></td></tr>
+<tr><td>Box select while moving ▸ Up</td><td><kbd>Alt+↑</kbd></td><td><code>Go.BoxUp</code></td></tr>
+<tr><td>Box select while moving ▸ Down</td><td><kbd>Alt+↓</kbd></td><td><code>Go.BoxDown</code></td></tr>
+<tr><td>Cursor ▸ Half page up</td><td><kbd>Ctrl+PageUp</kbd> <kbd>Ctrl+Alt+PageUp</kbd></td><td><code>Go.CursorHalfPageUp</code></td></tr>
+<tr><td>Cursor ▸ Half page down</td><td><kbd>Ctrl+PageDown</kbd> <kbd>Ctrl+Alt+PageDown</kbd></td><td><code>Go.CursorHalfPageDown</code></td></tr>
+<tr><td>Select while moving ▸ Half page up</td><td><kbd>Shift+Ctrl+PageUp</kbd> <kbd>Shift+Ctrl+Alt+PageUp</kbd></td><td><code>Go.SelectHalfPageUp</code></td></tr>
+<tr><td>Select while moving ▸ Half page down</td><td><kbd>Shift+Ctrl+PageDown</kbd> <kbd>Shift+Ctrl+Alt+PageDown</kbd></td><td><code>Go.SelectHalfPageDown</code></td></tr>
+<tr><td>Box select while moving ▸ Half page up</td><td></td><td><code>Go.BoxHalfPageUp</code></td></tr>
+<tr><td>Box select while moving ▸ Half page down</td><td></td><td><code>Go.BoxHalfPageDown</code></td></tr>
+<tr><td>Scroll up one line</td><td><kbd>Ctrl+↑</kbd> <kbd>Ctrl+Alt+↑</kbd></td><td><code>Go.ScrollUp</code></td></tr>
+<tr><td>Scroll down one line</td><td><kbd>Ctrl+↓</kbd> <kbd>Ctrl+Alt+↓</kbd></td><td><code>Go.ScrollDown</code></td></tr>
+<tr><td>Auto scroll</td><td></td><td><code>Go.AutoScroll</code></td></tr>
+<tr><td>Wheel up</td><td></td><td><code>Go.WheelUp</code></td></tr>
+<tr><td>Wheel down</td><td></td><td><code>Go.WheelDown</code></td></tr>
+<tr><td>Wheel left</td><td></td><td><code>Go.WheelLeft</code></td></tr>
+<tr><td>Wheel right</td><td></td><td><code>Go.WheelRight</code></td></tr>
+<tr><td>Wheel page up</td><td></td><td><code>Go.WheelPageUp</code></td></tr>
+<tr><td>Wheel page down</td><td></td><td><code>Go.WheelPageDown</code></td></tr>
+<tr><td>Wheel page left</td><td></td><td><code>Go.WheelPageLeft</code></td></tr>
+<tr><td>Wheel page right</td><td></td><td><code>Go.WheelPageRight</code></td></tr>
+<tr><td>Close and tag jump</td><td></td><td><code>Go.CloseAndTagJump</code></td></tr>
+</tbody>
+</table>
+</div>
+<h2 id="view">View</h2>
+<div class="table">
+<table class="commands">
+<thead><tr><th>Command</th><th>Key</th><th>Identifier</th></tr></thead>
+<tbody>
+<tr><td>Toolbar</td><td><kbd>Ctrl+1</kbd></td><td><code>View.Toolbar</code></td></tr>
+<tr><td>Tab bar</td><td></td><td><code>View.TabBar</code></td></tr>
+<tr><td>Status bar</td><td><kbd>Ctrl+3</kbd></td><td><code>View.StatusBar</code></td></tr>
+<tr><td>Count selection in bytes</td><td></td><td><code>View.CountSelectionInBytes</code></td></tr>
+<tr><td>Function keys</td><td><kbd>Ctrl+2</kbd></td><td><code>View.FunctionKeys</code></td></tr>
+<tr><td>Minimap</td><td></td><td><code>View.Minimap</code></td></tr>
+<tr><td>Wrap ▸ No wrap</td><td><kbd>Ctrl+Alt+X</kbd></td><td><code>View.WrapNone</code></td></tr>
+<tr><td>Wrap ▸ Wrap at column</td><td><kbd>Ctrl+Alt+S</kbd></td><td><code>View.WrapColumn</code></td></tr>
+<tr><td>Wrap ▸ Wrap at window width</td><td><kbd>Ctrl+Alt+W</kbd></td><td><code>View.WrapWindow</code></td></tr>
+<tr><td>Wrap ▸ Cycle wrap column</td><td><kbd>Ctrl+Alt+U</kbd></td><td><code>View.CycleWrapColumn</code></td></tr>
+<tr><td>Split ▸ Split top and bottom</td><td><kbd>F4</kbd> <kbd>Shift+Ctrl+-</kbd> <kbd>Shift+Ctrl+Num -</kbd></td><td><code>View.SplitTopBottom</code></td></tr>
+<tr><td>Split ▸ Split left and right</td><td><kbd>Shift+F4</kbd> <kbd>Shift+Ctrl+\</kbd></td><td><code>View.SplitLeftRight</code></td></tr>
+<tr><td>Split ▸ Split four ways</td><td><kbd>Shift+Ctrl+;</kbd></td><td><code>View.SplitFourWays</code></td></tr>
+<tr><td>Outline</td><td><kbd>F11</kbd></td><td><code>View.Outline</code></td></tr>
+<tr><td>File tree</td><td></td><td><code>View.FileTree</code></td></tr>
+<tr><td>Show keyword help automatically</td><td></td><td><code>View.KeywordHelpAuto</code></td></tr>
+<tr><td>Table view</td><td><kbd>Shift+F5</kbd></td><td><code>View.TableView</code></td></tr>
+<tr><td>Freeze header row</td><td></td><td><code>View.FreezeHeaderRow</code></td></tr>
+<tr><td>CSV delimiter ▸ Auto</td><td></td><td><code>View.CsvDelimiterAuto</code></td></tr>
+<tr><td>CSV delimiter ▸ Comma (,)</td><td></td><td><code>View.CsvDelimiterComma</code></td></tr>
+<tr><td>CSV delimiter ▸ Tab</td><td></td><td><code>View.CsvDelimiterTab</code></td></tr>
+<tr><td>CSV delimiter ▸ Semicolon (;)</td><td></td><td><code>View.CsvDelimiterSemicolon</code></td></tr>
+<tr><td>CSV delimiter ▸ Vertical bar (|)</td><td></td><td><code>View.CsvDelimiterBar</code></td></tr>
+<tr><td>CSV quote ▸ Auto</td><td></td><td><code>View.CsvQuoteAuto</code></td></tr>
+<tr><td>CSV quote ▸ Double quote (&quot;)</td><td></td><td><code>View.CsvQuoteDouble</code></td></tr>
+<tr><td>CSV quote ▸ Single quote (')</td><td></td><td><code>View.CsvQuoteSingle</code></td></tr>
+<tr><td>CSV quote ▸ None</td><td></td><td><code>View.CsvQuoteNone</code></td></tr>
+<tr><td>Redraw</td><td><kbd>F5</kbd></td><td><code>View.Redraw</code></td></tr>
+<tr><td>Larger font</td><td></td><td><code>View.LargerFont</code></td></tr>
+<tr><td>Smaller font</td><td></td><td><code>View.SmallerFont</code></td></tr>
+<tr><td>Toggle outline</td><td></td><td><code>View.ToggleOutline</code></td></tr>
+</tbody>
+</table>
+</div>
+<h2 id="tools">Tools</h2>
+<div class="table">
+<table class="commands">
+<thead><tr><th>Command</th><th>Key</th><th>Identifier</th></tr></thead>
+<tbody>
+<tr><td>Key macro ▸ Start recording</td><td><kbd>Shift+Ctrl+M</kbd></td><td><code>Tools.KeyMacroRecord</code></td></tr>
+<tr><td>Key macro ▸ Run</td><td><kbd>Shift+Ctrl+L</kbd></td><td><code>Tools.KeyMacroRun</code></td></tr>
+<tr><td>Key macro ▸ Save</td><td><kbd>Ctrl+M</kbd></td><td><code>Tools.KeyMacroSave</code></td></tr>
+<tr><td>Key macro ▸ Load</td><td><kbd>Ctrl+L</kbd></td><td><code>Tools.KeyMacroLoad</code></td></tr>
+<tr><td>Auto-complete</td><td><kbd>Ctrl+Space</kbd> <kbd>Ctrl+/</kbd></td><td><code>Tools.AutoComplete</code></td></tr>
+<tr><td>Compare files</td><td><kbd>Ctrl+Enter</kbd></td><td><code>Tools.CompareFiles</code></td></tr>
+<tr><td>Show differences</td><td></td><td><code>Tools.ShowDifferences</code></td></tr>
+<tr><td>Clear differences</td><td></td><td><code>Tools.ClearDifferences</code></td></tr>
+<tr><td>External command</td><td><kbd>Ctrl+F5</kbd></td><td><code>Tools.ExternalCommand</code></td></tr>
+<tr><td>Run in SQL*Plus</td><td></td><td><code>Tools.RunInSqlPlus</code></td></tr>
+<tr><td>Switch to SQL*Plus</td><td><kbd>Shift+F11</kbd></td><td><code>Tools.SwitchToSqlPlus</code></td></tr>
+<tr><td>Common settings</td><td><kbd>Ctrl+6</kbd></td><td><code>Tools.CommonSettings</code></td></tr>
+<tr><td>File type list</td><td><kbd>Ctrl+4</kbd></td><td><code>Tools.FileTypeList</code></td></tr>
+<tr><td>File type settings</td><td><kbd>Ctrl+5</kbd></td><td><code>Tools.FileTypeSettings</code></td></tr>
+<tr><td>Font</td><td><kbd>Ctrl+7</kbd></td><td><code>Tools.FontSettings</code></td></tr>
+<tr><td>Manage history</td><td></td><td><code>Tools.ManageHistory</code></td></tr>
+<tr><td>Profile manager</td><td></td><td><code>Tools.ProfileManager</code></td></tr>
+<tr><td>Copy key bindings list</td><td><kbd>Ctrl+Q</kbd></td><td><code>Tools.CopyKeyBindings</code></td></tr>
+</tbody>
+</table>
+</div>
+<h2 id="window">Window</h2>
+<div class="table">
+<table class="commands">
+<thead><tr><th>Command</th><th>Key</th><th>Identifier</th></tr></thead>
+<tbody>
+<tr><td>Next window</td><td><kbd>Ctrl+Tab</kbd></td><td><code>Window.NextWindow</code></td></tr>
+<tr><td>Previous window</td><td><kbd>Shift+Ctrl+Tab</kbd></td><td><code>Window.PreviousWindow</code></td></tr>
+<tr><td>Window list</td><td></td><td><code>Window.WindowList</code></td></tr>
+<tr><td>Manage windows</td><td></td><td><code>Window.ManageWindows</code></td></tr>
+<tr><td>Output</td><td></td><td><code>Window.Output</code></td></tr>
+<tr><td>Cascade</td><td><kbd>Ctrl+Alt+E</kbd></td><td><code>Window.Cascade</code></td></tr>
+<tr><td>Show windows stacked</td><td><kbd>Ctrl+Alt+H</kbd></td><td><code>Window.TileStacked</code></td></tr>
+<tr><td>Show windows side by side</td><td><kbd>Ctrl+Alt+T</kbd></td><td><code>Window.TileSideBySide</code></td></tr>
+<tr><td>Maximize vertically</td><td><kbd>Shift+Ctrl+Alt+↑</kbd></td><td><code>Window.MaximizeVertically</code></td></tr>
+<tr><td>Maximize horizontally</td><td><kbd>Shift+Ctrl+Alt+→</kbd></td><td><code>Window.MaximizeHorizontally</code></td></tr>
+<tr><td>Minimize all</td><td><kbd>Shift+Ctrl+Alt+↓</kbd></td><td><code>Window.MinimizeAll</code></td></tr>
+<tr><td>Always on top</td><td></td><td><code>Window.AlwaysOnTop</code></td></tr>
+<tr><td>Tabs ▸ Group windows</td><td></td><td><code>Window.GroupWindows</code></td></tr>
+<tr><td>Tabs ▸ Close tabs to the left</td><td></td><td><code>Window.CloseTabsLeft</code></td></tr>
+<tr><td>Tabs ▸ Close tabs to the right</td><td></td><td><code>Window.CloseTabsRight</code></td></tr>
+<tr><td>Tabs ▸ Next group</td><td></td><td><code>Window.NextGroup</code></td></tr>
+<tr><td>Tabs ▸ Previous group</td><td></td><td><code>Window.PreviousGroup</code></td></tr>
+<tr><td>Tabs ▸ Move tab left</td><td></td><td><code>Window.MoveTabLeft</code></td></tr>
+<tr><td>Tabs ▸ Move tab right</td><td></td><td><code>Window.MoveTabRight</code></td></tr>
+<tr><td>Tabs ▸ Move to new group</td><td></td><td><code>Window.MoveToNewGroup</code></td></tr>
+<tr><td>Tabs ▸ Move to previous group</td><td></td><td><code>Window.MoveToPreviousGroup</code></td></tr>
+<tr><td>Tabs ▸ Move to next group</td><td></td><td><code>Window.MoveToNextGroup</code></td></tr>
+<tr><td>Close all</td><td><kbd>Shift+Alt+F4</kbd></td><td><code>Window.CloseAll</code></td></tr>
+<tr><td>Close others</td><td></td><td><code>Window.CloseOthers</code></td></tr>
+</tbody>
+</table>
+</div>
+<h2 id="help">Help</h2>
+<div class="table">
+<table class="commands">
+<thead><tr><th>Command</th><th>Key</th><th>Identifier</th></tr></thead>
+<tbody>
+<tr><td>Help contents</td><td><kbd>Alt+F1</kbd></td><td><code>Help.Contents</code></td></tr>
+<tr><td>Search help</td><td><kbd>Shift+Alt+F1</kbd></td><td><code>Help.Search</code></td></tr>
+<tr><td>Command list</td><td></td><td><code>Help.CommandList</code></td></tr>
+<tr><td>External help</td><td><kbd>Ctrl+F1</kbd></td><td><code>Help.ExternalHelp</code></td></tr>
+<tr><td>External HTML help</td><td><kbd>F1</kbd></td><td><code>Help.ExternalHtmlHelp</code></td></tr>
+<tr><td>About</td><td><kbd>Shift+Ctrl+F1</kbd></td><td><code>Help.About</code></td></tr>
+<tr><td>Copy description</td><td></td><td><code>Help.CopyKeywordHelp</code></td></tr>
+<tr><td>Open dictionary</td><td></td><td><code>Help.OpenKeywordDictionary</code></td></tr>
+</tbody>
+</table>
+</div>
+<h2 id="menu">Menus</h2>
+<div class="table">
+<table class="commands">
+<thead><tr><th>Command</th><th>Key</th><th>Identifier</th></tr></thead>
+<tbody>
+<tr><td>Context menu</td><td><kbd>Apps</kbd> (also with Shift, Ctrl, or Alt) <kbd>RightClick</kbd> (also with Shift, Ctrl, or Alt)</td><td><code>Menu.ContextMenu</code></td></tr>
+<tr><td>Tab menu</td><td><kbd>Shift+Ctrl+4</kbd></td><td><code>Menu.TabMenu</code></td></tr>
+<tr><td>Menu 1</td><td><kbd>Alt+1</kbd></td><td><code>Menu.Menu1</code></td></tr>
+<tr><td>Menu 2</td><td><kbd>Alt+2</kbd></td><td><code>Menu.Menu2</code></td></tr>
+<tr><td>Menu 3</td><td><kbd>Alt+3</kbd></td><td><code>Menu.Menu3</code></td></tr>
+<tr><td>Menu 4</td><td><kbd>Alt+4</kbd></td><td><code>Menu.Menu4</code></td></tr>
+<tr><td>Menu 5</td><td><kbd>Alt+5</kbd></td><td><code>Menu.Menu5</code></td></tr>
+<tr><td>Menu 6</td><td><kbd>Alt+6</kbd></td><td><code>Menu.Menu6</code></td></tr>
+<tr><td>Menu 7</td><td><kbd>Alt+7</kbd></td><td><code>Menu.Menu7</code></td></tr>
+<tr><td>Menu 8</td><td><kbd>Alt+8</kbd></td><td><code>Menu.Menu8</code></td></tr>
+<tr><td>Menu 9</td><td><kbd>Alt+9</kbd></td><td><code>Menu.Menu9</code></td></tr>
+<tr><td>Menu 10</td><td><kbd>Alt+0</kbd></td><td><code>Menu.Menu10</code></td></tr>
+<tr><td>Menu 11</td><td><kbd>Shift+Alt+1</kbd></td><td><code>Menu.Menu11</code></td></tr>
+<tr><td>Menu 12</td><td><kbd>Shift+Alt+2</kbd></td><td><code>Menu.Menu12</code></td></tr>
+<tr><td>Menu 13</td><td><kbd>Shift+Alt+3</kbd></td><td><code>Menu.Menu13</code></td></tr>
+<tr><td>Menu 14</td><td><kbd>Shift+Alt+4</kbd></td><td><code>Menu.Menu14</code></td></tr>
+<tr><td>Menu 15</td><td><kbd>Shift+Alt+5</kbd></td><td><code>Menu.Menu15</code></td></tr>
+<tr><td>Menu 16</td><td><kbd>Shift+Alt+6</kbd></td><td><code>Menu.Menu16</code></td></tr>
+<tr><td>Menu 17</td><td><kbd>Shift+Alt+7</kbd></td><td><code>Menu.Menu17</code></td></tr>
+<tr><td>Menu 18</td><td><kbd>Shift+Alt+8</kbd></td><td><code>Menu.Menu18</code></td></tr>
+<tr><td>Menu 19</td><td><kbd>Shift+Alt+9</kbd></td><td><code>Menu.Menu19</code></td></tr>
+<tr><td>Menu 20</td><td><kbd>Shift+Alt+0</kbd></td><td><code>Menu.Menu20</code></td></tr>
+<tr><td>Menu 21</td><td><kbd>Shift+Ctrl+1</kbd></td><td><code>Menu.Menu21</code></td></tr>
+<tr><td>Menu 22</td><td></td><td><code>Menu.Menu22</code></td></tr>
+<tr><td>Menu 23</td><td><kbd>Shift+Ctrl+3</kbd></td><td><code>Menu.Menu23</code></td></tr>
+</tbody>
+</table>
+</div>
+<h2 id="table">Table view</h2>
+<div class="table">
+<table class="commands">
+<thead><tr><th>Command</th><th>Key</th><th>Identifier</th></tr></thead>
+<tbody>
+<tr><td>Table ▸ Insert rows or columns</td><td><kbd>Ctrl+Num +</kbd> <kbd>Shift+Ctrl+=</kbd> <kbd>Shift+Ctrl+Num +</kbd></td><td><code>Table.InsertRowsOrColumns</code></td></tr>
+<tr><td>Table ▸ Delete rows or columns</td><td><kbd>Ctrl+-</kbd> <kbd>Ctrl+Num -</kbd></td><td><code>Table.DeleteRowsOrColumns</code></td></tr>
+<tr><td>Move cell ▸ Left</td><td><kbd>←</kbd></td><td><code>Table.CellLeft</code></td></tr>
+<tr><td>Move cell ▸ Right</td><td><kbd>→</kbd></td><td><code>Table.CellRight</code></td></tr>
+<tr><td>Move cell ▸ Up</td><td><kbd>↑</kbd></td><td><code>Table.CellUp</code></td></tr>
+<tr><td>Move cell ▸ Down</td><td><kbd>↓</kbd></td><td><code>Table.CellDown</code></td></tr>
+<tr><td>Move cell ▸ Left edge</td><td><kbd>Ctrl+←</kbd></td><td><code>Table.CellLeftEdge</code></td></tr>
+<tr><td>Move cell ▸ Right edge</td><td><kbd>Ctrl+→</kbd></td><td><code>Table.CellRightEdge</code></td></tr>
+<tr><td>Move cell ▸ Top edge</td><td><kbd>Ctrl+↑</kbd></td><td><code>Table.CellTopEdge</code></td></tr>
+<tr><td>Move cell ▸ Bottom edge</td><td><kbd>Ctrl+↓</kbd></td><td><code>Table.CellBottomEdge</code></td></tr>
+<tr><td>Move cell ▸ Row start</td><td><kbd>Home</kbd></td><td><code>Table.CellRowStart</code></td></tr>
+<tr><td>Move cell ▸ Table start</td><td><kbd>Ctrl+Home</kbd></td><td><code>Table.CellTableStart</code></td></tr>
+<tr><td>Move cell ▸ Table end</td><td><kbd>Ctrl+End</kbd></td><td><code>Table.CellTableEnd</code></td></tr>
+<tr><td>Move cell ▸ Page up</td><td><kbd>PageUp</kbd></td><td><code>Table.CellPageUp</code></td></tr>
+<tr><td>Move cell ▸ Page down</td><td><kbd>PageDown</kbd></td><td><code>Table.CellPageDown</code></td></tr>
+<tr><td>Move cell ▸ Page left</td><td><kbd>Alt+PageUp</kbd></td><td><code>Table.CellPageLeft</code></td></tr>
+<tr><td>Move cell ▸ Page right</td><td><kbd>Alt+PageDown</kbd></td><td><code>Table.CellPageRight</code></td></tr>
+<tr><td>Move cell ▸ Next (Enter)</td><td><kbd>Enter</kbd></td><td><code>Table.CellNextEnter</code></td></tr>
+<tr><td>Move cell ▸ Previous (Enter)</td><td><kbd>Shift+Enter</kbd></td><td><code>Table.CellPreviousEnter</code></td></tr>
+<tr><td>Move cell ▸ Next (Tab)</td><td><kbd>Tab</kbd></td><td><code>Table.CellNextTab</code></td></tr>
+<tr><td>Move cell ▸ Previous (Tab)</td><td><kbd>Shift+Tab</kbd></td><td><code>Table.CellPreviousTab</code></td></tr>
+<tr><td>Extend cell selection ▸ Left</td><td><kbd>Shift+←</kbd></td><td><code>Table.ExtendLeft</code></td></tr>
+<tr><td>Extend cell selection ▸ Right</td><td><kbd>Shift+→</kbd></td><td><code>Table.ExtendRight</code></td></tr>
+<tr><td>Extend cell selection ▸ Up</td><td><kbd>Shift+↑</kbd></td><td><code>Table.ExtendUp</code></td></tr>
+<tr><td>Extend cell selection ▸ Down</td><td><kbd>Shift+↓</kbd></td><td><code>Table.ExtendDown</code></td></tr>
+<tr><td>Extend cell selection ▸ Left edge</td><td><kbd>Shift+Ctrl+←</kbd></td><td><code>Table.ExtendLeftEdge</code></td></tr>
+<tr><td>Extend cell selection ▸ Right edge</td><td><kbd>Shift+Ctrl+→</kbd></td><td><code>Table.ExtendRightEdge</code></td></tr>
+<tr><td>Extend cell selection ▸ Top edge</td><td><kbd>Shift+Ctrl+↑</kbd></td><td><code>Table.ExtendTopEdge</code></td></tr>
+<tr><td>Extend cell selection ▸ Bottom edge</td><td><kbd>Shift+Ctrl+↓</kbd></td><td><code>Table.ExtendBottomEdge</code></td></tr>
+<tr><td>Extend cell selection ▸ Row start</td><td><kbd>Shift+Home</kbd></td><td><code>Table.ExtendRowStart</code></td></tr>
+<tr><td>Extend cell selection ▸ Table start</td><td><kbd>Shift+Ctrl+Home</kbd></td><td><code>Table.ExtendTableStart</code></td></tr>
+<tr><td>Extend cell selection ▸ Table end</td><td><kbd>Shift+Ctrl+End</kbd></td><td><code>Table.ExtendTableEnd</code></td></tr>
+<tr><td>Extend cell selection ▸ Page up</td><td><kbd>Shift+PageUp</kbd></td><td><code>Table.ExtendPageUp</code></td></tr>
+<tr><td>Extend cell selection ▸ Page down</td><td><kbd>Shift+PageDown</kbd></td><td><code>Table.ExtendPageDown</code></td></tr>
+<tr><td>Extend cell selection ▸ Page left</td><td><kbd>Shift+Alt+PageUp</kbd></td><td><code>Table.ExtendPageLeft</code></td></tr>
+<tr><td>Extend cell selection ▸ Page right</td><td><kbd>Shift+Alt+PageDown</kbd></td><td><code>Table.ExtendPageRight</code></td></tr>
+<tr><td>Table ▸ Select column</td><td><kbd>Ctrl+Space</kbd></td><td><code>Table.SelectColumn</code></td></tr>
+<tr><td>Table ▸ Select row</td><td><kbd>Shift+Space</kbd></td><td><code>Table.SelectRow</code></td></tr>
+<tr><td>Table ▸ Select all</td><td><kbd>Ctrl+A</kbd></td><td><code>Table.SelectAll</code></td></tr>
+<tr><td>Table ▸ Clear selection</td><td><kbd>Esc</kbd></td><td><code>Table.ClearSelection</code></td></tr>
+<tr><td>Table ▸ Edit cell</td><td><kbd>F2</kbd></td><td><code>Table.EditCell</code></td></tr>
+<tr><td>Table ▸ Clear and type</td><td><kbd>Backspace</kbd></td><td><code>Table.ClearAndType</code></td></tr>
+<tr><td>Table ▸ Clear cells</td><td><kbd>Delete</kbd></td><td><code>Table.ClearCells</code></td></tr>
+</tbody>
+</table>
+</div>
+<!-- generated:end -->
+</main>
+</body>
+</html>

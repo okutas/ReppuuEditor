@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>キーワード検索 - 烈風エディタ ヘルプ</title>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="top">
+<nav>
+<span class="product">烈風エディタ ヘルプ</span>
+<a href="index.html">目次</a>
+<a href="search.html">キーワード検索</a>
+<a href="commands.html">コマンド一覧</a>
+</nav>
+</header>
+<main class="search">
+<h1>キーワード検索</h1>
+<label for="query">探したい語を入力してください。空白で区切ると、すべての語を含むものを探します。</label>
+<input id="query" type="search" autocomplete="off" spellcheck="false">
+<p class="status" id="status" role="status" data-none="見つかりませんでした。別の言い方や、短い語で試してください。" data-count="{0} 件見つかりました。" data-over="{0} 件見つかりました。はじめの {1} 件を表示しています。"></p>
+<ul class="results" id="results"></ul>
+<noscript><p>このブラウザーではスクリプトが止められているため、検索できません。<a href="index.html">目次</a>から探してください。</p></noscript>
+</main>
+<script src="search-data.js"></script>
+<script src="../search.js"></script>
+</body>
+</html>

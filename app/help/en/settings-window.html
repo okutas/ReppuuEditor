@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Common settings: Window - Reppuu Editor Help</title>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="top">
+<nav>
+<span class="product">Reppuu Editor Help</span>
+<a href="index.html">Contents</a>
+<a href="search.html">Search</a>
+<a href="commands.html">Command List</a>
+</nav>
+</header>
+<main>
+<h1>Common settings: Window</h1>
+<p>What is shown on the screen, the theme, the display language, the font, and the format of the title bar. To open this page, choose <b>Tools ▸ Common settings...</b> (<kbd>Ctrl+6</kbd>) and select <b>Window</b>.</p>
+<!-- generated:begin -->
+<nav class="toc">
+<p>On this page</p>
+<ul>
+<li><a href="#basic">Basic</a></li>
+<li><a href="#function-keys">Function keys and minimap</a></li>
+<li><a href="#ruler-lines">Ruler and line numbers</a></li>
+<li><a href="#language">Language</a></li>
+<li><a href="#font">Font</a></li>
+<li><a href="#split">Split window</a></li>
+<li><a href="#title-bar">Title bar</a></li>
+<li><a href="#title-format">Title formats</a></li>
+</ul>
+</nav>
+<h2 id="basic">Basic</h2>
+<div class="table">
+<table class="settings">
+<thead><tr><th>Item</th><th>Description</th><th>Default</th><th>Settings file key</th></tr></thead>
+<tbody>
+<tr><td>Show toolbar</td><td>Shows the toolbar. You can also switch it with <b>View ▸ Toolbar</b> (<kbd>Ctrl+1</kbd>).</td><td>On</td><td><code>view.toolbar</code></td></tr>
+<tr><td>Show status bar</td><td>Shows the status bar. You can also switch it with <b>View ▸ Status bar</b> (<kbd>Ctrl+3</kbd>).</td><td>On</td><td><code>view.status_bar</code></td></tr>
+<tr><td>Show horizontal scroll bar</td><td>Shows a scroll bar below the text for moving sideways.</td><td>On</td><td><code>view.hscrollbar</code></td></tr>
+<tr><td>Show icons in menus</td><td>Shows the same icons as the toolbar to the left of the menu items.</td><td>Off</td><td><code>view.menu_icon</code></td></tr>
+<tr><td>Theme</td><td>The brightness of the screen. <b>Use system setting</b> follows the setting of Windows.</td><td>Use system setting</td><td><code>ui.theme</code></td></tr>
+<tr><td>Window position and size</td><td>Opens a dialog for the position and size of the window at startup. The next 7 items are set in that dialog.</td><td></td><td></td></tr>
+<tr><td>Startup position</td><td><b>Default</b> leaves the position to Windows. <b>Use last position</b> opens the window where it was last used. <b>Custom</b> opens it at the X and Y positions below.</td><td>Default</td><td><code>window.position_mode</code></td></tr>
+<tr><td>X position</td><td>The distance from the left of the screen when <b>Custom</b> is selected.</td><td>0 (-32768 to 32767)</td><td><code>window.x</code></td></tr>
+<tr><td>Y position</td><td>The distance from the top of the screen when <b>Custom</b> is selected.</td><td>0 (-32768 to 32767)</td><td><code>window.y</code></td></tr>
+<tr><td>Size</td><td><b>Default</b> opens the window at a fixed size. <b>Use last size</b> opens it at the size it was last used. <b>Custom</b> opens it at the width and height below.</td><td>Use last size</td><td><code>window.size_mode</code></td></tr>
+<tr><td>Startup state</td><td>Whether to open the window at its normal size or maximized. With <b>Use last size</b>, the last state is used.</td><td>Normal</td><td><code>window.state</code></td></tr>
+<tr><td>Width</td><td>The width when <b>Custom</b> is selected.</td><td>1000 (200 to 20000)</td><td><code>window.width</code></td></tr>
+<tr><td>Height</td><td>The height when <b>Custom</b> is selected.</td><td>700 (200 to 20000)</td><td><code>window.height</code></td></tr>
+</tbody>
+</table>
+</div>
+<h2 id="function-keys">Function keys and minimap</h2>
+<div class="table">
+<table class="settings">
+<thead><tr><th>Item</th><th>Description</th><th>Default</th><th>Settings file key</th></tr></thead>
+<tbody>
+<tr><td>Show function keys</td><td>Shows a bar of buttons for the commands assigned to <kbd>F1</kbd> to <kbd>F12</kbd>. While you hold down <kbd>Shift</kbd> or a similar key, the buttons change to the commands for that combination.</td><td>Off</td><td><code>view.function_keys</code></td></tr>
+<tr><td>Function key position</td><td>Whether the bar is shown at the top or the bottom of the window.</td><td>Bottom</td><td><code>view.function_keys_position</code></td></tr>
+<tr><td>Buttons per group</td><td>How many buttons to put in each group. A small gap is left between groups.</td><td>4 (1 to 12)</td><td><code>view.function_keys_group</code></td></tr>
+<tr><td>Enable minimap</td><td>Shows a small picture of the whole document to the right of the text. You can also switch it with <b>View ▸ Minimap</b>.</td><td>Off</td><td><code>view.minimap</code></td></tr>
+<tr><td>Minimap width</td><td>The width of the minimap.</td><td>150 (40 to 400)</td><td><code>view.minimap_width</code></td></tr>
+</tbody>
+</table>
+</div>
+<h2 id="ruler-lines">Ruler and line numbers</h2>
+<div class="table">
+<table class="settings">
+<thead><tr><th>Item</th><th>Description</th><th>Default</th><th>Settings file key</th></tr></thead>
+<tbody>
+<tr><td>Ruler height</td><td>The height of the ruler. If you set it to 0, it is the same as the height of a line of text.</td><td>0 (0 to 100)</td><td><code>view.ruler_height</code></td></tr>
+<tr><td>Spacing between ruler and text</td><td>The gap between the ruler and the text.</td><td>0 (0 to 100)</td><td><code>view.ruler_gap</code></td></tr>
+<tr><td>Spacing between line numbers and text</td><td>The gap between the line numbers and the text.</td><td>0 (0 to 100)</td><td><code>view.line_number_gap</code></td></tr>
+</tbody>
+</table>
+</div>
+<h2 id="language">Language</h2>
+<div class="table">
+<table class="settings">
+<thead><tr><th>Item</th><th>Description</th><th>Default</th><th>Settings file key</th></tr></thead>
+<tbody>
+<tr><td>Display language</td><td>The language of the menus and dialogs. A change takes effect the next time the program starts. You can add more languages with language files.</td><td>Use system setting</td><td><code>ui.language</code></td></tr>
+<tr><td>Export language file template</td><td>Writes a file that you can use as a starting point for changing the wording on the screen. For how to use it, see <a href="customize.html#language">Customizing</a>.</td><td></td><td></td></tr>
+</tbody>
+</table>
+</div>
+<h2 id="font">Font</h2>
+<div class="table">
+<table class="settings">
+<thead><tr><th>Item</th><th>Description</th><th>Default</th><th>Settings file key</th></tr></thead>
+<tbody>
+<tr><td>Font face</td><td>The font of the text. Choose it with the <b>Font...</b> button. You can also change it with <b>Tools ▸ Font...</b> (<kbd>Ctrl+7</kbd>).</td><td>ＭＳ ゴシック</td><td><code>font.face</code></td></tr>
+<tr><td>Font size</td><td>The size of the text, in points.</td><td>11 (6 to 72)</td><td><code>font.size</code></td></tr>
+<tr><td>Ambiguous-width characters</td><td>Whether characters whose width depends on the font, such as "○" and "α", are counted as half-width or full-width. Change this if columns do not line up.</td><td>Match font</td><td><code>view.ambiguous_width</code></td></tr>
+</tbody>
+</table>
+</div>
+<h2 id="split">Split window</h2>
+<div class="table">
+<table class="settings">
+<thead><tr><th>Item</th><th>Description</th><th>Default</th><th>Settings file key</th></tr></thead>
+<tbody>
+<tr><td>Sync vertical scrolling</td><td>When you scroll one part of a split screen up or down, the other part scrolls with it.</td><td>On</td><td><code>split.sync_vscroll</code></td></tr>
+<tr><td>Sync horizontal scrolling</td><td>When you scroll one part of a split screen left or right, the other part scrolls with it.</td><td>On</td><td><code>split.sync_hscroll</code></td></tr>
+</tbody>
+</table>
+</div>
+<h2 id="title-bar">Title bar</h2>
+<div class="table">
+<table class="settings">
+<thead><tr><th>Item</th><th>Description</th><th>Default</th><th>Settings file key</th></tr></thead>
+<tbody>
+<tr><td>When active</td><td>The format of the title bar of the window you are using. If you leave it empty, the default format is used.</td><td>${U?*$}${w?$h$:$h$:$f$} - $A$q$m</td><td><code>view.title_active</code></td></tr>
+<tr><td>When inactive</td><td>The format of the title bar of windows you are not using.</td><td>${U?*$}${w?$h$:$h$:$f$} - $A$q$m</td><td><code>view.title_inactive</code></td></tr>
+</tbody>
+</table>
+</div>
+<!-- generated:end -->
+
+<h2 id="title-format">Title formats</h2>
+<p>You can use the following symbols for the title bar and for <b>Tab title</b> on the <a href="settings-tab_bar.html">Tab bar</a> page. Each symbol is replaced with its contents when it is shown.</p>
+<div class="table">
+<table>
+<thead><tr><th>Symbol</th><th>What it is replaced with</th></tr></thead>
+<tbody>
+<tr><td><code>$f</code></td><td>File name</td></tr>
+<tr><td><code>$g</code></td><td>File name without the extension</td></tr>
+<tr><td><code>$b</code></td><td>Extension</td></tr>
+<tr><td><code>$F</code></td><td>Full path</td></tr>
+<tr><td><code>$/</code></td><td>Full path with <code>\</code> changed to <code>/</code></td></tr>
+<tr><td><code>$N</code></td><td>Shortened full path. How it is shortened is set on the <a href="settings-display.html">File name display</a> page</td></tr>
+<tr><td><code>$e</code>, <code>$E</code></td><td>Folder that contains the file. <code>$E</code> is the shortened form</td></tr>
+<tr><td><code>$n</code></td><td>Number of a document that has no name. Empty for the first one</td></tr>
+<tr><td><code>$A</code>, <code>$V</code></td><td>"Reppuu Editor", version</td></tr>
+<tr><td><code>$B</code></td><td>Name of the file type</td></tr>
+<tr><td><code>$C</code></td><td>Selected text, or the word at the cursor if nothing is selected</td></tr>
+<tr><td><code>$x</code>, <code>$y</code></td><td>Column (in bytes) and line of the cursor</td></tr>
+<tr><td><code>$d</code>, <code>$t</code></td><td>Today's date, current time. The time does not keep running like a clock</td></tr>
+<tr><td><code>$D</code>, <code>$T</code></td><td>Date and time the file was last modified</td></tr>
+<tr><td><code>$h</code></td><td>Name of a window with Grep results or of the Output window</td></tr>
+<tr><td><code>$m</code></td><td>The ones that apply out of "(View mode)", "(Read only)", and "[Recording macro]"</td></tr>
+<tr><td><code>$q</code></td><td>"(Recovered)" for a recovered document</td></tr>
+<tr><td><code>$S</code>, <code>$I</code></td><td>Full paths of the Reppuu Editor program file and of the settings file</td></tr>
+<tr><td><code>$&lt;profile&gt;</code></td><td>Name of the profile in use</td></tr>
+<tr><td><code>$$</code></td><td>The character <code>$</code></td></tr>
+</tbody>
+</table>
+</div>
+<p>In tab titles, <code>$C</code>, <code>$x</code>, and <code>$y</code> are empty.</p>
+<h3 id="title-condition">Change the title depending on the situation</h3>
+<p>Write <code>${condition?text if true$:text if false$}</code> to show different text depending on the situation.</p>
+<div class="table">
+<table>
+<thead><tr><th>Condition</th><th>True when</th></tr></thead>
+<tbody>
+<tr><td><code>U</code></td><td>There are unsaved changes</td></tr>
+<tr><td><code>M</code></td><td>A key macro is being recorded in this window</td></tr>
+<tr><td><code>I</code></td><td>You are not using the window</td></tr>
+<tr><td><code>R</code></td><td>Takes three texts, for view mode, read only, and neither, in that order</td></tr>
+<tr><td><code>w</code></td><td>Takes three texts, for Grep results, the Output window, and ordinary documents, in that order</td></tr>
+</tbody>
+</table>
+</div>
+<p>Example: <code>${U?*$}$f - $A</code> becomes "*memo.txt - Reppuu Editor" when there are changes, and "memo.txt - Reppuu Editor" when there are none.</p>
+</main>
+</body>
+</html>

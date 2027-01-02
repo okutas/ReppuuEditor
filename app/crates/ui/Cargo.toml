@@ -1,0 +1,21 @@
+# パネルのコントロール(入力欄・チェック・ラジオ・ボタン)とそのコンテナ(OS 非依存。windows crate・winit は使わない)
+[package]
+name = "reppuu-ui"
+version.workspace = true
+edition.workspace = true
+publish.workspace = true
+
+[dependencies]
+reppuu-platform = { path = "../platform" }
+reppuu-core = { path = "../core" }
+# 桁の計算(Columns)と変換中の文字列(Preedit)
+reppuu-view = { path = "../view" }
+# 入力欄の文字を本文と同じ見た目で描画する(往復変換しない SJIS コードを表す文字は本来の文字、退避した文字は「?」)
+reppuu-encoding = { path = "../encoding" }
+
+[[test]]
+name = "ui"
+path = "../../test/ui/integration/ui.rs"
+
+[lints]
+workspace = true

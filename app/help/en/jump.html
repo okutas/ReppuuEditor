@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jumping - Reppuu Editor Help</title>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="top">
+<nav>
+<span class="product">Reppuu Editor Help</span>
+<a href="index.html">Contents</a>
+<a href="search.html">Search</a>
+<a href="commands.html">Command List</a>
+</nav>
+</header>
+<main>
+<h1>Jumping</h1>
+<p>This page explains how to go straight to a certain line, a place you marked, a heading, or another file.</p>
+<!-- generated:begin -->
+<nav class="toc">
+<p>On this page</p>
+<ul>
+<li><a href="#line">Go to a line number</a></li>
+<li><a href="#history">Return to where you were</a></li>
+<li><a href="#bookmark">Bookmarks</a></li>
+<li><a href="#outline">Outline</a></li>
+<li><a href="#tag">Tag jump</a></li>
+<li><a href="#others">Other places to go</a></li>
+<li><a href="#rule-file">Outline rule files</a></li>
+</ul>
+</nav>
+<!-- generated:end -->
+
+<h2 id="line">Go to a line number</h2>
+<p>Choose <b>Go ▸ Go to line...</b> (<kbd>Ctrl+J</kbd>), enter the number, and press <kbd>Enter</kbd>. To count each line as wrapped on the screen, select <b>Use Layout</b>.</p>
+
+<h2 id="history">Return to where you were</h2>
+<p>When you move by searching or jumping, the place you were before is remembered automatically. Go back with <b>Go ▸ Back</b> (<kbd>Alt+P</kbd>) and forward with <b>Forward</b> (<kbd>Alt+N</kbd>). To remember the current place yourself, choose <b>Add position to history</b>.</p>
+
+<h2 id="bookmark">Bookmarks</h2>
+<p>Mark lines so that you can come back to them later. The line numbers of marked lines are shown in a different color.</p>
+<div class="table">
+<table>
+<thead><tr><th>To do this</th><th>Press</th></tr></thead>
+<tbody>
+<tr><td>Add or remove a bookmark</td><td><kbd>Ctrl+F2</kbd></td></tr>
+<tr><td>Go to the next or previous bookmark</td><td><kbd>F2</kbd>, <kbd>Shift+F2</kbd></td></tr>
+<tr><td>See a list of bookmarks</td><td><kbd>Alt+F2</kbd></td></tr>
+<tr><td>Remove all bookmarks</td><td><kbd>Shift+Ctrl+F2</kbd></td></tr>
+</tbody>
+</table>
+</div>
+<p>In the menus, these commands are in <b>Go ▸ Bookmarks</b>. Bookmarks are remembered after you close the file and are restored the next time you open it. You can also mark every line that matches a search with <b>Bookmark</b> in the find panel.</p>
+
+<h2 id="outline">Outline</h2>
+<p><b>View ▸ Outline</b> (<kbd>F11</kbd>) shows a list of headings or functions in a separate window. Double-click an item or press <kbd>Enter</kbd> to go to that place.</p>
+<ul>
+<li>What counts as a heading depends on the type of the file. You can change it on the <a href="type-screen.html#outline">Screen page of File type settings</a>.</li>
+<li>The list does not change by itself when you edit the document. Press <kbd>F11</kbd> again to update it.</li>
+<li>With the tabs at the top of the window, you can switch to the list of bookmarks and to the <a href="external.html#file-tree">file tree</a>.</li>
+</ul>
+<h3 id="outline-dock">Dock the window inside the editor window</h3>
+<p>Drag the title of the outline window close to the left, right, top, or bottom edge of the editor window and release it. The window is then attached to that edge. You can also use <b>Dock Left</b> and the other commands in the ▼ menu of the window. To detach it, choose <b>Floating</b>.</p>
+<p>In the same menu, you can choose whether the position is the same for all files (<b>Use Common Docking Layout</b>) or different for each type of file (<b>Use Type Docking Layout</b>).</p>
+
+<h2 id="tag">Tag jump</h2>
+<p>Tag jump reads the file name and line number written on the line at the cursor, and opens that place in the file. Jump with <b>Go ▸ Tag jump</b> (<kbd>F12</kbd>), and return with <b>Tag jump back</b> (<kbd>Shift+F12</kbd>).</p>
+<div class="table">
+<table>
+<thead><tr><th>Example of a line</th><th>What opens</th></tr></thead>
+<tbody>
+<tr><td><code>C:\work\a.txt(12,5): …</code></td><td>Line 12, character 5. The results of Grep are also in this form</td></tr>
+<tr><td><code>a.c(12): …</code>, <code>a.c 12</code></td><td>Line 12</td></tr>
+<tr><td><code>a.txt</code></td><td>The top of the file</td></tr>
+<tr><td><code>#include "a.h"</code></td><td>a.h in the same folder</td></tr>
+</tbody>
+</table>
+</div>
+
+<h3 id="tag-file">Go to the definition of a function with a tag file</h3>
+<p>If you create a tag file, which records where the functions and other names in a program are, you can jump from a name to its definition.</p>
+<ol>
+<li>Get <code>ctags.exe</code>, a program that creates tag files, and put it in the same folder as Reppuu Editor.</li>
+<li>Choose <b>Go ▸ Create tag file...</b>, select the folder that contains the program, and click <b>Create</b>.</li>
+<li>Put the cursor on a name and choose <b>Go ▸ Direct tag jump</b>. You can also press <kbd>F12</kbd>.</li>
+</ol>
+<ul>
+<li>If the same name is found in more than one place, choose one from the list.</li>
+<li>If you know only part of the name, use <b>Go ▸ Tag jump by keyword...</b>.</li>
+<li>Whether the tag files in the folders above are also searched is set on the <a href="settings-search.html#tag-range">Search page of Common settings</a>.</li>
+</ul>
+
+<h2 id="others">Other places to go</h2>
+<div class="table">
+<table>
+<thead><tr><th>To go here</th><th>Do this</th></tr></thead>
+<tbody>
+<tr><td>The matching bracket</td><td>Go ▸ Matching bracket (<kbd>Ctrl+[</kbd>)</td></tr>
+<tr><td>Lines you changed</td><td>Go ▸ Next change, Previous change. The line numbers of changed lines are shown in a different color</td></tr>
+<tr><td>Lines that differ from another file</td><td>Go ▸ Next difference, Previous difference. For how to show the differences, see <a href="compare.html">Comparing files</a></td></tr>
+<tr><td>The next heading on either side</td><td>Go ▸ Next outline item, Previous outline item. Show the outline first</td></tr>
+</tbody>
+</table>
+</div>
+
+<h2 id="rule-file">Outline rule files</h2>
+<p>To use lines of your own choosing as headings, write rules in a file. Then select the file under <b>Rule file</b> on the <a href="type-screen.html#outline">Screen page of File type settings</a>.</p>
+<p>On each line, write how the line begins and the name of its group, separated by <code>///</code> with a space on each side.</p>
+<pre>; Lines that begin with ";" are comments
+Chapter /// chapter,Lv=1
+= /// section,Lv=2
+- /// item,Lv=3</pre>
+<ul>
+<li>Lines that begin with that text become headings. You can write several beginnings separated by <code>,</code>.</li>
+<li><code>,Lv=number</code> sets the level. Groups with larger numbers go under groups with smaller numbers.</li>
+<li>If the name of the group is <code>Except</code>, the lines that match are not used as headings. Rules are checked from top to bottom, so write these first.</li>
+</ul>
+<div class="table">
+<table>
+<thead><tr><th>Special line</th><th>What it does</th></tr></thead>
+<tbody>
+<tr><td><code>;Mode=Regex</code></td><td>From the next line on, write <a href="regex.html">regular expressions</a> instead of the beginning of the line</td></tr>
+<tr><td><code>;Mode=RegexReplace</code></td><td>From the next line on, write "regular expression /// heading text /// group name". You can use <code>$1</code> and so on in the heading text</td></tr>
+<tr><td><code>;Title=name</code></td><td>Sets the title of the outline window</td></tr>
+<tr><td><code>;RegexOption=i</code></td><td>Ignores the difference between uppercase and lowercase in regular expressions</td></tr>
+</tbody>
+</table>
+</div>
+</main>
+</body>
+</html>

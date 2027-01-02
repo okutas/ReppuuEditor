@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Common settings: General - Reppuu Editor Help</title>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="top">
+<nav>
+<span class="product">Reppuu Editor Help</span>
+<a href="index.html">Contents</a>
+<a href="search.html">Search</a>
+<a href="commands.html">Command List</a>
+</nav>
+</header>
+<main>
+<h1>Common settings: General</h1>
+<p>How the cursor and scrolling work, the size of the history, confirmation when closing, and the notification area. To open this page, choose <b>Tools ▸ Common settings...</b> (<kbd>Ctrl+6</kbd>) and select <b>General</b>.</p>
+<!-- generated:begin -->
+<nav class="toc">
+<p>On this page</p>
+<ul>
+<li><a href="#cursor">Cursor</a></li>
+<li><a href="#caret-style">Cursor shape</a></li>
+<li><a href="#scroll">Scrolling</a></li>
+<li><a href="#history">History</a></li>
+<li><a href="#closing">Closing</a></li>
+<li><a href="#tray">Notification area</a></li>
+<li><a href="#tips">Tips</a></li>
+</ul>
+</nav>
+<h2 id="cursor">Cursor</h2>
+<div class="table">
+<table class="settings">
+<thead><tr><th>Item</th><th>Description</th><th>Default</th><th>Settings file key</th></tr></thead>
+<tbody>
+<tr><td>Free cursor</td><td>Lets you put the cursor to the right of the end of a line.</td><td>Off</td><td><code>general.free_cursor</code></td></tr>
+<tr><td>Stop at both ends of a word when moving by word</td><td>When you move by word with <kbd>Ctrl+←</kbd> and <kbd>Ctrl+→</kbd>, the cursor stops at both the start and the end of each word. When this is off, it stops only at the start.</td><td>Off</td><td><code>general.word_both_ends</code></td></tr>
+<tr><td>Stop at both ends of a paragraph when moving by paragraph</td><td>With <b>Previous paragraph</b> and <b>Next paragraph</b> in <b>Go ▸ Cursor</b>, the cursor stops at both the start and the end of each paragraph.</td><td>Off</td><td><code>general.para_both_ends</code></td></tr>
+<tr><td>Don't move the cursor when clicking to activate the window</td><td>When you click Reppuu Editor to return from another program, the cursor stays where it was.</td><td>Off</td><td><code>general.no_move_on_activate</code></td></tr>
+</tbody>
+</table>
+</div>
+<h2 id="caret-style">Cursor shape</h2>
+<div class="table">
+<table class="settings">
+<thead><tr><th>Item</th><th>Description</th><th>Default</th><th>Settings file key</th></tr></thead>
+<tbody>
+<tr><td>Cursor Style</td><td><b>Windows style</b> is a thin bar in insert mode and a box in overwrite mode. <b>MS-DOS style</b> is a low box in insert mode and a full box in overwrite mode.</td><td>Windows style</td><td><code>general.caret_style</code></td></tr>
+</tbody>
+</table>
+</div>
+<h2 id="scroll">Scrolling</h2>
+<div class="table">
+<table class="settings">
+<thead><tr><th>Item</th><th>Description</th><th>Default</th><th>Settings file key</th></tr></thead>
+<tbody>
+<tr><td>Number of lines per scroll</td><td>The number of lines to scroll at a time when the cursor moves off the screen, for example with <kbd>↑</kbd> and <kbd>↓</kbd>.</td><td>1 (1 to 100)</td><td><code>scroll.lines</code></td></tr>
+<tr><td>Slightly smoother scrolling</td><td>Makes scrolling with the wheel and the scroll bar slightly smoother.</td><td>Off</td><td><code>scroll.smooth</code></td></tr>
+<tr><td>Hold to page-scroll with the wheel</td><td>Hold down the selected key or button and turn the wheel to scroll one page at a time.</td><td>None</td><td><code>scroll.wheel_page_key</code></td></tr>
+<tr><td>Hold to scroll horizontally with the wheel</td><td>Hold down the selected key or button and turn the wheel to scroll sideways.</td><td>Shift key</td><td><code>scroll.wheel_hscroll_key</code></td></tr>
+<tr><td>Scroll until the last line reaches the top</td><td>Lets you scroll until the last line of the document is at the top of the screen. Use this if you like to write the end of a document in the upper part of the screen.</td><td>Off</td><td><code>view.scroll_past_end</code></td></tr>
+</tbody>
+</table>
+</div>
+<h2 id="history">History</h2>
+<div class="table">
+<table class="settings">
+<thead><tr><th>Item</th><th>Description</th><th>Default</th><th>Settings file key</th></tr></thead>
+<tbody>
+<tr><td>Maximum recent files</td><td>The number of files shown in <b>File ▸ Recent files</b>.</td><td>15 (0 to 36)</td><td><code>history.max_files</code></td></tr>
+<tr><td>Clear file history</td><td>Deletes all the records of recently used files after asking you to confirm.</td><td></td><td></td></tr>
+<tr><td>Maximum recent folders</td><td>The number of folders shown in <b>File ▸ Recent folders</b>.</td><td>15 (0 to 36)</td><td><code>history.max_folders</code></td></tr>
+<tr><td>Clear folder history</td><td>Deletes all the records of recently used folders after asking you to confirm.</td><td></td><td></td></tr>
+</tbody>
+</table>
+</div>
+<h2 id="closing">Closing</h2>
+<div class="table">
+<table class="settings">
+<thead><tr><th>Item</th><th>Description</th><th>Default</th><th>Settings file key</th></tr></thead>
+<tbody>
+<tr><td>Confirm when closing multiple windows at once</td><td>Asks you to confirm before closing several windows together, for example with <b>Window ▸ Close all</b>.</td><td>Off</td><td><code>general.confirm_close_multiple</code></td></tr>
+<tr><td>Confirm before exiting when windows are open</td><td>Asks you to confirm before exiting with <b>File ▸ Exit</b>. Whatever you choose here, you are asked whether to save if there are unsaved changes.</td><td>Off</td><td><code>general.confirm_exit</code></td></tr>
+</tbody>
+</table>
+</div>
+<h2 id="tray">Notification area</h2>
+<div class="table">
+<table class="settings">
+<thead><tr><th>Item</th><th>Description</th><th>Default</th><th>Settings file key</th></tr></thead>
+<tbody>
+<tr><td>Use the notification area icon</td><td>Shows the Reppuu Editor icon in the notification area at the bottom right of the screen.</td><td>Off</td><td><code>general.tray_icon</code></td></tr>
+<tr><td>Stay in the notification area after all windows are closed</td><td>Keeps Reppuu Editor running after all the windows are closed. Available only when <b>Use the notification area icon</b> is on.</td><td>Off</td><td><code>general.tray_resident</code></td></tr>
+<tr><td>Shortcut key for the menu</td><td>A key that shows the menu of the notification area icon even while you are using another program. It must include <kbd>Ctrl</kbd> or <kbd>Alt</kbd>. Leave it empty if you do not need it. Available only when <b>Use the notification area icon</b> is on.</td><td><kbd>Ctrl+Alt+Z</kbd></td><td><code>general.tray_hotkey</code></td></tr>
+</tbody>
+</table>
+</div>
+<!-- generated:end -->
+
+<h2 id="tips">Tips</h2>
+<h3 id="tips-free-cursor">Free cursor</h3>
+<p>When this is on, you can put the cursor to the right of the end of a line. If you type there, the gap from the end of the line to the cursor is filled with spaces. This is handy for lining up text in columns.</p>
+<h3 id="tips-wheel">Keys for the wheel</h3>
+<p>If you select the same key for page scrolling and horizontal scrolling, it scrolls horizontally. If you select the <kbd>Ctrl</kbd> key for either of them, holding down <kbd>Ctrl</kbd> and turning the wheel no longer changes the size of the text.</p>
+<h3 id="tips-history">Clearing the history</h3>
+<p><b>Clear file history...</b> and <b>Clear folder history...</b> delete the records as soon as you confirm. They do not come back even if you close Common settings with <b>Cancel</b>. To delete items one at a time, or to make the ones you use often favorites, use <b>Tools ▸ Manage history...</b>.</p>
+<h3 id="tips-tray">Notification area</h3>
+<p>When <b>Use the notification area icon</b> is on, an icon appears in the notification area at the bottom right of the screen. Click it to see a menu with New, Open, recently used files, and so on. If you set <b>Shortcut key for the menu</b>, you can show the same menu with that key even while you are using another program.</p>
+<p>If you also turn on <b>Stay in the notification area after all windows are closed</b>, the program keeps running after you close all the windows, so it opens quickly the next time. To end the program, choose <b>File ▸ Exit</b>.</p>
+</main>
+</body>
+</html>

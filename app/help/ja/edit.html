@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>編集 - 烈風エディタ ヘルプ</title>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="top">
+<nav>
+<span class="product">烈風エディタ ヘルプ</span>
+<a href="index.html">目次</a>
+<a href="search.html">キーワード検索</a>
+<a href="commands.html">コマンド一覧</a>
+</nav>
+</header>
+<main>
+<h1>編集</h1>
+<p>文字を削除・コピー・変更するための機能を説明します。カーソルの動かし方と範囲の選び方は、<a href="select.html">移動と選択</a>にあります。</p>
+<!-- generated:begin -->
+<nav class="toc">
+<p>このページの内容</p>
+<ul>
+<li><a href="#undo">元に戻す・やり直し</a></li>
+<li><a href="#overwrite">挿入と上書き</a></li>
+<li><a href="#copy">コピーと貼り付け</a></li>
+<li><a href="#drag">ドラッグで動かす</a></li>
+<li><a href="#line">行の操作</a></li>
+<li><a href="#indent">インデントと空白</a></li>
+<li><a href="#convert">文字の変換</a></li>
+<li><a href="#insert">挿入</a></li>
+<li><a href="#complete">入力補完</a></li>
+</ul>
+</nav>
+<!-- generated:end -->
+
+<h2 id="undo">元に戻す・やり直し</h2>
+<p>「編集 ▸ 元に戻す」（<kbd>Ctrl+Z</kbd>）で、操作を 1 つずつ取り消します。戻しすぎたときは「やり直し」（<kbd>Ctrl+Y</kbd>）です。続けて打った文字は、まとめて 1 回で戻ります。</p>
+<p>とても大きな範囲を一度に変えるときは、「元に戻せません」という確認が出ることがあります。</p>
+
+<h2 id="overwrite">挿入と上書き</h2>
+<p><kbd>Insert</kbd> で、文字を間に入れる「挿入」と、後ろの文字を置き換える「上書き」を切り替えます。今どちらかは、ステータスバーの右端に出ます。</p>
+
+<h2 id="copy">コピーと貼り付け</h2>
+<div class="table">
+<table>
+<thead><tr><th>操作</th><th>キー</th><th>動き</th></tr></thead>
+<tbody>
+<tr><td>切り取り</td><td><kbd>Ctrl+X</kbd></td><td rowspan="2">何も選んでいないときは、カーソルのある行の全体が対象です</td></tr>
+<tr><td>コピー</td><td><kbd>Ctrl+C</kbd></td></tr>
+<tr><td>貼り付け</td><td><kbd>Ctrl+V</kbd></td><td>行の全体をコピーしたものは、カーソルのある行の上に入ります</td></tr>
+<tr><td>矩形で貼り付け</td><td><kbd>Shift+F9</kbd></td><td>1 行ずつ、カーソルと同じ桁に縦に並べて入れます</td></tr>
+</tbody>
+</table>
+</div>
+<p>行の扱いなどの細かい動きは、<a href="settings-edit.html">共通設定の「編集」</a>で変えられます。</p>
+
+<h3 id="copy-as">コピーの形式</h3>
+<p>「編集 ▸ コピーの形式」に、形を変えてコピーする機能があります。</p>
+<div class="table">
+<table>
+<thead><tr><th>項目</th><th>キー</th><th>コピーされるもの</th></tr></thead>
+<tbody>
+<tr><td>改行を CRLF にしてコピー</td><td><kbd>Shift+F8</kbd></td><td>改行をすべて Windows の形にしたもの</td></tr>
+<tr><td>折り返し位置で改行してコピー</td><td></td><td>画面で折り返しているとおりに改行を入れたもの</td></tr>
+<tr><td>選択した行をコピー</td><td><kbd>Ctrl+@</kbd></td><td>選んだ範囲がかかる行の全体</td></tr>
+<tr><td>引用符を付けてコピー</td><td><kbd>Ctrl+.</kbd></td><td>行の先頭に <code>&gt;</code> を付けたもの。メールの返信に便利です</td></tr>
+<tr><td>行番号を付けてコピー</td><td><kbd>Ctrl+:</kbd></td><td>行の先頭に行番号を付けたもの</td></tr>
+<tr><td>色付きの HTML でコピー</td><td></td><td>画面の色のまま。ワープロやメールに貼り付けられます</td></tr>
+<tr><td>行番号と色付きの HTML でコピー</td><td></td><td>上に行番号を付けたもの</td></tr>
+<tr><td>ファイル名をコピー</td><td><kbd>Ctrl+-</kbd></td><td>今のファイルの名前</td></tr>
+<tr><td>パスをコピー</td><td><kbd>Ctrl+\</kbd></td><td>今のファイルのフルパス</td></tr>
+<tr><td>パスとカーソル位置をコピー</td><td><kbd>Ctrl+^</kbd></td><td><code>C:\work\a.txt(12,5)</code> の形。貼り付けた行から<a href="jump.html#tag">タグジャンプ</a>で戻れます</td></tr>
+</tbody>
+</table>
+</div>
+
+<h2 id="drag">ドラッグで動かす</h2>
+<p>選んだ文字をマウスで引っぱると、別の場所に移せます。<kbd>Ctrl</kbd> を押しながら離すと、コピーになります。ほかのソフトのウィンドウに落とすこともできます。右ボタンでファイルを引っぱってきて落とすと、ファイル名やパスを文字として入れるメニューが出ます。</p>
+
+<h2 id="line">行の操作</h2>
+<p>「編集 ▸ 行」と「編集 ▸ 削除と切り取り」にあります。</p>
+<div class="table">
+<table>
+<thead><tr><th>したいこと</th><th>項目</th><th>キー</th></tr></thead>
+<tbody>
+<tr><td>同じ行をもう 1 つ作る</td><td>行を複製</td><td><kbd>Ctrl+I</kbd></td></tr>
+<tr><td>行を上下に動かす</td><td>行を上へ移動・行を下へ移動</td><td><kbd>Shift+Alt+↑</kbd>・<kbd>Shift+Alt+↓</kbd></td></tr>
+<tr><td>行を消す・切り取る</td><td>行を削除・行を切り取り</td><td><kbd>Shift+Ctrl+E</kbd>・<kbd>Ctrl+E</kbd></td></tr>
+<tr><td>行の先頭まで、行の終わりまで消す</td><td>行頭まで削除・行末まで削除</td><td><kbd>Shift+Ctrl+U</kbd>・<kbd>Shift+Ctrl+K</kbd></td></tr>
+<tr><td>単語を消す・切り取る</td><td>単語を削除・単語を切り取り</td><td><kbd>Shift+Ctrl+D</kbd>・<kbd>Ctrl+D</kbd></td></tr>
+<tr><td>選んだ行を並べ替える</td><td>昇順に並べ替え・降順に並べ替え</td><td><kbd>Alt+A</kbd>・<kbd>Alt+D</kbd></td></tr>
+<tr><td>続いた同じ行を 1 つにする</td><td>続いた重複行を削除</td><td><kbd>Alt+M</kbd></td></tr>
+</tbody>
+</table>
+</div>
+<ul>
+<li>複製・削除・切り取りは、画面で折り返しているときは、見えている 1 行が対象です。</li>
+<li>四角く選んで並べ替えると、選んだ部分の文字を比べて、行の全体を並べ替えます。</li>
+<li>重複行の削除は、すぐ上の行と同じ行だけを消します。離れた同じ行も消すときは、先に並べ替えてください。</li>
+</ul>
+
+<h2 id="indent">インデントと空白</h2>
+<div class="table">
+<table>
+<thead><tr><th>したいこと</th><th>操作</th></tr></thead>
+<tbody>
+<tr><td>いくつもの行を字下げする</td><td>2 行以上を選んで <kbd>Tab</kbd>（タブ）か <kbd>Space</kbd>（空白 1 つ）</td></tr>
+<tr><td>字下げを減らす</td><td>2 行以上を選んで <kbd>Shift+Tab</kbd> か <kbd>Shift+Space</kbd></td></tr>
+<tr><td>行の先頭の空白を消す</td><td>編集 ▸ インデントと空白 ▸ 先頭の空白を削除（<kbd>Alt+L</kbd>）</td></tr>
+<tr><td>行の終わりの空白を消す</td><td>同 ▸ 末尾の空白を削除（<kbd>Alt+R</kbd>）</td></tr>
+<tr><td>選んだ範囲のタブを空白にする</td><td>同 ▸ タブを空白に（<kbd>Ctrl+Alt+F5</kbd>）</td></tr>
+<tr><td>選んだ範囲の空白をタブにする</td><td>同 ▸ 空白をタブに（<kbd>Shift+Ctrl+Alt+F5</kbd>）</td></tr>
+</tbody>
+</table>
+</div>
+<p><kbd>Enter</kbd> で改行すると、前の行の字下げが写ります。タブの幅や、タブの代わりに空白を入れる設定は、<a href="type-screen.html">タイプ別設定の「スクリーン」</a>にあります。</p>
+
+<h2 id="convert">文字の変換</h2>
+<p>文字を選んで「編集 ▸ 変換」から選びます。何も選んでいないときは、何も変わりません。</p>
+<div class="table">
+<table>
+<thead><tr><th>項目</th><th>キー</th><th>例</th></tr></thead>
+<tbody>
+<tr><td>小文字に</td><td><kbd>Ctrl+F6</kbd></td><td>ABC → abc</td></tr>
+<tr><td>大文字に</td><td><kbd>Ctrl+F7</kbd></td><td>abc → ABC</td></tr>
+<tr><td>全角を半角に</td><td><kbd>Ctrl+F8</kbd></td><td>ＡＢＣ　カナ　かな → ABC ｶﾅ ｶﾅ</td></tr>
+<tr><td>全角カタカナに</td><td><kbd>Ctrl+F9</kbd></td><td>ｶﾅ　かな → カナ　カナ</td></tr>
+<tr><td>全角ひらがなに</td><td><kbd>Ctrl+F10</kbd></td><td>ｶﾅ　カナ → かな　かな</td></tr>
+<tr><td>英数字を半角に</td><td></td><td>ＡＢＣ１２３ → ABC123</td></tr>
+<tr><td>英数字を全角に</td><td></td><td>ABC123 → ＡＢＣ１２３</td></tr>
+<tr><td>カタカナを半角に</td><td></td><td>カナ → ｶﾅ</td></tr>
+<tr><td>半角カタカナを全角カタカナに</td><td><kbd>Ctrl+F11</kbd></td><td>ｶﾞﾅ → ガナ</td></tr>
+<tr><td>半角カタカナを全角ひらがなに</td><td><kbd>Ctrl+F12</kbd></td><td>ｶﾞﾅ → がな</td></tr>
+</tbody>
+</table>
+</div>
+<p>「再変換」は、もう決まった文字を選んで、日本語入力でもう一度変換します。</p>
+
+<h2 id="insert">挿入</h2>
+<ul>
+<li>「編集 ▸ 挿入 ▸ 日付」（<kbd>Alt+;</kbd>）と「時刻」（<kbd>Alt+:</kbd>）で、今日の日付と今の時刻を入れます。形は<a href="settings-format.html">共通設定の「書式」</a>で変えられます。</li>
+<li>「コントロールコード...」で、キーでは打てない特別な文字を一覧から選んで入れます。</li>
+<li>「最近使ったファイルの一覧」「最近使ったフォルダーの一覧」で、パスを 1 行ずつ入れます。</li>
+</ul>
+
+<h2 id="complete">入力補完</h2>
+<p>単語を途中まで打って <kbd>Ctrl+Space</kbd> を押すと、続きの候補が出ます。候補が 1 つだけのときは、すぐに入ります。</p>
+<ul>
+<li><kbd>↑</kbd>・<kbd>↓</kbd> で選び、<kbd>Enter</kbd> か <kbd>→</kbd> で決めます。<kbd>Esc</kbd> でやめます。決めるキーは<a href="settings-assist.html">共通設定の「支援」</a>で変えられます。</li>
+<li>候補は、今の文書の中の語から出します。自分で作った単語のファイルや、強調キーワードも候補にできます（<a href="type-support.html">タイプ別設定の「支援」</a>）。</li>
+</ul>
+</main>
+</body>
+</html>

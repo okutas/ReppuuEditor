@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>正規表現の書き方 - 烈風エディタ ヘルプ</title>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="top">
+<nav>
+<span class="product">烈風エディタ ヘルプ</span>
+<a href="index.html">目次</a>
+<a href="search.html">キーワード検索</a>
+<a href="commands.html">コマンド一覧</a>
+</nav>
+</header>
+<main>
+<h1>正規表現の書き方</h1>
+<p>正規表現は、「数字が 3 つ続く」「行の先頭にある」のような、文字の形を表す書き方です。検索・置換・Grep で「正規表現」にチェックを付けると使えます。</p>
+<!-- generated:begin -->
+<nav class="toc">
+<p>このページの内容</p>
+<ul>
+<li><a href="#examples">よく使う例</a></li>
+<li><a href="#chars">文字を表す</a></li>
+<li><a href="#repeat">繰り返しを表す</a></li>
+<li><a href="#place">場所を表す</a></li>
+<li><a href="#group">まとめる・覚える</a></li>
+<li><a href="#replace">置換後の書き方</a></li>
+<li><a href="#library">bregonig.dll を使うとき</a></li>
+</ul>
+</nav>
+<!-- generated:end -->
+
+<h2 id="examples">よく使う例</h2>
+<div class="table">
+<table>
+<thead><tr><th>探すもの</th><th>書き方</th></tr></thead>
+<tbody>
+<tr><td>「東京」か「大阪」</td><td><code>東京|大阪</code></td></tr>
+<tr><td>数字の並び</td><td><code>\d+</code></td></tr>
+<tr><td>2026-04-05 のような日付</td><td><code>\d{4}-\d{2}-\d{2}</code></td></tr>
+<tr><td>空の行</td><td><code>^$</code></td></tr>
+<tr><td>行の終わりの空白</td><td><code>[ \t　]+$</code></td></tr>
+<tr><td>「#」で始まる行</td><td><code>^#.*</code></td></tr>
+<tr><td>「」で囲まれた文字</td><td><code>「[^」]*」</code></td></tr>
+<tr><td>ひらがなの並び</td><td><code>[ぁ-ん]+</code></td></tr>
+</tbody>
+</table>
+</div>
+
+<h2 id="chars">文字を表す</h2>
+<div class="table">
+<table>
+<thead><tr><th>書き方</th><th>当てはまるもの</th></tr></thead>
+<tbody>
+<tr><td><code>.</code></td><td>どれか 1 文字</td></tr>
+<tr><td><code>[abc]</code></td><td>a・b・c のどれか 1 文字</td></tr>
+<tr><td><code>[a-z]</code></td><td>a から z までの 1 文字</td></tr>
+<tr><td><code>[^abc]</code></td><td>a・b・c ではない 1 文字</td></tr>
+<tr><td><code>\d</code>・<code>\D</code></td><td>数字、数字ではない文字</td></tr>
+<tr><td><code>\w</code>・<code>\W</code></td><td>文字・数字・<code>_</code>（日本語も含む）、それではない文字</td></tr>
+<tr><td><code>\s</code>・<code>\S</code></td><td>空白とタブ（全角の空白も含む）、それではない文字</td></tr>
+<tr><td><code>\t</code></td><td>タブ</td></tr>
+<tr><td><code>\p{Hiragana}</code>・<code>\p{Katakana}</code>・<code>\p{Han}</code></td><td>ひらがな、カタカナ、漢字</td></tr>
+<tr><td><code>\x{3042}</code></td><td>番号で決めた文字（この例は「あ」）</td></tr>
+</tbody>
+</table>
+</div>
+<p><code>\d</code> は、全角の数字にも当てはまります。半角だけを探すときは <code>[0-9]</code> と書きます。</p>
+<p><code>. * + ? ( ) [ ] { } ^ $ | \</code> を、その文字として探すときは、前に <code>\</code> を付けます。例: <code>3\.14</code></p>
+
+<h2 id="repeat">繰り返しを表す</h2>
+<div class="table">
+<table>
+<thead><tr><th>書き方</th><th>意味</th></tr></thead>
+<tbody>
+<tr><td><code>*</code></td><td>前の文字が 0 個以上</td></tr>
+<tr><td><code>+</code></td><td>前の文字が 1 個以上</td></tr>
+<tr><td><code>?</code></td><td>前の文字が 0 個か 1 個</td></tr>
+<tr><td><code>{3}</code></td><td>前の文字がちょうど 3 個</td></tr>
+<tr><td><code>{2,5}</code></td><td>前の文字が 2 個から 5 個</td></tr>
+<tr><td><code>*?</code>・<code>+?</code></td><td>できるだけ短く当てる</td></tr>
+</tbody>
+</table>
+</div>
+<p>繰り返しは、できるだけ長く当てます。「<code>&lt;b&gt;あ&lt;/b&gt;&lt;b&gt;い&lt;/b&gt;</code>」に <code>&lt;b&gt;.*&lt;/b&gt;</code> は全体が、<code>&lt;b&gt;.*?&lt;/b&gt;</code> は「<code>&lt;b&gt;あ&lt;/b&gt;</code>」だけが当たります。</p>
+
+<h2 id="place">場所を表す</h2>
+<div class="table">
+<table>
+<thead><tr><th>書き方</th><th>意味</th></tr></thead>
+<tbody>
+<tr><td><code>^</code></td><td>行の先頭</td></tr>
+<tr><td><code>$</code></td><td>行の終わり</td></tr>
+<tr><td><code>\b</code></td><td>単語の切れ目</td></tr>
+<tr><td><code>(?=円)</code></td><td>後ろに「円」がある所。例: <code>\d+(?=円)</code> は「500円」の「500」</td></tr>
+<tr><td><code>(?!円)</code></td><td>後ろに「円」が無い所</td></tr>
+<tr><td><code>(?&lt;=第)</code></td><td>前に「第」がある所。例: <code>(?&lt;=第)\d+</code> は「第3章」の「3」</td></tr>
+<tr><td><code>(?&lt;!第)</code></td><td>前に「第」が無い所</td></tr>
+</tbody>
+</table>
+</div>
+<p>検索は 1 行ずつ行います。改行をまたぐ書き方は使えません。</p>
+
+<h2 id="group">まとめる・覚える</h2>
+<div class="table">
+<table>
+<thead><tr><th>書き方</th><th>意味</th></tr></thead>
+<tbody>
+<tr><td><code>(…)</code></td><td>ひとまとめにして、当たった文字を覚えます。前から順に 1 番、2 番…となります</td></tr>
+<tr><td><code>(?:…)</code></td><td>ひとまとめにするだけで、覚えません</td></tr>
+<tr><td><code>(?&lt;名前&gt;…)</code></td><td>名前を付けて覚えます。名前は英字で書きます</td></tr>
+<tr><td><code>\1</code></td><td>1 番に覚えた文字と同じもの。例: <code>(.)\1</code> は、同じ文字が 2 つ続く所</td></tr>
+</tbody>
+</table>
+</div>
+
+<h2 id="replace">置換後の書き方</h2>
+<div class="table">
+<table>
+<thead><tr><th>書き方</th><th>入るもの</th></tr></thead>
+<tbody>
+<tr><td><code>$1</code>〜<code>$9</code>（<code>\1</code>〜<code>\9</code> も同じ）</td><td>1 番から 9 番に覚えた文字</td></tr>
+<tr><td><code>${10}</code>・<code>${名前}</code></td><td>10 番以降、名前を付けて覚えた文字</td></tr>
+<tr><td><code>$0</code>・<code>$&amp;</code></td><td>当たった文字の全体</td></tr>
+<tr><td><code>\t</code>・<code>\n</code></td><td>タブ、改行</td></tr>
+<tr><td><code>$$</code>・<code>\\</code></td><td><code>$</code> の文字、<code>\</code> の文字</td></tr>
+</tbody>
+</table>
+</div>
+<div class="table">
+<table>
+<thead><tr><th>したいこと</th><th>置換前</th><th>置換後</th></tr></thead>
+<tbody>
+<tr><td>2026-04-05 を 2026/04/05 にする</td><td><code>(\d{4})-(\d{2})-(\d{2})</code></td><td><code>$1/$2/$3</code></td></tr>
+<tr><td>行の先頭に「・」を付ける</td><td><code>^</code></td><td><code>・</code></td></tr>
+<tr><td>カンマの後ろで改行する</td><td><code>,</code></td><td><code>,\n</code></td></tr>
+</tbody>
+</table>
+</div>
+
+<h2 id="library">bregonig.dll を使うとき</h2>
+<p>烈風エディタと同じフォルダーに <code>bregonig.dll</code> があるときや、<a href="settings-search.html">共通設定の「検索」</a>で場所を決めたときは、その DLL の書き方になります。ほとんどは同じですが、細かい所が違うことがあります。今どちらを使っているかは、共通設定の「検索」に出ます。</p>
+</main>
+</body>
+</html>

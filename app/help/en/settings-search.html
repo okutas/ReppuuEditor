@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Common settings: Search - Reppuu Editor Help</title>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="top">
+<nav>
+<span class="product">Reppuu Editor Help</span>
+<a href="index.html">Contents</a>
+<a href="search.html">Search</a>
+<a href="commands.html">Command List</a>
+</nav>
+</header>
+<main>
+<h1>Common settings: Search</h1>
+<p>How find, Grep, and tag jump work. To open this page, choose <b>Tools ▸ Common settings...</b> (<kbd>Ctrl+6</kbd>) and select <b>Search</b>.</p>
+<!-- generated:begin -->
+<nav class="toc">
+<p>On this page</p>
+<ul>
+<li><a href="#search-all">Search, replace, and Grep</a></li>
+<li><a href="#grep">Grep</a></li>
+<li><a href="#tag-jump">Tag jump from Grep results</a></li>
+<li><a href="#tag-files">Tag files</a></li>
+<li><a href="#regex-status">Status of the regex library</a></li>
+<li><a href="#tag-range">Where tag files are searched</a></li>
+</ul>
+</nav>
+<h2 id="search-all">Search, replace, and Grep</h2>
+<div class="table">
+<table class="settings">
+<thead><tr><th>Item</th><th>Description</th><th>Default</th><th>Settings file key</th></tr></thead>
+<tbody>
+<tr><td>Use the word at the cursor as the default search text</td><td>When you open find, replace, or Grep, the selected text or the word at the cursor is entered as the text to find. When this is off, the text you searched for last is entered.</td><td>On</td><td><code>search.default_from_cursor</code></td></tr>
+<tr><td>Share search conditions with other views when finding next or previous</td><td>Uses the same search text and conditions in all windows. You can continue a search you started in one window by pressing <kbd>F3</kbd> in another.</td><td>On</td><td><code>search.share_conditions</code></td></tr>
+<tr><td>Regex library</td><td>The location of the <code>bregonig.dll</code> to use for regular expressions. If this is empty, the DLL is used if it is in the same folder as Reppuu Editor. Otherwise the built-in regular expressions are used. Only the 64-bit version can be used.</td><td>(empty)</td><td><code>search.regex_library</code></td></tr>
+</tbody>
+</table>
+</div>
+<h2 id="grep">Grep</h2>
+<div class="table">
+<table class="settings">
+<thead><tr><th>Item</th><th>Description</th><th>Default</th><th>Settings file key</th></tr></thead>
+<tbody>
+<tr><td>Confirm saving when closing Grep results</td><td>Asks whether to save when you close Grep results without saving them.</td><td>Off</td><td><code>grep.confirm_on_close</code></td></tr>
+<tr><td>Show results in real time</td><td>Shows matches in the results as they are found. When this is off, they are all shown after the search finishes.</td><td>On</td><td><code>grep.realtime</code></td></tr>
+</tbody>
+</table>
+</div>
+<h2 id="tag-jump">Tag jump from Grep results</h2>
+<div class="table">
+<table class="settings">
+<thead><tr><th>Item</th><th>Description</th><th>Default</th><th>Settings file key</th></tr></thead>
+<tbody>
+<tr><td>Tag jump with the Enter key</td><td>Press <kbd>Enter</kbd> on a line of the Grep results to open that place in the file.</td><td>On</td><td><code>grep.tagjump_enter</code></td></tr>
+<tr><td>Tag jump with double-click</td><td>Double-click a line of the Grep results to open that place in the file.</td><td>On</td><td><code>grep.tagjump_dblclick</code></td></tr>
+</tbody>
+</table>
+</div>
+<h2 id="tag-files">Tag files</h2>
+<div class="table">
+<table class="settings">
+<thead><tr><th>Item</th><th>Description</th><th>Default</th><th>Settings file key</th></tr></thead>
+<tbody>
+<tr><td>Tag file search</td><td>Whether <b>Go ▸ Direct tag jump</b> also searches the tag files in the folders above.</td><td>Stop at a tag file with a match</td><td><code>search.tagfile_search</code></td></tr>
+<tr><td>Tag file search by keyword</td><td>The same setting for <b>Go ▸ Tag jump by keyword...</b>.</td><td>Stop at a tag file with a match</td><td><code>search.tagfile_search_keyword</code></td></tr>
+</tbody>
+</table>
+</div>
+<!-- generated:end -->
+
+<h2 id="regex-status">Status of the regex library</h2>
+<p><b>Status</b> below <b>Regex library</b> shows which regular expressions are in use. If the file could not be read, the reason is shown, and the built-in regular expressions are used.</p>
+<p>This setting applies to find, replace, Grep, and the rule files of the outline. The colors of <a href="type-regex.html">regex keywords</a> always use the built-in regular expressions.</p>
+
+<h2 id="tag-range">Where tag files are searched</h2>
+<p>Tag files (<code>tags</code>) are looked for from the folder of the current file upward through the folders above. Choose whether to keep going up after a tag file is found.</p>
+<div class="table">
+<table>
+<thead><tr><th>Choice</th><th>What it does</th></tr></thead>
+<tbody>
+<tr><td>Do not search the next tag file</td><td>Looks only in the first tag file</td></tr>
+<tr><td>Stop at a tag file with a match</td><td>Keeps going up until the name is found</td></tr>
+<tr><td>Stop at a tag file with an exact match</td><td>Keeps going up until exactly the same name is found</td></tr>
+<tr><td>Also search the next tag files</td><td>Looks in all the tag files</td></tr>
+</tbody>
+</table>
+</div>
+<p>For how to use tag jump, see <a href="jump.html#tag">Jumping</a>.</p>
+</main>
+</body>
+</html>

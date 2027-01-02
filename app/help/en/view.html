@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>View - Reppuu Editor Help</title>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="top">
+<nav>
+<span class="product">Reppuu Editor Help</span>
+<a href="index.html">Contents</a>
+<a href="search.html">Search</a>
+<a href="commands.html">Command List</a>
+</nav>
+</header>
+<main>
+<h1>View</h1>
+<p>This page explains wrapping, splitting the screen, showing line numbers and other marks, and changing the text size and the brightness of the screen.</p>
+<!-- generated:begin -->
+<nav class="toc">
+<p>On this page</p>
+<ul>
+<li><a href="#wrap">Wrapping</a></li>
+<li><a href="#split">Split the screen</a></li>
+<li><a href="#marks">Line numbers, ruler, and marks</a></li>
+<li><a href="#zoom">Text size and font</a></li>
+<li><a href="#theme">Light and dark screens</a></li>
+<li><a href="#minimap">Minimap</a></li>
+<li><a href="#bars">Bars on the screen</a></li>
+<li><a href="#status">Read the status bar</a></li>
+</ul>
+</nav>
+<!-- generated:end -->
+
+<h2 id="wrap">Wrapping</h2>
+<p>Wrapping continues a long line on the next line of the screen. The contents of the file do not change. Choose how to wrap from <b>View ▸ Wrap</b>.</p>
+<div class="table">
+<table>
+<thead><tr><th>Command</th><th>Key</th><th>What it does</th></tr></thead>
+<tbody>
+<tr><td>No wrap</td><td><kbd>Ctrl+Alt+X</kbd></td><td>Scroll sideways to read long lines</td></tr>
+<tr><td>Wrap at column</td><td><kbd>Ctrl+Alt+S</kbd></td><td>Wraps at the number of columns you set</td></tr>
+<tr><td>Wrap at window width</td><td><kbd>Ctrl+Alt+W</kbd></td><td>Wraps to fit the size of the window</td></tr>
+<tr><td>Cycle wrap column</td><td><kbd>Ctrl+Alt+U</kbd></td><td>Switches between the width of the window, the longest line, and the number of columns in the settings</td></tr>
+</tbody>
+</table>
+</div>
+<p>Changes made from the menu or with keys apply only to the current document. The usual way of wrapping, the number of columns, and the Japanese line-breaking rules (such as not starting a line with "。" or "）") are set on the <a href="type-screen.html">Screen page of File type settings</a>.</p>
+
+<h2 id="split">Split the screen</h2>
+<p>You can see two separate parts of one document at the same time.</p>
+<div class="table">
+<table>
+<thead><tr><th>How to split</th><th>Do this</th></tr></thead>
+<tbody>
+<tr><td>Top and bottom</td><td>View ▸ Split ▸ Split top and bottom (<kbd>F4</kbd>)</td></tr>
+<tr><td>Left and right</td><td>View ▸ Split ▸ Split left and right (<kbd>Shift+F4</kbd>)</td></tr>
+<tr><td>Four parts</td><td>View ▸ Split ▸ Split four ways (<kbd>Shift+Ctrl+;</kbd>)</td></tr>
+</tbody>
+</table>
+</div>
+<ul>
+<li>Choose the same command again to go back to one part.</li>
+<li>Drag the border to change the sizes. Double-click the border to remove the split.</li>
+<li>To move to the other part, click it or press <kbd>Ctrl+Tab</kbd>.</li>
+<li>Parts that are side by side scroll up and down together at first. To scroll them separately, turn off <b>Sync vertical scrolling</b> on the <a href="settings-window.html#split">Window page of Common settings</a>.</li>
+</ul>
+
+<h2 id="marks">Line numbers, ruler, and marks</h2>
+<p>Whether to show line numbers, the ruler, marks for tabs and line breaks, the underline of the cursor line, and so on is set for each type of file. In the list on the <a href="type-color.html#colors">Colors page of File type settings</a>, use the check box to the left of each item.</p>
+<div class="table">
+<table>
+<thead><tr><th>Mark</th><th>Meaning</th></tr></thead>
+<tbody>
+<tr><td><code>^</code></td><td>Tab</td></tr>
+<tr><td>□</td><td>Full-width space</td></tr>
+<tr><td>↵, ↓, ←</td><td>Line break: CRLF, LF, and CR in that order</td></tr>
+<tr><td>[EOF]</td><td>End of the file</td></tr>
+</tbody>
+</table>
+</div>
+<p>The marks only appear on the screen. They are not written to the file.</p>
+
+<h2 id="zoom">Text size and font</h2>
+<ul>
+<li>To make the text larger for a while, hold down <kbd>Ctrl</kbd> and turn the wheel. This applies only to the current window, and the magnification is shown on the status bar.</li>
+<li>To change the usual size and font, choose <b>Tools ▸ Font...</b> (<kbd>Ctrl+7</kbd>).</li>
+<li>To use a different font for each type of file, or to add space between characters and lines, use the <a href="type-window.html#display">Window page of File type settings</a>.</li>
+</ul>
+
+<h2 id="theme">Light and dark screens</h2>
+<p>Under <b>Theme</b> on the <a href="settings-window.html">Window page of Common settings</a>, choose Light, Dark, or Use system setting. To change individual colors, use the <a href="type-color.html">Colors page of File type settings</a>.</p>
+
+<h2 id="minimap">Minimap</h2>
+<p><b>View ▸ Minimap</b> shows a small picture of the whole document to the right of the text. The part you are looking at is highlighted. Click the picture to go to that place. Point to it to see the text of the line.</p>
+
+<h2 id="bars">Bars on the screen</h2>
+<div class="table">
+<table>
+<thead><tr><th>Bar</th><th>Do this</th></tr></thead>
+<tbody>
+<tr><td>Toolbar</td><td>View ▸ Toolbar (<kbd>Ctrl+1</kbd>)</td></tr>
+<tr><td>Function keys</td><td>View ▸ Function keys (<kbd>Ctrl+2</kbd>). Shows what <kbd>F1</kbd> to <kbd>F12</kbd> do as buttons</td></tr>
+<tr><td>Status bar</td><td>View ▸ Status bar (<kbd>Ctrl+3</kbd>)</td></tr>
+<tr><td>Tab bar</td><td>View ▸ Tab bar</td></tr>
+</tbody>
+</table>
+</div>
+
+<h2 id="status">Read the status bar</h2>
+<p>The right side shows the following, from left to right.</p>
+<div class="table">
+<table>
+<thead><tr><th>Part</th><th>What it shows</th><th>What you can do</th></tr></thead>
+<tbody>
+<tr><td>Line and column</td><td>The position of the cursor</td><td></td></tr>
+<tr><td>Selection</td><td>The number of lines and characters selected</td><td></td></tr>
+<tr><td>Character value</td><td>The code of the character at the cursor</td><td></td></tr>
+<tr><td>Encoding</td><td>UTF-8 and so on</td><td>Double-click to change it</td></tr>
+<tr><td>Line ending</td><td>The line ending that will be inserted</td><td>Right-click to change it</td></tr>
+<tr><td>INS or OVR</td><td>How typed characters are entered (insert or overwrite)</td><td>Double-click to switch</td></tr>
+</tbody>
+</table>
+</div>
+</main>
+</body>
+</html>

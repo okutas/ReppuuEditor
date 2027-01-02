@@ -1,0 +1,26 @@
+# 本文の保持(チャンク列)、読み込み、文書(OS 非依存)
+[package]
+name = "reppuu-core"
+version.workspace = true
+edition.workspace = true
+publish.workspace = true
+
+[dependencies]
+memchr.workspace = true
+unicode-segmentation.workspace = true
+# 保存の OS 依存部分のトレイト(FileStore)のみ利用する。OS 機能そのものは持たない
+reppuu-platform = { path = "../platform" }
+# 文字コードの判定・変換・退避(読み込みで使う)
+reppuu-encoding = { path = "../encoding" }
+# 画面に表示するエラーメッセージ(文言テーブル)
+reppuu-lang = { path = "../lang" }
+
+[dev-dependencies]
+reppuu-platform = { path = "../platform", features = ["testkit"] }
+
+[[test]]
+name = "all"
+path = "../../test/core/integration/all.rs"
+
+[lints]
+workspace = true

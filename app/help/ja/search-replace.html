@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>検索と置換 - 烈風エディタ ヘルプ</title>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="top">
+<nav>
+<span class="product">烈風エディタ ヘルプ</span>
+<a href="index.html">目次</a>
+<a href="search.html">キーワード検索</a>
+<a href="commands.html">コマンド一覧</a>
+</nav>
+</header>
+<main>
+<h1>検索と置換</h1>
+<p>今の文書の中から文字を探す方法と、置き換える方法を説明します。いくつものファイルから探すときは、<a href="grep.html">Grep と Grep 置換</a>を使います。</p>
+<!-- generated:begin -->
+<nav class="toc">
+<p>このページの内容</p>
+<ul>
+<li><a href="#find">探す</a></li>
+<li><a href="#replace">置き換える</a></li>
+<li><a href="#marks">検索の印</a></li>
+<li><a href="#incremental">打ちながら探す（インクリメンタルサーチ）</a></li>
+<li><a href="#migemo">ローマ字のまま日本語を探す（MIGEMO）</a></li>
+<li><a href="#search-box">ツールバーで探す</a></li>
+</ul>
+</nav>
+<!-- generated:end -->
+
+<h2 id="find">探す</h2>
+<ol>
+<li>「検索 ▸ 検索...」（<kbd>Ctrl+F</kbd>）で、本文の上に検索のパネルを出します。選んでいる文字か、カーソルの位置の単語が「条件」に入ります。</li>
+<li>探す文字を入れて <kbd>Enter</kbd> を押すと、カーソルから下へ探します。上へ探すときは「上検索」を押します。</li>
+<li>見つかるとパネルが閉じます。続けて探すときは <kbd>F3</kbd>（次）か <kbd>Shift+F3</kbd>（前）です。</li>
+</ol>
+<div class="table">
+<table>
+<thead><tr><th>チェック</th><th>働き</th></tr></thead>
+<tbody>
+<tr><td>単語単位で探す</td><td>単語の一部には当てません。空白で区切って語をいくつか書くと、そのどれかを探します</td></tr>
+<tr><td>英大文字と小文字を区別する</td><td>「ABC」と「abc」を別のものとして探します</td></tr>
+<tr><td>正規表現</td><td>文字の形で探します。書き方は<a href="regex.html">正規表現の書き方</a>にあります</td></tr>
+<tr><td>見つからないときにメッセージを表示</td><td>切のときは、音とステータスバーだけで知らせます</td></tr>
+<tr><td>検索パネルを自動的に閉じる</td><td>切にすると、見つかってもパネルを出したままにします</td></tr>
+<tr><td>先頭(末尾)から再検索する</td><td>終わりまで探して無ければ、先頭に戻って続けます</td></tr>
+</tbody>
+</table>
+</div>
+<ul>
+<li>前に探した文字は、欄の右の ▼ か、欄の中で <kbd>↑</kbd>・<kbd>↓</kbd> を押すと選べます。</li>
+<li>「該当行マーク」は、当てはまるすべての行に<a href="jump.html#bookmark">ブックマーク</a>を付けます。</li>
+<li>大きなファイルで時間がかかるときは、<kbd>Esc</kbd> で止められます。</li>
+<li>行をまたぐ文字は探せません。</li>
+</ul>
+
+<h2 id="replace">置き換える</h2>
+<ol>
+<li>「検索 ▸ 置換...」（<kbd>Ctrl+R</kbd>）で、置換のパネルを出します。</li>
+<li>「置換前」と「置換後」を入れます。「置換後」を空にすると、見つけた文字を消します。</li>
+<li>確かめながら 1 つずつ変えるときは「置換」、まとめて変えるときは「すべて置換」を押します。</li>
+</ol>
+<p>「すべて置換」は、1 回の「元に戻す」（<kbd>Ctrl+Z</kbd>）で全部戻せます。</p>
+<div class="table">
+<table>
+<thead><tr><th>項目</th><th>働き</th></tr></thead>
+<tbody>
+<tr><td>範囲</td><td>「選択範囲」は、選んだ所だけを置き換えます。2 行以上を選んでからパネルを開くと、自動でこちらになります。このときは「すべて置換」だけ使えます</td></tr>
+<tr><td>置換対象: 選択文字</td><td>見つけた文字を「置換後」に変えます。普通はこれを使います</td></tr>
+<tr><td>置換対象: 選択始点挿入・選択終点追加</td><td>見つけた文字を残して、その前か後ろに「置換後」を足します</td></tr>
+<tr><td>置換対象: 行削除</td><td>見つけた文字のある行を、丸ごと消します</td></tr>
+<tr><td>クリップボードから貼り付ける</td><td>「置換後」の代わりに、コピーしてある文字を使います。改行の入った文字に置き換えるときに便利です</td></tr>
+<tr><td>すべて置換は置換の繰返し</td><td>置き換えたあとの文字で、もう一度当てはまるかを見ながら進みます。正規表現のときだけ選べます</td></tr>
+</tbody>
+</table>
+</div>
+
+<h2 id="marks">検索の印</h2>
+<p>探した文字には、画面の中で色が付きます。「検索 ▸ 検索の印を付ける・外す」（<kbd>Ctrl+F3</kbd>）で消せます。文字を選んでから <kbd>Ctrl+F3</kbd> を押すと、その文字に印が付き、<kbd>F3</kbd> で順に見て回れます。</p>
+<p>「検索 ▸ 検索を始めた位置へ戻る」（<kbd>Shift+Ctrl+F3</kbd>）で、パネルを出して探し始める前の場所に戻ります。</p>
+
+<h2 id="incremental">打ちながら探す（インクリメンタルサーチ）</h2>
+<p>「検索 ▸ インクリメンタルサーチ ▸ 次へ」を選んで文字を打つと、1 文字打つごとに、当てはまる場所へ移ります。打った文字はステータスバーに出ます。</p>
+<ul>
+<li>同じ項目をもう一度選ぶと、次の場所へ移ります。</li>
+<li><kbd>Backspace</kbd> で 1 文字消し、<kbd>Enter</kbd> か <kbd>Esc</kbd> で終わります。</li>
+<li>はじめはキーが付いていません。よく使うときは、<a href="settings-keys.html">キー割り当て</a>で付けると便利です。</li>
+</ul>
+
+<h2 id="migemo">ローマ字のまま日本語を探す（MIGEMO）</h2>
+<p>「検索 ▸ インクリメンタルサーチ ▸ MIGEMO で次へ」を選ぶと、日本語入力を入れずに、ローマ字で日本語を探せます。たとえば <code>kensaku</code> と打つと「検索」「けんさく」が見つかります。</p>
+<p>使うには、MIGEMO の DLL（64 ビット版の <code>migemo.dll</code>）と辞書を自分で用意して、烈風エディタと同じフォルダーに置きます。別の場所に置くときは、<a href="settings-assist.html#migemo">共通設定の「支援」</a>で場所を決めます。</p>
+
+<h2 id="search-box">ツールバーで探す</h2>
+<p><a href="settings-toolbar.html">共通設定の「ツールバー」</a>で「検索ボックスを表示」を入にすると、ツールバーに探す文字の欄が出ます。<kbd>Enter</kbd> で下へ、<kbd>Shift+Enter</kbd> で上へ探します。</p>
+</main>
+</body>
+</html>

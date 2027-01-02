@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ウィンドウとタブ - 烈風エディタ ヘルプ</title>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="top">
+<nav>
+<span class="product">烈風エディタ ヘルプ</span>
+<a href="index.html">目次</a>
+<a href="search.html">キーワード検索</a>
+<a href="commands.html">コマンド一覧</a>
+</nav>
+</header>
+<main>
+<h1>ウィンドウとタブ</h1>
+<p>いくつものファイルを開いたときの切り替え方と並べ方、タスクトレイ、起動するときに付ける指定を説明します。</p>
+<!-- generated:begin -->
+<nav class="toc">
+<p>このページの内容</p>
+<ul>
+<li><a href="#tabs">タブを使う</a></li>
+<li><a href="#switch">ウィンドウを切り替える・閉じる</a></li>
+<li><a href="#arrange">ウィンドウを並べる</a></li>
+<li><a href="#tray">タスクトレイ</a></li>
+<li><a href="#command-line">起動するときの指定</a></li>
+</ul>
+</nav>
+<!-- generated:end -->
+
+<h2 id="tabs">タブを使う</h2>
+<p>「表示 ▸ タブバー」で、タブバーを出します。はじめの設定では、開いたファイルが 1 つのウィンドウにまとまり、タブで切り替えられるようになります。ファイルごとに別のウィンドウにするときは、「ウィンドウ ▸ タブ ▸ グループ化」を切にします。</p>
+<div class="table">
+<table>
+<thead><tr><th>したいこと</th><th>操作</th></tr></thead>
+<tbody>
+<tr><td>切り替える</td><td>タブをクリック。<kbd>Ctrl+Tab</kbd> で次、<kbd>Shift+Ctrl+Tab</kbd> で前</td></tr>
+<tr><td>閉じる</td><td>タブを中ボタン（ホイール）でクリック。または右クリックのメニュー</td></tr>
+<tr><td>新しい文書を作る</td><td>タブの無い所をダブルクリック</td></tr>
+<tr><td>並べ替える</td><td>タブを左右にドラッグ</td></tr>
+<tr><td>別のウィンドウに分ける</td><td>タブをタブバーの外へドラッグ</td></tr>
+<tr><td>別のウィンドウにまとめる</td><td>タブを、そのウィンドウのタブバーへドラッグ</td></tr>
+<tr><td>一覧から選ぶ</td><td>タブバーの右端の ▼。右クリックするとパスの一覧</td></tr>
+</tbody>
+</table>
+</div>
+<p>はじめの設定では、ウィンドウの右上の「×」を押すと、まとまったタブがすべて閉じます。今のタブだけを閉じるようにするには、<a href="settings-tab_bar.html">共通設定の「タブバー」</a>で変えます。</p>
+
+<h2 id="switch">ウィンドウを切り替える・閉じる</h2>
+<div class="table">
+<table>
+<thead><tr><th>したいこと</th><th>操作</th></tr></thead>
+<tbody>
+<tr><td>開いているウィンドウから選ぶ</td><td>ウィンドウ ▸ 開いているウィンドウ</td></tr>
+<tr><td>名前で絞り込んで選ぶ・閉じる・保存する</td><td>ウィンドウ ▸ ウィンドウの管理...</td></tr>
+<tr><td>すべて閉じる</td><td>ウィンドウ ▸ すべて閉じる（<kbd>Shift+Alt+F4</kbd>）</td></tr>
+<tr><td>今のもの以外を閉じる</td><td>ウィンドウ ▸ このウィンドウ以外を閉じる</td></tr>
+<tr><td>烈風エディタを終える</td><td>ファイル ▸ 終了（<kbd>Ctrl+Alt+F4</kbd>）</td></tr>
+</tbody>
+</table>
+</div>
+<p>タブにまとめているとき、「すべて閉じる」と「このウィンドウ以外を閉じる」は、今のウィンドウのタブだけが対象です。</p>
+
+<h2 id="arrange">ウィンドウを並べる</h2>
+<div class="table">
+<table>
+<thead><tr><th>項目（ウィンドウ メニュー）</th><th>キー</th></tr></thead>
+<tbody>
+<tr><td>重ねて表示</td><td><kbd>Ctrl+Alt+E</kbd></td></tr>
+<tr><td>上下に並べて表示</td><td><kbd>Ctrl+Alt+H</kbd></td></tr>
+<tr><td>左右に並べて表示</td><td><kbd>Ctrl+Alt+T</kbd></td></tr>
+<tr><td>縦方向に最大化・横方向に最大化</td><td><kbd>Shift+Ctrl+Alt+↑</kbd>・<kbd>Shift+Ctrl+Alt+→</kbd></td></tr>
+<tr><td>すべて最小化</td><td><kbd>Shift+Ctrl+Alt+↓</kbd></td></tr>
+<tr><td>常に手前に表示</td><td></td></tr>
+</tbody>
+</table>
+</div>
+<p>起動したときのウィンドウの位置とサイズは、<a href="settings-window.html">共通設定の「ウィンドウ」</a>で決めます。</p>
+
+<h2 id="tray">タスクトレイ</h2>
+<p><a href="settings-general.html#tray">共通設定の「全般」</a>で「タスクトレイを使う」を入にすると、画面の右下にアイコンが出ます。</p>
+<ul>
+<li>アイコンをクリックすると、新規作成・開く・Grep・最近使ったファイルなどのメニューが出ます。</li>
+<li>ダブルクリックすると、新しい文書を作ります。</li>
+<li>「タスクトレイに常駐する」も入にすると、ウィンドウをすべて閉じても終わらず、次に使うときに早く開きます。</li>
+</ul>
+
+<h2 id="command-line">起動するときの指定</h2>
+<p>ショートカットやコマンドプロンプトから起動するとき、ファイル名の前に次の指定を付けられます。大文字と小文字は区別しません。<code>=</code> の代わりに <code>:</code> も使えます。</p>
+<div class="table">
+<table>
+<thead><tr><th>指定</th><th>働き</th></tr></thead>
+<tbody>
+<tr><td><code>-Y=行</code>・<code>-X=桁</code></td><td>カーソルを置く場所</td></tr>
+<tr><td><code>-VY=行</code>・<code>-VX=桁</code></td><td>画面の上端に出す行、左端に出す桁</td></tr>
+<tr><td><code>-R</code></td><td>ビューモードで開く</td></tr>
+<tr><td><code>-CODE=番号</code></td><td>文字コードを決めて開く。番号は下の表</td></tr>
+<tr><td><code>-TYPE=拡張子</code></td><td>その拡張子のファイルとして色を付ける</td></tr>
+<tr><td><code>-SX=幅</code>・<code>-SY=高さ</code>・<code>-WX=横の位置</code>・<code>-WY=縦の位置</code></td><td>ウィンドウのサイズと位置</td></tr>
+<tr><td><code>-GROUP=番号</code></td><td>どのタブのまとまりに開くか。0 は今のもの</td></tr>
+<tr><td><code>-PROF=名前</code></td><td>使う<a href="settings.html#profile">プロファイル</a>を決める</td></tr>
+<tr><td><code>-PROFMGR</code></td><td>プロファイルを選ぶ画面を出す</td></tr>
+<tr><td><code>-NOWIN</code></td><td>ウィンドウを出さずに、タスクトレイに常駐する</td></tr>
+<tr><td><code>-GREPMODE</code></td><td>Grep を始める。条件は下の表</td></tr>
+<tr><td><code>-GREPDLG</code></td><td>条件を入れた Grep のパネルを出す</td></tr>
+<tr><td><code>-DEBUGMODE</code></td><td>アウトプットのウィンドウを出す</td></tr>
+<tr><td><code>-@=ファイル</code></td><td>指定をファイルから読む。空白か改行で区切って書く</td></tr>
+<tr><td><code>--</code></td><td>これより後ろは、<code>-</code> で始まっていてもファイル名とみなす</td></tr>
+</tbody>
+</table>
+</div>
+<p>例: 100 行目を開くときは、次のように書きます。</p>
+<pre>reppuu.exe -Y=100 "C:\work\メモ.txt"</pre>
+
+<h3 id="command-line-code">文字コードの番号</h3>
+<div class="table">
+<table>
+<thead><tr><th>番号</th><th>文字コード</th><th>番号</th><th>文字コード</th></tr></thead>
+<tbody>
+<tr><td>0</td><td>SJIS</td><td>6</td><td>UTF-16BE</td></tr>
+<tr><td>1</td><td>JIS</td><td>7</td><td>CESU-8</td></tr>
+<tr><td>2</td><td>EUC-JP</td><td>8</td><td>Latin1</td></tr>
+<tr><td>3</td><td>UTF-16</td><td>99</td><td>自動で判別</td></tr>
+<tr><td>4</td><td>UTF-8</td><td>そのほか</td><td>Windows のコードページの番号</td></tr>
+<tr><td>5</td><td>UTF-7</td><td></td><td></td></tr>
+</tbody>
+</table>
+</div>
+
+<h3 id="command-line-grep">Grep の指定</h3>
+<div class="table">
+<table>
+<thead><tr><th>指定</th><th>働き</th></tr></thead>
+<tbody>
+<tr><td><code>-GKEY=文字</code></td><td>探す文字</td></tr>
+<tr><td><code>-GFOLDER=フォルダー</code></td><td>探すフォルダー</td></tr>
+<tr><td><code>-GFILE=ファイル</code></td><td>対象ファイル。例: <code>*.txt</code></td></tr>
+<tr><td><code>-GREPR=文字</code></td><td>置換後の文字。付けると Grep 置換になり、確認なしで書き換えます</td></tr>
+<tr><td><code>-GCODE=番号</code></td><td>文字コード</td></tr>
+<tr><td><code>-GOPT=文字の並び</code></td><td>細かい指定。下の文字を並べる</td></tr>
+</tbody>
+</table>
+</div>
+<div class="table">
+<table>
+<thead><tr><th>文字</th><th><code>-GOPT=</code> での意味</th></tr></thead>
+<tbody>
+<tr><td>S</td><td>サブフォルダーも探す</td></tr>
+<tr><td>L</td><td>大文字と小文字を区別する</td></tr>
+<tr><td>R</td><td>正規表現</td></tr>
+<tr><td>W</td><td>単語単位で探す</td></tr>
+<tr><td>P</td><td>当てはまる行を出す。無ければ、当てはまる文字だけを出す</td></tr>
+<tr><td>1・2・3</td><td>結果の形。順に、ノーマル・ファイル毎・結果のみ</td></tr>
+<tr><td>K</td><td>文字コードを自動で判別する</td></tr>
+<tr><td>F</td><td>ファイルごとに最初の 1 つだけ</td></tr>
+<tr><td>B・G</td><td>検索場所のフォルダーごと、フォルダーごとに見出しを付ける</td></tr>
+<tr><td>H</td><td>結果の先頭と最後の、条件や件数の行を出さない</td></tr>
+<tr><td>E</td><td>除外ファイルを正規表現で書く</td></tr>
+<tr><td>O</td><td>Grep 置換で、バックアップを作る</td></tr>
+<tr><td>C</td><td>Grep 置換で、置換後の文字をクリップボードから読む</td></tr>
+</tbody>
+</table>
+</div>
+<p>例: フォルダーとその下から「TODO」を探します。</p>
+<pre>reppuu.exe -GREPMODE -GKEY=TODO -GFOLDER="C:\work" -GFILE=*.txt -GOPT=SP1</pre>
+</main>
+</body>
+</html>

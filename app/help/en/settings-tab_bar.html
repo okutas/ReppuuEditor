@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Common settings: Tab bar - Reppuu Editor Help</title>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="top">
+<nav>
+<span class="product">Reppuu Editor Help</span>
+<a href="index.html">Contents</a>
+<a href="search.html">Search</a>
+<a href="commands.html">Command List</a>
+</nav>
+</header>
+<main>
+<h1>Common settings: Tab bar</h1>
+<p>The bar that switches between open files with tabs. To open this page, choose <b>Tools ▸ Common settings...</b> (<kbd>Ctrl+6</kbd>) and select <b>Tab bar</b>. For how to use tabs, see <a href="windows.html">Windows and tabs</a>.</p>
+<!-- generated:begin -->
+<nav class="toc">
+<p>On this page</p>
+<ul>
+<li><a href="#items">Item</a></li>
+<li><a href="#tab-automatic">Behavior</a></li>
+<li><a href="#tab-appearance">Appearance</a></li>
+<li><a href="#tab-misc">Other</a></li>
+</ul>
+</nav>
+<h2 id="items">Item</h2>
+<div class="table">
+<table class="settings">
+<thead><tr><th>Item</th><th>Description</th><th>Default</th><th>Settings file key</th></tr></thead>
+<tbody>
+<tr><td>Show tab bar</td><td>Shows the tab bar. You can also switch it with <b>View ▸ Tab bar</b>.</td><td>Off</td><td><code>tab_bar.show</code></td></tr>
+</tbody>
+</table>
+</div>
+<h2 id="tab-automatic">Behavior</h2>
+<div class="table">
+<table class="settings">
+<thead><tr><th>Item</th><th>Description</th><th>Default</th><th>Settings file key</th></tr></thead>
+<tbody>
+<tr><td>Group tabs into a common window</td><td>Gathers the files you open in one window and lets you switch between them with tabs. When this is off, each file has its own window. This works only while the tab bar is shown.</td><td>On</td><td><code>tab_bar.group</code></td></tr>
+<tr><td>Open a new blank document after closing the last one</td><td>When you close the last file, an empty document is left and the window stays open.</td><td>On</td><td><code>tab_bar.retain_empty</code></td></tr>
+<tr><td>Close only the current file with the window's close button</td><td>Clicking × at the top right of the window closes only the current file. When this is off, all the files in the window are closed.</td><td>Off</td><td><code>tab_bar.close_one</code></td></tr>
+<tr><td>Open in a new window when launched from outside</td><td>Files opened from File Explorer or another program open in a new window instead of a tab in the current window.</td><td>Off</td><td><code>tab_bar.open_new_window</code></td></tr>
+</tbody>
+</table>
+</div>
+<h2 id="tab-appearance">Appearance</h2>
+<div class="table">
+<table class="settings">
+<thead><tr><th>Item</th><th>Description</th><th>Default</th><th>Settings file key</th></tr></thead>
+<tbody>
+<tr><td>Show icons</td><td>Shows the icon of the file type on the left of each tab.</td><td>Off</td><td><code>tab_bar.icon</code></td></tr>
+<tr><td>Make tabs the same width</td><td>Makes all the tabs the same width, however long their names are.</td><td>Off</td><td><code>tab_bar.same_width</code></td></tr>
+<tr><td>Close button</td><td>The × on each tab. <b>Automatic</b> shows it only on the tab you point to.</td><td>Never</td><td><code>tab_bar.close_button</code></td></tr>
+<tr><td>Font</td><td>The font of the tabs. When this is empty, it is the same as the font Windows uses on the screen. Click <b>Reset to default</b> to empty it again.</td><td>(empty)</td><td><code>tab_bar.font_face</code></td></tr>
+<tr><td>Font size</td><td>The size of the text on the tabs. 0 means the same size as the text Windows uses on the screen.</td><td>0 (0 to 72)</td><td><code>tab_bar.font_size</code></td></tr>
+<tr><td>Sort the tab list</td><td>Sorts the list that opens from ▼ at the right end of the tab bar by name. When this is off, the list is in the order of the tabs.</td><td>On</td><td><code>tab_bar.sort_list</code></td></tr>
+<tr><td>Show tabs in multiple rows</td><td>Shows tabs that do not fit in one row on the next row. Available only when the tab bar is at the top or the bottom.</td><td>Off</td><td><code>tab_bar.multi_line</code></td></tr>
+<tr><td>Position</td><td>Where to put the tab bar. If you put it on the right or the left, the tabs are listed vertically.</td><td>Top</td><td><code>tab_bar.position</code></td></tr>
+<tr><td>Tab title</td><td>The format of the text on the tabs. If you leave it empty, the default format is used. The symbols are the same as in <a href="settings-window.html#title-format">title formats</a>.</td><td>${U?*$}${w?$h$:$h$:$f$}$m</td><td><code>tab_bar.title</code></td></tr>
+</tbody>
+</table>
+</div>
+<h2 id="tab-misc">Other</h2>
+<div class="table">
+<table class="settings">
+<thead><tr><th>Item</th><th>Description</th><th>Default</th><th>Settings file key</th></tr></thead>
+<tbody>
+<tr><td>Switch tabs with the mouse wheel</td><td>Turn the wheel over the tabs to switch to the next tab on either side.</td><td>Off</td><td><code>tab_bar.wheel</code></td></tr>
+</tbody>
+</table>
+</div>
+<!-- generated:end -->
+</main>
+</body>
+</html>

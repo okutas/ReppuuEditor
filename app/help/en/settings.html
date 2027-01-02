@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How settings work - Reppuu Editor Help</title>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="top">
+<nav>
+<span class="product">Reppuu Editor Help</span>
+<a href="index.html">Contents</a>
+<a href="search.html">Search</a>
+<a href="commands.html">Command List</a>
+</nav>
+</header>
+<main>
+<h1>How settings work</h1>
+<p>This page explains how to use the settings dialogs, where the settings are kept, and how to switch between several sets of settings.</p>
+<!-- generated:begin -->
+<nav class="toc">
+<p>On this page</p>
+<ul>
+<li><a href="#dialogs">The two settings dialogs</a></li>
+<li><a href="#type">File types</a></li>
+<li><a href="#type-list">File type list</a></li>
+<li><a href="#place">Where settings are kept</a></li>
+<li><a href="#file">Edit the settings files directly</a></li>
+<li><a href="#portable">Carry your settings with you</a></li>
+<li><a href="#move">Move settings to another computer</a></li>
+<li><a href="#profile">Profiles</a></li>
+<li><a href="#history">History and favorites</a></li>
+</ul>
+</nav>
+<!-- generated:end -->
+
+<h2 id="dialogs">The two settings dialogs</h2>
+<div class="table">
+<table>
+<thead><tr><th>Dialog</th><th>What it covers</th><th>How to open it</th></tr></thead>
+<tbody>
+<tr><td>Common settings</td><td>Settings shared by all files</td><td>Tools ▸ Common settings... (<kbd>Ctrl+6</kbd>)</td></tr>
+<tr><td>File type settings</td><td>Settings for each type of file</td><td>Tools ▸ File type settings... (<kbd>Ctrl+5</kbd>)</td></tr>
+</tbody>
+</table>
+</div>
+<ul>
+<li>Switch pages with the list on the left. Type a word in <b>Search settings</b> at the top left to show only the items that contain it.</li>
+<li>Click <b>OK</b> to apply your changes right away. Click <b>Cancel</b> to leave everything as it was.</li>
+<li>Press <kbd>F1</kbd> or click <b>Help</b> to open the help for the page you are looking at.</li>
+</ul>
+
+<h2 id="type">File types</h2>
+<p>A file type is a kind of file, such as text, C/C++, HTML, or CSV/TSV. It is determined by the file extension, and you can set the tab width, syntax coloring, and so on for each type. Files that do not match any other type use the type called Default.</p>
+
+<h2 id="type-list">File type list</h2>
+<p><b>Tools ▸ File type list...</b> (<kbd>Ctrl+4</kbd>) shows all the types and lets you add and delete them.</p>
+<div class="table">
+<table>
+<thead><tr><th>Button</th><th>What it does</th></tr></thead>
+<tbody>
+<tr><td>Change settings...</td><td>Opens the settings dialog for the selected type</td></tr>
+<tr><td>Apply temporarily</td><td>Treats only the current document as the selected type. Use it, for example, to color a file that has no extension</td></tr>
+<tr><td>Add</td><td>Creates a new type</td></tr>
+<tr><td>Duplicate</td><td>Creates a new type with the same settings as the selected type</td></tr>
+<tr><td>Reset</td><td>Returns a built-in type to its default settings</td></tr>
+<tr><td>Delete</td><td>Deletes the selected type. The Default type cannot be deleted</td></tr>
+<tr><td>Move up, Move down</td><td>Changes the order. If two types have the same extension, the one higher in the list is used</td></tr>
+<tr><td>Export..., Import...</td><td>Writes the settings of a type to a file, or reads them from a file. Colors are not included</td></tr>
+</tbody>
+</table>
+</div>
+<p class="note">Except for <b>Change settings...</b>, <b>Apply temporarily</b>, and <b>Export...</b>, changes are saved as soon as you click the button. Closing the dialog with <b>Cancel</b> does not reverse them.</p>
+<p>The check boxes at the bottom are for <a href="external.html#association">opening files from File Explorer</a>.</p>
+
+<h2 id="place">Where settings are kept</h2>
+<p>Settings are normally kept in the <code>%APPDATA%\Reppuu</code> folder. To open it in File Explorer, click <b>Settings folder &gt;&gt;</b> at the bottom left of Common settings and choose <b>Open</b>.</p>
+<div class="table">
+<table>
+<thead><tr><th>File</th><th>Contents</th></tr></thead>
+<tbody>
+<tr><td><code>settings.toml</code></td><td>Common settings and colors</td></tr>
+<tr><td><code>types.toml</code></td><td>File type settings and highlighted keywords</td></tr>
+<tr><td><code>keys.toml</code></td><td>Key bindings</td></tr>
+<tr><td><code>menus.toml</code></td><td>Custom menus</td></tr>
+<tr><td><code>mainmenu.toml</code></td><td>Main menu</td></tr>
+<tr><td><code>toolbar.toml</code></td><td>Toolbar</td></tr>
+<tr><td><code>history.toml</code></td><td>History, such as recently used files and text you searched for</td></tr>
+<tr><td><code>profiles.toml</code></td><td>List of profiles</td></tr>
+</tbody>
+</table>
+</div>
+<p>Each file is created when it is needed. If you have not changed something, there is no file for it.</p>
+<p class="note">If you installed Reppuu Editor from the Microsoft Store, the settings are kept in the folder that Windows provides for each app. Choose <b>Open</b> as described above to see where it is. Uninstalling Reppuu Editor also removes the settings and history. To keep them, first copy the contents of this folder to another place.</p>
+
+<h2 id="file">Edit the settings files directly</h2>
+<p>Click <b>Open settings file</b> at the bottom left of Common settings or File type settings to open the settings file as text. Each line has an explanation. When you edit the file and save it, the changes take effect right away.</p>
+<p>If a line is not written correctly, the default value is used for that item, and you are told which line it is. The settings file key in the descriptions of the settings is the name used in this file. <code>view.toolbar</code> means <code>toolbar</code> under <code>[view]</code>.</p>
+
+<h2 id="portable">Carry your settings with you</h2>
+<p>If you put a file named <code>settings.toml</code> in the same folder as the Reppuu Editor program file, all the settings and history are kept in that folder. Use this to carry the program on a USB drive. The file can be empty. This is not available if you installed Reppuu Editor from the Microsoft Store.</p>
+
+<h2 id="move">Move settings to another computer</h2>
+<p>To move everything, exit Reppuu Editor, and then copy the contents of the settings folder to the same place on the other computer. To move only some of the settings, use <b>Export...</b> and <b>Import...</b> in the following places.</p>
+<div class="table">
+<table>
+<thead><tr><th>What to move</th><th>Where</th></tr></thead>
+<tbody>
+<tr><td>Key bindings, custom menus, the main menu, highlighted keywords</td><td>The page for each in Common settings</td></tr>
+<tr><td>Colors, regex keywords, keyword help</td><td>The page for each in File type settings</td></tr>
+<tr><td>The settings of a file type</td><td>File type list</td></tr>
+<tr><td>The file tree</td><td>File Tree Settings</td></tr>
+</tbody>
+</table>
+</div>
+
+<h2 id="profile">Profiles</h2>
+<p>You can create several sets of settings, such as one for work and one for home, and switch between them. Each profile has its own settings and history.</p>
+<ol>
+<li>Open <b>Tools ▸ Profile manager...</b>, click <b>New...</b>, and enter a name.</li>
+<li>Select the profile in the list and click <b>Launch</b>. A new Reppuu Editor opens with that profile. At first, all its settings have their default values.</li>
+</ol>
+<ul>
+<li>Once you have created a profile, you are asked which one to use each time the program starts. To always use the same one, select it and click <b>Set as startup default</b>. You are then no longer asked.</li>
+<li><b>Delete</b> only removes the profile from the list. Its settings folder is kept.</li>
+<li>You can also choose the profile by adding <code>-PROF=name</code> when you start the program (see <a href="windows.html#command-line">Command line options</a>).</li>
+</ul>
+
+<h2 id="history">History and favorites</h2>
+<p>With <b>Tools ▸ Manage history...</b>, you can see and delete the records of recently used files, text you searched for, and so on.</p>
+<ul>
+<li>Mark a file or folder with ★ to make it a favorite. Favorites are not pushed out by newer items.</li>
+<li>Use the buttons to the right of <b>Delete</b> to delete many items at once. <b>Missing...</b> deletes only the files that no longer exist.</li>
+<li>Files and folders in <b>Exclude list</b> are no longer added to the history. You can use <code>*</code>, as in <code>C:\temp\*</code>.</li>
+</ul>
+<p class="note">Items you delete in this dialog are deleted right away and cannot be restored.</p>
+</main>
+</body>
+</html>

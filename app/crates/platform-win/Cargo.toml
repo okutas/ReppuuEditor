@@ -1,0 +1,82 @@
+# Windows の実装。GDI + DirectWrite による描画
+[package]
+name = "reppuu-platform-win"
+version.workspace = true
+edition.workspace = true
+publish.workspace = true
+
+[dependencies]
+reppuu-platform = { path = "../platform" }
+# コードページ API (CodePageApi) を実装する
+reppuu-encoding = { path = "../encoding" }
+# 画面に表示するエラーメッセージ(文言テーブル)
+reppuu-lang = { path = "../lang" }
+# #[implement] が生成するコードが直接参照するため
+windows-core.workspace = true
+
+[dependencies.windows]
+workspace = true
+features = [
+    "Win32_Foundation",
+    "Win32_Graphics_DirectWrite",
+    # ダイアログ・アウトラインウィンドウのタイトルバーを暗くする(DwmSetWindowAttribute)
+    "Win32_Graphics_Dwm",
+    "Win32_Graphics_Gdi",
+    # 背景画像を読み込む(WIC)
+    "Win32_Graphics_Imaging",
+    # UI 言語の判定(GetUserDefaultUILanguage)
+    "Win32_Globalization",
+    "Win32_Storage_FileSystem",
+    # パッケージ(MSIX)として動いているかの判定(GetCurrentPackageFamilyName)
+    "Win32_Storage_Packaging_Appx",
+    "Win32_System_DataExchange",
+    "Win32_System_Environment",
+    # 外部 DLL (正規表現ライブラリ・MIGEMO)を読み込む(LoadLibraryExW・GetProcAddress・FreeLibrary)
+    "Win32_System_LibraryLoader",
+    # 警告音(MessageBeep)
+    "Win32_System_Diagnostics_Debug",
+    "Win32_System_Memory",
+    # ドラッグ&ドロップ(IDropTarget・IDropSource・DoDragDrop・OleInitialize)と修飾キー状態の定数(MK_CONTROL など)
+    "Win32_System_Ole",
+    "Win32_System_SystemServices",
+    # データオブジェクトの記憶域(STGMEDIUM・ReleaseStgMedium)
+    "Win32_System_Com_StructuredStorage",
+    "Win32_System_Registry",
+    "Win32_System_Com",
+    # ツールチップ(TOOLTIPS_CLASS)
+    "Win32_UI_Controls",
+    # フォントダイアログ(ChooseFontW)
+    "Win32_UI_Controls_Dialogs",
+    "Win32_UI_HiDpi",
+    "Win32_UI_Shell",
+    "Win32_UI_Shell_Common",
+    "Win32_UI_Input_KeyboardAndMouse",
+    # IME の再変換(ImmSetCompositionStringW、WM_IME_REQUEST への応答)
+    "Win32_UI_Input_Ime",
+    "Win32_UI_WindowsAndMessaging",
+    "Win32_System_Threading",
+    # 現地時刻(GetLocalTime)
+    "Win32_System_SystemInformation",
+    # 2 回目の起動時の受け渡し(名前付きパイプ、プロセストークンのユーザー情報。`ConnectNamedPipe` の宣言に `Win32_System_IO` が必要)
+    "Win32_System_Pipes",
+    "Win32_Security",
+    "Win32_System_IO",
+    # 外部コマンド実行(子プロセスもまとめて終了。CreateJobObjectW ほか)
+    "Win32_System_JobObjects",
+    # SQL*Plus への書き込み(AttachConsole・WriteConsoleInputW・GetConsoleWindow ほか)
+    "Win32_System_Console",
+    # 実行中の SQL*Plus を探す(プロセス一覧。CreateToolhelp32Snapshot ほか)
+    "Win32_System_Diagnostics_ToolHelp",
+]
+
+[dev-dependencies]
+reppuu-platform = { path = "../platform", features = ["testkit"] }
+reppuu-view = { path = "../view" }
+reppuu-core = { path = "../core" }
+
+[[test]]
+name = "all"
+path = "../../test/platform-win/integration/all.rs"
+
+[lints]
+workspace = true

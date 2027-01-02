@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Common settings: Files - Reppuu Editor Help</title>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="top">
+<nav>
+<span class="product">Reppuu Editor Help</span>
+<a href="index.html">Contents</a>
+<a href="search.html">Search</a>
+<a href="commands.html">Command List</a>
+</nav>
+</header>
+<main>
+<h1>Common settings: Files</h1>
+<p>What happens when you open and save files, and when another program changes a file you have open. To open this page, choose <b>Tools ▸ Common settings...</b> (<kbd>Ctrl+6</kbd>) and select <b>Files</b>.</p>
+<!-- generated:begin -->
+<nav class="toc">
+<p>On this page</p>
+<ul>
+<li><a href="#file-lock">File locking</a></li>
+<li><a href="#saving">Saving</a></li>
+<li><a href="#save-all-types">Save As list (when the file type is [User specified])</a></li>
+<li><a href="#file-open">Opening files</a></li>
+<li><a href="#lock">Locking mode</a></li>
+</ul>
+</nav>
+<h2 id="file-lock">File locking</h2>
+<div class="table">
+<table class="settings">
+<thead><tr><th>Item</th><th>Description</th><th>Default</th><th>Settings file key</th></tr></thead>
+<tbody>
+<tr><td>Locking mode</td><td>Keeps other programs from using a file while you have it open. For details, see "Locking mode" below.</td><td>Deny writing</td><td><code>file.share_mode</code></td></tr>
+<tr><td>Watch for file updates</td><td>Tells you when another program changes a file you have open.</td><td>On</td><td><code>file.watch_updates</code></td></tr>
+<tr><td>Autoload delay</td><td>The number of seconds to wait before telling you, after noticing that another program has changed the file. A longer time works better for files that are written to again and again.</td><td>1 (0 to 60)</td><td><code>file.autoload_delay</code></td></tr>
+<tr><td>Disable editing when write protection is detected</td><td>Also prevents editing of files that cannot be overwritten, such as read-only files. When this is off, you can edit them, and you give a different name when you save.</td><td>Off</td><td><code>file.uneditable_if_unwritable</code></td></tr>
+</tbody>
+</table>
+</div>
+<h2 id="saving">Saving</h2>
+<div class="table">
+<table class="settings">
+<thead><tr><th>Item</th><th>Description</th><th>Default</th><th>Settings file key</th></tr></thead>
+<tbody>
+<tr><td>Save even if nothing has changed</td><td><b>Save</b> writes the file again even if there are no changes. When this is off, nothing happens if there are no changes.</td><td>On</td><td><code>file.save_unmodified</code></td></tr>
+<tr><td>Save automatically</td><td>Saves documents with changes to their files at a set interval.</td><td>Off</td><td><code>file.autosave</code></td></tr>
+<tr><td>Interval</td><td>The interval for autosave, in minutes.</td><td>5 (1 to 999)</td><td><code>file.autosave_minutes</code></td></tr>
+<tr><td>Write recovery data in case of a crash</td><td>Stores your unsaved text in a separate place in case the program ends unexpectedly, for example because of a power failure. You are asked whether to restore it the next time the program starts.</td><td>On</td><td><code>recovery.enabled</code></td></tr>
+</tbody>
+</table>
+</div>
+<h2 id="save-all-types">Save As list (when the file type is [User specified])</h2>
+<div class="table">
+<table class="settings">
+<thead><tr><th>Item</th><th>Description</th><th>Default</th><th>Settings file key</th></tr></thead>
+<tbody>
+<tr><td>Show all files when saving a new file</td><td>When you save a new document under a name, the dialog shows all kinds of files. When this is off, it shows only files with the extensions of the current file type.</td><td>Off</td><td><code>file.save_all_types_new</code></td></tr>
+<tr><td>Show all files when saving an existing file</td><td>The same setting for when you save a document that already has a name under a different name.</td><td>Off</td><td><code>file.save_all_types_existing</code></td></tr>
+</tbody>
+</table>
+</div>
+<h2 id="file-open">Opening files</h2>
+<div class="table">
+<table class="settings">
+<thead><tr><th>Item</th><th>Description</th><th>Default</th><th>Settings file key</th></tr></thead>
+<tbody>
+<tr><td>Close the current file when dropping a new one</td><td>When you drop a file on the window, the current file is closed and the new one opens in the same window. If you drop several files, only the first one is opened.</td><td>Off</td><td><code>file.drop_close_open</code></td></tr>
+<tr><td>Maximum files per drop</td><td>The largest number of files to open at once. This also applies when you select several files in the Open dialog.</td><td>8 (1 to 100)</td><td><code>file.drop_max</code></td></tr>
+<tr><td>Restore cursor position when opening</td><td>Starts at the position where the cursor was when you last closed the file.</td><td>On</td><td><code>file.restore_caret</code></td></tr>
+<tr><td>Restore bookmarks when opening</td><td>Restores the bookmarks you added before.</td><td>On</td><td><code>file.restore_bookmarks</code></td></tr>
+<tr><td>Decode MIME headers when opening</td><td>When you open an email file, parts such as the subject in the form <code>=?ISO-2022-JP?B?...?=</code> are changed to readable text. If you save the file, the readable text is written.</td><td>Off</td><td><code>file.decode_mime_header</code></td></tr>
+<tr><td>Ask when the encoding differs from last time</td><td>When the detected encoding differs from the one used the last time you opened the file, you are asked which one to use.</td><td>On</td><td><code>file.ask_code_change</code></td></tr>
+<tr><td>Warn when the file does not exist</td><td>When you try to open a file that does not exist, you are told so before a new document is created.</td><td>Off</td><td><code>file.warn_missing</code></td></tr>
+<tr><td>Warn when opening a large file</td><td>Asks you to confirm before opening a file larger than the size you set.</td><td>Off</td><td><code>file.warn_large</code></td></tr>
+<tr><td>MB</td><td>The size at which the confirmation directly above is shown.</td><td>10 (1 to 10240)</td><td><code>file.warn_large_mb</code></td></tr>
+</tbody>
+</table>
+</div>
+<!-- generated:end -->
+
+<h2 id="lock">Locking mode</h2>
+<div class="table">
+<table>
+<thead><tr><th>Choice</th><th>Other programs, while the file is open</th></tr></thead>
+<tbody>
+<tr><td>Don't lock</td><td>Can read and write the file</td></tr>
+<tr><td>Deny writing</td><td>Can read the file, but cannot change, delete, or rename it</td></tr>
+<tr><td>Deny reading and writing</td><td>Cannot even read the file. Grep in Reppuu Editor cannot read it either</td></tr>
+</tbody>
+</table>
+</div>
+<p>To watch a log file that another program keeps writing to, select <b>Don't lock</b>. Documents opened in view mode never block other programs, whichever you select.</p>
+<p>For more about changes made by other programs, autosave, and recovery, see <a href="files.html">Files</a>.</p>
+</main>
+</body>
+</html>

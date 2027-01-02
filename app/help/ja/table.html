@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CSV・TSV の表 - 烈風エディタ ヘルプ</title>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="top">
+<nav>
+<span class="product">烈風エディタ ヘルプ</span>
+<a href="index.html">目次</a>
+<a href="search.html">キーワード検索</a>
+<a href="commands.html">コマンド一覧</a>
+</nav>
+</header>
+<main>
+<h1>CSV・TSV の表</h1>
+<p>CSV（カンマ区切り）や TSV（タブ区切り）のファイルを、表の形で見て、書き換えられます。</p>
+<!-- generated:begin -->
+<nav class="toc">
+<p>このページの内容</p>
+<ul>
+<li><a href="#show">表として見る</a></li>
+<li><a href="#move">セルを動く・選ぶ</a></li>
+<li><a href="#edit">セルを書き換える</a></li>
+<li><a href="#copy">コピーと貼り付け</a></li>
+<li><a href="#rows">行と列を足す・消す</a></li>
+<li><a href="#sort">並べ替える</a></li>
+<li><a href="#filter">絞り込む</a></li>
+<li><a href="#text">文字のままで見やすくする</a></li>
+</ul>
+</nav>
+<!-- generated:end -->
+
+<h2 id="show">表として見る</h2>
+<p>「表示 ▸ 表として表示」（<kbd>Shift+F5</kbd>）で、文字のままの表示と表を切り替えます。ファイルを開いたときは、いつも文字のままの表示です。</p>
+<ul>
+<li>区切りの文字は、自動で決まります。違っているときは、「表示 ▸ CSV の区切り文字」と「CSV の囲み文字」で選びます。</li>
+<li>先頭の行は見出しとして、いつも上に出ます。見出しの無いファイルでは、「表示 ▸ 見出し行を固定」を切にします。</li>
+<li><a href="view.html#split">画面を分ける</a>と、片方を表、もう片方を文字のままにできます。</li>
+</ul>
+
+<h2 id="move">セルを動く・選ぶ</h2>
+<div class="table">
+<table>
+<thead><tr><th>したいこと</th><th>キー</th></tr></thead>
+<tbody>
+<tr><td>となりのセルへ</td><td>矢印キー。右へは <kbd>Tab</kbd>、下へは <kbd>Enter</kbd> でも</td></tr>
+<tr><td>表の端へ</td><td><kbd>Ctrl</kbd> ＋矢印キー</td></tr>
+<tr><td>範囲を選ぶ</td><td><kbd>Shift</kbd> ＋矢印キー、またはドラッグ</td></tr>
+<tr><td>列の全体を選ぶ</td><td><kbd>Ctrl+Space</kbd>、または列の番号をクリック</td></tr>
+<tr><td>行の全体を選ぶ</td><td><kbd>Shift+Space</kbd>、または行の番号をクリック</td></tr>
+<tr><td>表の全体を選ぶ</td><td><kbd>Ctrl+A</kbd></td></tr>
+</tbody>
+</table>
+</div>
+
+<h2 id="edit">セルを書き換える</h2>
+<ul>
+<li>セルを選んでそのまま打つと、値が新しいものに変わります。</li>
+<li>今の値を直すときは、<kbd>F2</kbd> かダブルクリックです。</li>
+<li><kbd>Enter</kbd> か <kbd>Tab</kbd> で決まります。<kbd>Esc</kbd> でやめます。</li>
+<li>セルの中で改行するときは、<kbd>Alt+Enter</kbd> です。</li>
+<li><kbd>Delete</kbd> で、選んだセルの値を消します。</li>
+</ul>
+<p>値にカンマや改行が入っているときに必要な囲みの文字は、自動で付きます。</p>
+
+<h2 id="copy">コピーと貼り付け</h2>
+<p>表計算ソフトとの間で、そのままコピーと貼り付けができます。値を 1 つだけコピーして、広い範囲を選んで貼り付けると、範囲のすべてのセルに入ります。</p>
+
+<h2 id="rows">行と列を足す・消す</h2>
+<p>「編集 ▸ 表の行と列」か、右クリックのメニューから選びます。</p>
+<div class="table">
+<table>
+<thead><tr><th>したいこと</th><th>操作</th></tr></thead>
+<tbody>
+<tr><td>行を足す・消す</td><td>行の挿入・行の削除。選んだ行の数だけ、上に足します</td></tr>
+<tr><td>列を足す・消す</td><td>列の挿入・列の削除。選んだ列の数だけ、左に足します</td></tr>
+<tr><td>列の幅を合わせる</td><td>列幅の自動調整。または、列の番号の境目をダブルクリック</td></tr>
+</tbody>
+</table>
+</div>
+<p>列の番号の境目をドラッグすると、幅を好きに変えられます。幅はファイルには残りません。</p>
+
+<h2 id="sort">並べ替える</h2>
+<p>並べ替えたい列のセルを選んで、<kbd>Alt+A</kbd>（昇順）か <kbd>Alt+D</kbd>（降順）を押します。</p>
+<ul>
+<li>数と日付は、大きさの順に並びます。空のセルは、いつも最後です。</li>
+<li>2 行以上を選んでいるときは、選んだ行だけを並べ替えます。</li>
+<li>見出しの行は動きません。</li>
+<li>並べ替えると、ファイルの行の順も変わります。元の順に戻すときは「元に戻す」（<kbd>Ctrl+Z</kbd>）です。</li>
+</ul>
+
+<h2 id="filter">絞り込む</h2>
+<p>条件に合う行だけを出します。隠れた行は見えないだけで、ファイルからは消えません。</p>
+<ol>
+<li>絞り込みたい列のセルを選んで、<kbd>Alt+↓</kbd> を押します。</li>
+<li>「値を選ぶ」で、出したい値にチェックを付けます。「検索」に文字を入れると、一覧を減らせます。</li>
+<li>「含む」「以上」などの条件にするときは、「比べ方で選ぶ」を選びます。</li>
+<li>「OK」を押します。</li>
+</ol>
+<ul>
+<li>「編集 ▸ 表の並べ替えと絞り込み ▸ 絞り込み」を入にすると、列の番号の横にボタンが出て、そこからも条件を決められます。</li>
+<li>いくつもの列に条件を付けると、すべてに合う行だけが出ます。</li>
+<li>「選んだセルの値で絞り込み」は、今のセルと同じ値の行だけを出します。</li>
+<li>すべての行を出すときは、「絞り込みを解除」を選びます。</li>
+<li>絞り込んだまま値を書き換えても、行はすぐには隠れません。条件に合わせ直すときは、「絞り込みを再適用」を選びます。</li>
+</ul>
+<p class="note">検索と置換は、隠れた行にも効きます。</p>
+
+<h2 id="text">文字のままで見やすくする</h2>
+<ul>
+<li>CSV と TSV のファイルは、列ごとに色が変わります。</li>
+<li>列の始まりをそろえて見るときは、<a href="type-screen.html#layout">タイプ別設定の「スクリーン」</a>の「TSV/CSV モード」を、TSV か CSV にします。</li>
+</ul>
+</main>
+</body>
+</html>

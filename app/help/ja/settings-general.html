@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>共通設定: 全般 - 烈風エディタ ヘルプ</title>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="top">
+<nav>
+<span class="product">烈風エディタ ヘルプ</span>
+<a href="index.html">目次</a>
+<a href="search.html">キーワード検索</a>
+<a href="commands.html">コマンド一覧</a>
+</nav>
+</header>
+<main>
+<h1>共通設定: 全般</h1>
+<p>カーソルの動き、スクロール、履歴の数、閉じるときの確認、タスクトレイを決めます。「ツール ▸ 共通設定...」（<kbd>Ctrl+6</kbd>）の「全般」で開きます。</p>
+<!-- generated:begin -->
+<nav class="toc">
+<p>このページの内容</p>
+<ul>
+<li><a href="#cursor">カーソル</a></li>
+<li><a href="#caret-style">カーソルの形</a></li>
+<li><a href="#scroll">スクロール</a></li>
+<li><a href="#history">履歴</a></li>
+<li><a href="#closing">閉じるとき</a></li>
+<li><a href="#tray">タスクトレイ</a></li>
+<li><a href="#tips">使い方</a></li>
+</ul>
+</nav>
+<h2 id="cursor">カーソル</h2>
+<div class="table">
+<table class="settings">
+<thead><tr><th>項目</th><th>説明</th><th>はじめの値</th><th>設定ファイルのキー</th></tr></thead>
+<tbody>
+<tr><td>フリーカーソル</td><td>行の終わりより右にもカーソルを置けるようにします。</td><td>切</td><td><code>general.free_cursor</code></td></tr>
+<tr><td>単語単位の移動で、両端に止まる</td><td><kbd>Ctrl+←</kbd>・<kbd>Ctrl+→</kbd> で単語ごとに移動するとき、単語の先頭と末尾の両方で止まります。切のときは、先頭だけで止まります。</td><td>切</td><td><code>general.word_both_ends</code></td></tr>
+<tr><td>段落単位の移動で、両端に止まる</td><td>「移動 ▸ カーソルの移動」の「前の段落へ」「次の段落へ」で、段落の先頭と末尾の両方で止まります。</td><td>切</td><td><code>general.para_both_ends</code></td></tr>
+<tr><td>クリックでウィンドウを有効にするとき、カーソルを動かさない</td><td>ほかのソフトから戻るために烈風エディタをクリックしたとき、カーソルを元の位置のままにします。</td><td>切</td><td><code>general.no_move_on_activate</code></td></tr>
+</tbody>
+</table>
+</div>
+<h2 id="caret-style">カーソルの形</h2>
+<div class="table">
+<table class="settings">
+<thead><tr><th>項目</th><th>説明</th><th>はじめの値</th><th>設定ファイルのキー</th></tr></thead>
+<tbody>
+<tr><td>カーソル形状</td><td>「Windows風」は、挿入のとき細い棒、上書きのとき箱になります。「MS-DOS風」は、挿入のとき低い箱、上書きのとき箱になります。</td><td>Windows風</td><td><code>general.caret_style</code></td></tr>
+</tbody>
+</table>
+</div>
+<h2 id="scroll">スクロール</h2>
+<div class="table">
+<table class="settings">
+<thead><tr><th>項目</th><th>説明</th><th>はじめの値</th><th>設定ファイルのキー</th></tr></thead>
+<tbody>
+<tr><td>スクロール行数</td><td><kbd>↑</kbd>・<kbd>↓</kbd> などでカーソルが画面の外に出るとき、一度に動かす行数です。</td><td>1（1〜100）</td><td><code>scroll.lines</code></td></tr>
+<tr><td>少し滑らかにスクロールする</td><td>ホイールとスクロールバーでの動きを、少し滑らかにします。</td><td>切</td><td><code>scroll.smooth</code></td></tr>
+<tr><td>ホイールでページ送り</td><td>選んだキーかボタンを押しながらホイールを回すと、1 ページずつ動きます。</td><td>なし</td><td><code>scroll.wheel_page_key</code></td></tr>
+<tr><td>ホイールで横スクロール</td><td>選んだキーかボタンを押しながらホイールを回すと、横に動きます。</td><td>Shift キー</td><td><code>scroll.wheel_hscroll_key</code></td></tr>
+<tr><td>最後の行が上端に来るまでスクロールする</td><td>文書の最後の行を、画面のいちばん上まで動かせるようにします。文書の終わりを、画面の上の方で書きたいときに使います。</td><td>切</td><td><code>view.scroll_past_end</code></td></tr>
+</tbody>
+</table>
+</div>
+<h2 id="history">履歴</h2>
+<div class="table">
+<table class="settings">
+<thead><tr><th>項目</th><th>説明</th><th>はじめの値</th><th>設定ファイルのキー</th></tr></thead>
+<tbody>
+<tr><td>ファイル履歴の最大数</td><td>「ファイル ▸ 最近使ったファイル」に出す数です。</td><td>15（0〜36）</td><td><code>history.max_files</code></td></tr>
+<tr><td>ファイル履歴をクリア</td><td>最近使ったファイルの記録を、確認のあとすべて消します。</td><td></td><td></td></tr>
+<tr><td>フォルダー履歴の最大数</td><td>「ファイル ▸ 最近使ったフォルダー」に出す数です。</td><td>15（0〜36）</td><td><code>history.max_folders</code></td></tr>
+<tr><td>フォルダー履歴をクリア</td><td>最近使ったフォルダーの記録を、確認のあとすべて消します。</td><td></td><td></td></tr>
+</tbody>
+</table>
+</div>
+<h2 id="closing">閉じるとき</h2>
+<div class="table">
+<table class="settings">
+<thead><tr><th>項目</th><th>説明</th><th>はじめの値</th><th>設定ファイルのキー</th></tr></thead>
+<tbody>
+<tr><td>複数のウィンドウを同時に閉じるとき確認する</td><td>「ウィンドウ ▸ すべて閉じる」などで、いくつものウィンドウをまとめて閉じる前に確認します。</td><td>切</td><td><code>general.confirm_close_multiple</code></td></tr>
+<tr><td>終了のとき、開いているウィンドウがあれば確認する</td><td>「ファイル ▸ 終了」で終える前に確認します。この項目に関係なく、保存していない変更があるときは、保存するかを確認します。</td><td>切</td><td><code>general.confirm_exit</code></td></tr>
+</tbody>
+</table>
+</div>
+<h2 id="tray">タスクトレイ</h2>
+<div class="table">
+<table class="settings">
+<thead><tr><th>項目</th><th>説明</th><th>はじめの値</th><th>設定ファイルのキー</th></tr></thead>
+<tbody>
+<tr><td>タスクトレイを使う</td><td>画面の右下の通知領域に、烈風エディタのアイコンを出します。</td><td>切</td><td><code>general.tray_icon</code></td></tr>
+<tr><td>タスクトレイに常駐する</td><td>ウィンドウをすべて閉じても、烈風エディタを終わらせずに残します。「タスクトレイを使う」が入のときだけ選べます。</td><td>切</td><td><code>general.tray_resident</code></td></tr>
+<tr><td>メニューを呼び出すキー</td><td>ほかのソフトを使っている間も、タスクトレイのメニューを出せるキーです。<kbd>Ctrl</kbd> か <kbd>Alt</kbd> を含めます。空にすると使いません。「タスクトレイを使う」が入のときだけ選べます。</td><td><kbd>Ctrl+Alt+Z</kbd></td><td><code>general.tray_hotkey</code></td></tr>
+</tbody>
+</table>
+</div>
+<!-- generated:end -->
+
+<h2 id="tips">使い方</h2>
+<h3 id="tips-free-cursor">フリーカーソル</h3>
+<p>入れると、行の終わりより右にもカーソルを置けます。そこで文字を打つと、行の終わりからカーソルまでが半角の空白で埋まります。表のように桁をそろえて書くときに便利です。</p>
+<h3 id="tips-wheel">ホイールのキー</h3>
+<p>「ホイールでページ送り」と「ホイールで横スクロール」に同じキーを選んだときは、横スクロールになります。どちらかに <kbd>Ctrl</kbd> キーを選ぶと、<kbd>Ctrl</kbd> を押しながらホイールを回しても、文字の大きさは変わらなくなります。</p>
+<h3 id="tips-history">履歴のクリア</h3>
+<p>「ファイル履歴をクリア...」「フォルダー履歴をクリア...」は、確認のあとすぐに消します。共通設定を「キャンセル」で閉じても戻りません。1 件ずつ消したいときや、よく使うものをお気に入りにしたいときは、「ツール ▸ 履歴の管理...」を使います。</p>
+<h3 id="tips-tray">タスクトレイ</h3>
+<p>「タスクトレイを使う」を入れると、画面の右下の通知領域にアイコンが出ます。クリックすると、新規作成・開く・最近使ったファイルなどのメニューが出ます。「メニューを呼び出すキー」を決めておくと、ほかのソフトを使っている間も、そのキーで同じメニューを出せます。</p>
+<p>「タスクトレイに常駐する」も入れると、ウィンドウをすべて閉じても終わらず、次に使うときに早く開きます。終わらせるときは、「ファイル ▸ 終了」を選びます。</p>
+</main>
+</body>
+</html>

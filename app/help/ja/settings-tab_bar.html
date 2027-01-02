@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>共通設定: タブバー - 烈風エディタ ヘルプ</title>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="top">
+<nav>
+<span class="product">烈風エディタ ヘルプ</span>
+<a href="index.html">目次</a>
+<a href="search.html">キーワード検索</a>
+<a href="commands.html">コマンド一覧</a>
+</nav>
+</header>
+<main>
+<h1>共通設定: タブバー</h1>
+<p>開いているファイルをタブで切り替える帯について決めます。「ツール ▸ 共通設定...」（<kbd>Ctrl+6</kbd>）の「タブバー」で開きます。タブの使い方は<a href="windows.html">ウィンドウとタブ</a>にあります。</p>
+<!-- generated:begin -->
+<nav class="toc">
+<p>このページの内容</p>
+<ul>
+<li><a href="#items">項目</a></li>
+<li><a href="#tab-automatic">動作</a></li>
+<li><a href="#tab-appearance">外観</a></li>
+<li><a href="#tab-misc">その他</a></li>
+</ul>
+</nav>
+<h2 id="items">項目</h2>
+<div class="table">
+<table class="settings">
+<thead><tr><th>項目</th><th>説明</th><th>はじめの値</th><th>設定ファイルのキー</th></tr></thead>
+<tbody>
+<tr><td>タブバーを表示</td><td>タブバーを出します。「表示 ▸ タブバー」でも切り替えられます。</td><td>切</td><td><code>tab_bar.show</code></td></tr>
+</tbody>
+</table>
+</div>
+<h2 id="tab-automatic">動作</h2>
+<div class="table">
+<table class="settings">
+<thead><tr><th>項目</th><th>説明</th><th>はじめの値</th><th>設定ファイルのキー</th></tr></thead>
+<tbody>
+<tr><td>ウィンドウをグループ化して、まとめて扱う</td><td>開いたファイルを 1 つのウィンドウにまとめ、タブで切り替えます。切のときは、ファイルごとに別のウィンドウになります。タブバーを出しているときだけ働きます。</td><td>入</td><td><code>tab_bar.group</code></td></tr>
+<tr><td>最後のファイルを閉じたとき、無題の文書を残す</td><td>最後のファイルを閉じても、何も書いていない文書を残し、ウィンドウを閉じません。</td><td>入</td><td><code>tab_bar.retain_empty</code></td></tr>
+<tr><td>ウィンドウの閉じるボタンで、今のファイルだけを閉じる</td><td>ウィンドウの右上の「×」で、今のファイルだけを閉じます。切のときは、まとめたファイルをすべて閉じます。</td><td>切</td><td><code>tab_bar.close_one</code></td></tr>
+<tr><td>外部から起動するときは新しいウィンドウで開く</td><td>エクスプローラーなどから開いたファイルを、今のウィンドウのタブにせず、新しいウィンドウに出します。</td><td>切</td><td><code>tab_bar.open_new_window</code></td></tr>
+</tbody>
+</table>
+</div>
+<h2 id="tab-appearance">外観</h2>
+<div class="table">
+<table class="settings">
+<thead><tr><th>項目</th><th>説明</th><th>はじめの値</th><th>設定ファイルのキー</th></tr></thead>
+<tbody>
+<tr><td>アイコンを表示</td><td>タブの左に、ファイルの種類のアイコンを出します。</td><td>切</td><td><code>tab_bar.icon</code></td></tr>
+<tr><td>タブを同じ幅にする</td><td>名前の長さに関係なく、すべてのタブを同じ幅にします。</td><td>切</td><td><code>tab_bar.same_width</code></td></tr>
+<tr><td>閉じるボタン</td><td>タブの「×」です。「自動表示」は、マウスを乗せたタブにだけ出します。</td><td>表示しない</td><td><code>tab_bar.close_button</code></td></tr>
+<tr><td>フォント</td><td>タブの文字のフォントです。空のときは、Windows の画面の文字と同じです。「既定に戻す」で空に戻ります。</td><td>（空）</td><td><code>tab_bar.font_face</code></td></tr>
+<tr><td>フォントのサイズ</td><td>タブの文字の大きさです。0 は、Windows の画面の文字と同じ大きさです。</td><td>0（0〜72）</td><td><code>tab_bar.font_size</code></td></tr>
+<tr><td>タブ一覧を並べ替える</td><td>タブバーの右端の ▼ で出す一覧を、名前の順に並べます。切のときは、タブの順です。</td><td>入</td><td><code>tab_bar.sort_list</code></td></tr>
+<tr><td>タブを多段にする</td><td>1 段に入りきらないタブを、次の段に出します。タブバーを上か下に置いているときだけ選べます。</td><td>切</td><td><code>tab_bar.multi_line</code></td></tr>
+<tr><td>表示位置</td><td>タブバーを置く場所です。右か左に置くと、タブが縦に並びます。</td><td>上</td><td><code>tab_bar.position</code></td></tr>
+<tr><td>タブのタイトル</td><td>タブに出す文字の書き方です。空にすると、はじめの書き方になります。使える記号は<a href="settings-window.html#title-format">タイトルの書き方</a>と同じです。</td><td>${U?*$}${w?$h$:$h$:$f$}$m</td><td><code>tab_bar.title</code></td></tr>
+</tbody>
+</table>
+</div>
+<h2 id="tab-misc">その他</h2>
+<div class="table">
+<table class="settings">
+<thead><tr><th>項目</th><th>説明</th><th>はじめの値</th><th>設定ファイルのキー</th></tr></thead>
+<tbody>
+<tr><td>マウスホイールでタブを切り替える</td><td>タブの上でホイールを回すと、となりのタブに切り替わります。</td><td>切</td><td><code>tab_bar.wheel</code></td></tr>
+</tbody>
+</table>
+</div>
+<!-- generated:end -->
+</main>
+</body>
+</html>

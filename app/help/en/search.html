@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Search - Reppuu Editor Help</title>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="top">
+<nav>
+<span class="product">Reppuu Editor Help</span>
+<a href="index.html">Contents</a>
+<a href="search.html">Search</a>
+<a href="commands.html">Command List</a>
+</nav>
+</header>
+<main class="search">
+<h1>Search</h1>
+<label for="query">Type the words you are looking for. Separate words with spaces to find topics that contain all of them.</label>
+<input id="query" type="search" autocomplete="off" spellcheck="false">
+<p class="status" id="status" role="status" data-none="Nothing was found. Try different or shorter words." data-count="Found: {0}" data-over="Found: {0}. Showing the first {1}."></p>
+<ul class="results" id="results"></ul>
+<noscript><p>Search is not available because scripts are turned off in this browser. Use the <a href="index.html">Contents</a> page instead.</p></noscript>
+</main>
+<script src="search-data.js"></script>
+<script src="../search.js"></script>
+</body>
+</html>

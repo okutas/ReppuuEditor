@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>共通設定: 支援 - 烈風エディタ ヘルプ</title>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="top">
+<nav>
+<span class="product">烈風エディタ ヘルプ</span>
+<a href="index.html">目次</a>
+<a href="search.html">キーワード検索</a>
+<a href="commands.html">コマンド一覧</a>
+</nav>
+</header>
+<main>
+<h1>共通設定: 支援</h1>
+<p>入力補完、外部ヘルプ、キーワードヘルプ、MIGEMO について決めます。「ツール ▸ 共通設定...」（<kbd>Ctrl+6</kbd>）の「支援」で開きます。</p>
+<!-- generated:begin -->
+<nav class="toc">
+<p>このページの内容</p>
+<ul>
+<li><a href="#complete">入力補完</a></li>
+<li><a href="#ext-help">外部ヘルプ</a></li>
+<li><a href="#ext-html-help">外部 HTML ヘルプ</a></li>
+<li><a href="#keyword-help">キーワードヘルプ</a></li>
+<li><a href="#migemo">MIGEMO</a></li>
+</ul>
+</nav>
+<h2 id="complete">入力補完</h2>
+<div class="table">
+<table class="settings">
+<thead><tr><th>項目</th><th>説明</th><th>はじめの値</th><th>設定ファイルのキー</th></tr></thead>
+<tbody>
+<tr><td>Enter キーで候補を決定する</td><td>入力補完の候補を <kbd>Enter</kbd> で決めます。</td><td>入</td><td><code>complete.key_enter</code></td></tr>
+<tr><td>Tab キーで候補を決定する</td><td>入力補完の候補を <kbd>Tab</kbd> で決めます。</td><td>切</td><td><code>complete.key_tab</code></td></tr>
+<tr><td>→ キーで候補を決定する</td><td>入力補完の候補を <kbd>→</kbd> で決めます。</td><td>入</td><td><code>complete.key_right</code></td></tr>
+</tbody>
+</table>
+</div>
+<h2 id="ext-help">外部ヘルプ</h2>
+<div class="table">
+<table class="settings">
+<thead><tr><th>項目</th><th>説明</th><th>はじめの値</th><th>設定ファイルのキー</th></tr></thead>
+<tbody>
+<tr><td>ファイル</td><td>「ヘルプ ▸ 外部ヘルプ」（<kbd>Ctrl+F1</kbd>）で開くファイルです。</td><td>（空）</td><td><code>assist.ext_help</code></td></tr>
+</tbody>
+</table>
+</div>
+<h2 id="ext-html-help">外部 HTML ヘルプ</h2>
+<div class="table">
+<table class="settings">
+<thead><tr><th>項目</th><th>説明</th><th>はじめの値</th><th>設定ファイルのキー</th></tr></thead>
+<tbody>
+<tr><td>ファイル</td><td>「ヘルプ ▸ 外部 HTML ヘルプ」（<kbd>F1</kbd>）で開くファイルです。<code>.chm</code> と <code>.col</code> を使えます。</td><td>（空）</td><td><code>assist.ext_html_help</code></td></tr>
+<tr><td>ビューアを 1 つにする</td><td>どのウィンドウから開いても、同じヘルプの画面を使います。切のときは、ウィンドウごとに別の画面を開きます。</td><td>入</td><td><code>assist.html_help_single</code></td></tr>
+</tbody>
+</table>
+</div>
+<h2 id="keyword-help">キーワードヘルプ</h2>
+<div class="table">
+<table class="settings">
+<thead><tr><th>項目</th><th>説明</th><th>はじめの値</th><th>設定ファイルのキー</th></tr></thead>
+<tbody>
+<tr><td>フォントの名前</td><td>キーワードヘルプの説明の文字のフォントです。「既定に戻す」で空に戻ります。</td><td>（空）</td><td><code>assist.keyword_help_font_face</code></td></tr>
+<tr><td>フォントのサイズ</td><td>キーワードヘルプの説明の文字の大きさです。0 は、検索のパネルと同じ大きさです。</td><td>0（0〜72）</td><td><code>assist.keyword_help_font_size</code></td></tr>
+</tbody>
+</table>
+</div>
+<h2 id="migemo">MIGEMO</h2>
+<div class="table">
+<table class="settings">
+<thead><tr><th>項目</th><th>説明</th><th>はじめの値</th><th>設定ファイルのキー</th></tr></thead>
+<tbody>
+<tr><td>DLL</td><td><code>migemo.dll</code> の場所です。空のときは、烈風エディタと同じフォルダーのものを使います。64 ビット版だけを使えます。</td><td>（空）</td><td><code>migemo.dll</code></td></tr>
+<tr><td>辞書のフォルダー</td><td>MIGEMO の辞書のあるフォルダーです。空のときは、烈風エディタと同じフォルダーの <code>dict</code> を使います。</td><td>（空）</td><td><code>migemo.dict</code></td></tr>
+</tbody>
+</table>
+</div>
+<!-- generated:end -->
+<ul>
+<li>入力補完の使い方は、<a href="edit.html#complete">編集</a>にあります。</li>
+<li>外部ヘルプとキーワードヘルプの使い方は、<a href="external.html#ext-help">外部との連携</a>にあります。ファイルの種類ごとに別のヘルプを使うときは、<a href="type-support.html">タイプ別設定の「支援」</a>で決めます。そちらに書いてあれば、そちらを先に使います。</li>
+<li>MIGEMO は、ローマ字のまま日本語を探す機能です。使い方は、<a href="search-replace.html#migemo">検索と置換</a>にあります。</li>
+</ul>
+</main>
+</body>
+</html>

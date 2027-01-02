@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Common settings: Status bar - Reppuu Editor Help</title>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="top">
+<nav>
+<span class="product">Reppuu Editor Help</span>
+<a href="index.html">Contents</a>
+<a href="search.html">Search</a>
+<a href="commands.html">Command List</a>
+</nav>
+</header>
+<main>
+<h1>Common settings: Status bar</h1>
+<p>How character codes are shown and how characters are counted on the status bar at the bottom of the window. To open this page, choose <b>Tools ▸ Common settings...</b> (<kbd>Ctrl+6</kbd>) and select <b>Status bar</b>.</p>
+<!-- generated:begin -->
+<h2 id="status-code">Character code</h2>
+<div class="table">
+<table class="settings">
+<thead><tr><th>Item</th><th>Description</th><th>Default</th><th>Settings file key</th></tr></thead>
+<tbody>
+<tr><td>Show Unicode values for SJIS and Latin1</td><td>In documents in SJIS, Latin1, and so on, shows the Unicode value of the character at the cursor. When this is off, the value in that encoding is shown.</td><td>Off</td><td><code>status.unicode_sjis</code></td></tr>
+<tr><td>Show Unicode values for JIS</td><td>In JIS documents, shows the Unicode value of the character.</td><td>Off</td><td><code>status.unicode_jis</code></td></tr>
+<tr><td>Show Unicode values for EUC</td><td>In EUC documents, shows the Unicode value of the character.</td><td>Off</td><td><code>status.unicode_euc</code></td></tr>
+<tr><td>Show code points for UTF-8 and CESU-8</td><td>In UTF-8 and CESU-8 documents, shows the value of the character as a number such as <code>U+3042</code>. When this is off, the bytes written in the file are shown (such as <code>E38182</code>).</td><td>On</td><td><code>status.utf8_codepoint</code></td></tr>
+<tr><td>Show code points for surrogate pairs</td><td>Shows a single number for characters that are split into two values in UTF-16, such as emoji. Available only when the item directly above is on.</td><td>On</td><td><code>status.surrogate_codepoint</code></td></tr>
+</tbody>
+</table>
+</div>
+<h2 id="status-count">Counts</h2>
+<div class="table">
+<table class="settings">
+<thead><tr><th>Item</th><th>Description</th><th>Default</th><th>Settings file key</th></tr></thead>
+<tbody>
+<tr><td>Show selection size in bytes (heavy; not recommended)</td><td>Shows the size of the selection in bytes instead of characters. Counting takes time if you select a large range. You can also switch it for the current window only with <b>View ▸ Count selection in bytes</b>.</td><td>Off</td><td><code>status.selection_bytes</code></td></tr>
+<tr><td>Show the current column as a character count</td><td>Shows the column of the cursor as the number of characters from the start of the line. When this is off, the same column as on the ruler is shown (1 for half-width characters, 2 for full-width characters).</td><td>Off</td><td><code>status.column_by_char</code></td></tr>
+</tbody>
+</table>
+</div>
+<!-- generated:end -->
+</main>
+</body>
+</html>

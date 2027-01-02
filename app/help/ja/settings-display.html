@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>共通設定: ファイル名表示 - 烈風エディタ ヘルプ</title>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="top">
+<nav>
+<span class="product">烈風エディタ ヘルプ</span>
+<a href="index.html">目次</a>
+<a href="search.html">キーワード検索</a>
+<a href="commands.html">コマンド一覧</a>
+</nav>
+</header>
+<main>
+<h1>共通設定: ファイル名表示</h1>
+<p>長いパスを、メニューや一覧で短く見せる方法を決めます。「ツール ▸ 共通設定...」（<kbd>Ctrl+6</kbd>）の「ファイル名表示」で開きます。見せ方だけの設定で、ファイルの名前や場所は変わりません。</p>
+<!-- generated:begin -->
+<nav class="toc">
+<p>このページの内容</p>
+<ul>
+<li><a href="#items">項目</a></li>
+<li><a href="#replace">パスの一部を別の言葉に置き換える</a></li>
+<li><a href="#meta">%名前% の書き方</a></li>
+</ul>
+</nav>
+<h2 id="items">項目</h2>
+<div class="table">
+<table class="settings">
+<thead><tr><th>項目</th><th>説明</th><th>はじめの値</th><th>設定ファイルのキー</th></tr></thead>
+<tbody>
+<tr><td>長いパスを省略して表示</td><td>長いパスの途中を「...」にして、短く見せます。</td><td>入</td><td><code>display.path_ellipsis</code></td></tr>
+<tr><td>文字数</td><td>短くするパスの長さです。半角の文字数で決めます（全角は 2 文字分）。</td><td>60（20〜260）</td><td><code>display.path_ellipsis_chars</code></td></tr>
+</tbody>
+</table>
+</div>
+<!-- generated:end -->
+<p>短く見せる場所は、「最近使ったファイル」「最近使ったフォルダー」、開いているウィンドウの一覧、タブのパス名の一覧、「ウィンドウの管理」、タスクトレイのメニューです。タイトルバーとタブにも出したいときは、<a href="settings-window.html#title-format">タイトルの書き方</a>で <code>$N</code> か <code>$E</code> を使います。</p>
+
+<h2 id="replace">パスの一部を別の言葉に置き換える</h2>
+<p>下の一覧に「置換前」と「置換後」を足すと、パスの中の「置換前」を「置換後」にして見せます。16 個まで足せて、上から順に当てます。大文字と小文字は区別しません。</p>
+<div class="table">
+<table>
+<thead><tr><th>置換前</th><th>置換後</th><th>見え方</th></tr></thead>
+<tbody>
+<tr><td><code>D:\work\project\</code></td><td><code>[作業]\</code></td><td><code>[作業]\メモ.txt</code></td></tr>
+<tr><td><code>%MyDoc%\</code></td><td><code>書類\</code></td><td><code>書類\メモ.txt</code></td></tr>
+</tbody>
+</table>
+</div>
+
+<h2 id="meta">%名前% の書き方</h2>
+<p>「置換前」には、<code>%名前%</code> の形で、決まったフォルダーを書けます。<a href="settings-edit.html">編集</a>の「指定フォルダー」、Grep の除外の欄でも使えます。</p>
+<div class="table">
+<table>
+<thead><tr><th>書き方</th><th>意味</th></tr></thead>
+<tbody>
+<tr><td><code>%Desktop%</code></td><td>デスクトップ</td></tr>
+<tr><td><code>%MyDoc%</code>・<code>%MyPict%</code>・<code>%MyMusic%</code>・<code>%MyVideo%</code></td><td>ドキュメント、ピクチャ、ミュージック、ビデオ</td></tr>
+<tr><td><code>%ComDesktop%</code>・<code>%ComDoc%</code>・<code>%ComPict%</code>・<code>%ComMusic%</code>・<code>%ComVideo%</code></td><td>パソコンを使う全員に共通の、デスクトップやドキュメントなど</td></tr>
+<tr><td><code>%AppData%</code>・<code>%Local AppData%</code></td><td>ソフトのデータを置くフォルダー</td></tr>
+<tr><td><code>%REPPUU%</code></td><td>烈風エディタの実行ファイルがあるフォルダー</td></tr>
+<tr><td><code>%REPPUUDATA%</code></td><td>烈風エディタの設定のフォルダー</td></tr>
+<tr><td><code>%環境変数の名前%</code></td><td>Windows の環境変数の値</td></tr>
+<tr><td><code>%%</code></td><td><code>%</code> の文字</td></tr>
+</tbody>
+</table>
+</div>
+</main>
+</body>
+</html>

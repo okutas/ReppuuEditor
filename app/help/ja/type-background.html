@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>タイプ別設定: 背景 - 烈風エディタ ヘルプ</title>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="top">
+<nav>
+<span class="product">烈風エディタ ヘルプ</span>
+<a href="index.html">目次</a>
+<a href="search.html">キーワード検索</a>
+<a href="commands.html">コマンド一覧</a>
+</nav>
+</header>
+<main>
+<h1>タイプ別設定: 背景</h1>
+<p>本文の後ろに出す画像を決めます。「ツール ▸ タイプ別設定...」（<kbd>Ctrl+5</kbd>）の「背景」で開きます。</p>
+<!-- generated:begin -->
+<h2 id="background">背景画像</h2>
+<div class="table">
+<table class="settings">
+<thead><tr><th>項目</th><th>説明</th><th>はじめの値</th><th>設定ファイルのキー</th></tr></thead>
+<tbody>
+<tr><td>画像ファイル</td><td>画像のファイルです。BMP・PNG・JPEG・GIF などを使えます。空にすると出しません。</td><td>（空）</td><td><code>background_image</code></td></tr>
+<tr><td>表示位置</td><td>本文のどこに置くかです。</td><td>左上</td><td><code>background_position</code></td></tr>
+<tr><td>横のずらし</td><td>置いた場所から右へずらす量です。マイナスにすると左へずれます。</td><td>0（-9999〜9999）</td><td><code>background_offset_x</code></td></tr>
+<tr><td>縦のずらし</td><td>置いた場所から下へずらす量です。マイナスにすると上へずれます。</td><td>0（-9999〜9999）</td><td><code>background_offset_y</code></td></tr>
+<tr><td>横に繰り返す</td><td>画像を横に並べて、本文の幅いっぱいに出します。</td><td>切</td><td><code>background_repeat_x</code></td></tr>
+<tr><td>縦に繰り返す</td><td>画像を縦に並べて、本文の高さいっぱいに出します。</td><td>切</td><td><code>background_repeat_y</code></td></tr>
+<tr><td>横スクロールに合わせて動かす</td><td>本文を左右に動かすと、画像も一緒に動きます。切のときは、画像は動きません。</td><td>切</td><td><code>background_scroll_x</code></td></tr>
+<tr><td>縦スクロールに合わせて動かす</td><td>本文を上下に動かすと、画像も一緒に動きます。切のときは、画像は動きません。</td><td>切</td><td><code>background_scroll_y</code></td></tr>
+<tr><td>不透明度</td><td>画像の濃さです。文字が読みにくいときは、小さくすると薄くなります。</td><td>100（0〜100）</td><td><code>background_opacity</code></td></tr>
+</tbody>
+</table>
+</div>
+<!-- generated:end -->
+<p>画像は、元の大きさのまま出ます。大きさは変えられないので、画面に合う大きさの画像を用意してください。縦か横が 8192 画素を超える画像は出ません。</p>
+</main>
+</body>
+</html>

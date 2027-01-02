@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>カスタマイズ - 烈風エディタ ヘルプ</title>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="top">
+<nav>
+<span class="product">烈風エディタ ヘルプ</span>
+<a href="index.html">目次</a>
+<a href="search.html">キーワード検索</a>
+<a href="commands.html">コマンド一覧</a>
+</nav>
+</header>
+<main>
+<h1>カスタマイズ</h1>
+<p>キー、メニュー、ツールバー、アイコン、画面の言葉を、自分の使いやすい形に変える方法をまとめました。</p>
+<!-- generated:begin -->
+<nav class="toc">
+<p>このページの内容</p>
+<ul>
+<li><a href="#where">どこで変えるか</a></li>
+<li><a href="#icons">ボタンとメニューのアイコンを替える</a></li>
+<li><a href="#app-icon">ウィンドウのアイコンを替える</a></li>
+<li><a href="#language">画面の言葉を変える</a></li>
+<li><a href="#move">別のパソコンに移す</a></li>
+</ul>
+</nav>
+<!-- generated:end -->
+
+<h2 id="where">どこで変えるか</h2>
+<div class="table">
+<table>
+<thead><tr><th>変えたいもの</th><th>共通設定のページ</th></tr></thead>
+<tbody>
+<tr><td>キー、マウスのボタン</td><td><a href="settings-keys.html">キー割り当て</a></td></tr>
+<tr><td>ウィンドウの上のメニュー</td><td><a href="settings-main_menu.html">メインメニュー</a></td></tr>
+<tr><td>右クリックのメニュー、自分用のメニュー</td><td><a href="settings-custom_menus.html">カスタムメニュー</a></td></tr>
+<tr><td>ツールバーのボタン</td><td><a href="settings-toolbar.html">ツールバー</a></td></tr>
+<tr><td>タイトルバーとタブに出す文字</td><td><a href="settings-window.html#title-format">ウィンドウ</a>・<a href="settings-tab_bar.html">タブバー</a></td></tr>
+</tbody>
+</table>
+</div>
+<p>共通設定は、「ツール ▸ 共通設定...」（<kbd>Ctrl+6</kbd>）で開きます。色は<a href="type-color.html">タイプ別設定の「カラー」</a>で変えます。</p>
+
+<h2 id="icons">ボタンとメニューのアイコンを替える</h2>
+<ol>
+<li>共通設定の「ツールバー」で「アイコンフォルダーを開く」を押します。<code>icons</code> というフォルダーが開きます。</li>
+<li>替えたい機能の「識別名」を<a href="commands.html">コマンド一覧</a>で調べます。たとえば「新規作成」は <code>File.New</code> です。</li>
+<li>アイコンの画像を <code>File.New.png</code> のように、識別名の付いた PNG のファイルにして、フォルダーに置きます。</li>
+<li>共通設定の「OK」を押すと、アイコンが替わります。</li>
+</ol>
+<ul>
+<li>サイズは 32×32 か 48×48 画素で、背景が透けているものがきれいに出ます。</li>
+<li>暗い画面用に別のアイコンを使うときは、<code>File.New.dark.png</code> のように <code>.dark</code> を付けたファイルも置きます。</li>
+<li>はじめはアイコンのない機能にも付けられます。</li>
+<li>ファイルを消すと、元のアイコンに戻ります。</li>
+</ul>
+
+<h2 id="app-icon">ウィンドウのアイコンを替える</h2>
+<p>同じ <code>icons</code> フォルダーに、次の名前のアイコンのファイルを置きます。</p>
+<div class="table">
+<table>
+<thead><tr><th>ファイル</th><th>替わる所</th></tr></thead>
+<tbody>
+<tr><td><code>app.ico</code></td><td>タイトルバー、タスクバー、タスクトレイ</td></tr>
+<tr><td><code>grep.ico</code></td><td>Grep の結果のウィンドウ</td></tr>
+</tbody>
+</table>
+</div>
+<p>エクスプローラーで見える実行ファイルのアイコンと、タスクバーにピン留めしたアイコンは変わりません。</p>
+
+<h2 id="language">画面の言葉を変える</h2>
+<p>メニューや画面の言葉を、言語ファイルで変えられます。日本語の一部だけを直すことも、新しい言語を足すこともできます。</p>
+<h3 id="language-edit">一部の言葉を直す</h3>
+<ol>
+<li><a href="settings-window.html#language">共通設定の「ウィンドウ」</a>で「言語ファイルのひな形を書き出す...」を押し、そのままの名前（日本語なら <code>ja.toml</code>）で保存します。</li>
+<li>保存したファイルを開き、直したい行の先頭の <code># </code> を消して、右側の言葉を書き換えます。</li>
+<li>保存して、烈風エディタを起動し直します。</li>
+</ol>
+<pre># "menu.top.file" = "ファイル(&amp;F)"
+"menu.top.edit" = "へんしゅう(&amp;E)"</pre>
+<ul>
+<li>この例では、<code>#</code> を消した 2 行目の言葉だけが変わります。<code>#</code> の残っている行は、元の言葉のままです。</li>
+<li><code>&amp;</code> の後ろの文字は、キーで選ぶための文字（アクセスキー）です。</li>
+<li><code>{0}</code> のような所には、数や名前が入ります。消してもかまいませんが、番号を増やすことはできません。</li>
+<li>書き方に間違いがある行は使われず、起動したときに知らせます。</li>
+</ul>
+<h3 id="language-add">新しい言語を足す</h3>
+<ol>
+<li>ひな形を、<code>zh.toml</code> のような別の名前で、同じフォルダーに書き出します。</li>
+<li><code>[language]</code> の <code>name</code> に、画面に出す言語の名前を書きます。</li>
+<li>言葉を訳して、行の先頭の <code># </code> を消します。訳していない言葉は、<code>base</code> に書いた言語（<code>ja</code> か <code>en</code>）で出ます。</li>
+<li>共通設定の「表示言語」で、足した言語を選びます。次に起動したときから切り替わります。</li>
+</ol>
+
+<h2 id="move">別のパソコンに移す</h2>
+<p>キー割り当て・カスタムメニュー・メインメニューは、それぞれのページの「エクスポート...」でファイルに書き、別のパソコンの「インポート...」で読みます。設定をまるごと移す方法は、<a href="settings.html#move">設定のしくみ</a>にあります。</p>
+</main>
+</body>
+</html>

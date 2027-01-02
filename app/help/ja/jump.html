@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ジャンプ - 烈風エディタ ヘルプ</title>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="top">
+<nav>
+<span class="product">烈風エディタ ヘルプ</span>
+<a href="index.html">目次</a>
+<a href="search.html">キーワード検索</a>
+<a href="commands.html">コマンド一覧</a>
+</nav>
+</header>
+<main>
+<h1>ジャンプ</h1>
+<p>決まった行、印を付けた場所、見出し、ほかのファイルへ、一気に移る方法を説明します。</p>
+<!-- generated:begin -->
+<nav class="toc">
+<p>このページの内容</p>
+<ul>
+<li><a href="#line">行の番号で移る</a></li>
+<li><a href="#history">前にいた場所へ戻る</a></li>
+<li><a href="#bookmark">ブックマーク</a></li>
+<li><a href="#outline">アウトライン</a></li>
+<li><a href="#tag">タグジャンプ</a></li>
+<li><a href="#others">そのほかの行き先</a></li>
+<li><a href="#rule-file">アウトラインのルールファイル</a></li>
+</ul>
+</nav>
+<!-- generated:end -->
+
+<h2 id="line">行の番号で移る</h2>
+<p>「移動 ▸ 指定行へ移動...」（<kbd>Ctrl+J</kbd>）で番号を入れて <kbd>Enter</kbd> を押します。画面で折り返した行も 1 行と数えるときは、「折り返し単位の行番号」を選びます。</p>
+
+<h2 id="history">前にいた場所へ戻る</h2>
+<p>検索やジャンプで移る前の場所を、自動で覚えています。「移動 ▸ 前の位置へ戻る」（<kbd>Alt+P</kbd>）で戻り、「次の位置へ進む」（<kbd>Alt+N</kbd>）で進みます。「今の位置を履歴に追加」で、今の場所を自分で記憶させることもできます。</p>
+
+<h2 id="bookmark">ブックマーク</h2>
+<p>行に印を付けて、あとで戻れるようにします。印の付いた行は、行番号の色が変わります。</p>
+<div class="table">
+<table>
+<thead><tr><th>したいこと</th><th>操作</th></tr></thead>
+<tbody>
+<tr><td>付ける・外す</td><td><kbd>Ctrl+F2</kbd></td></tr>
+<tr><td>次の印へ・前の印へ</td><td><kbd>F2</kbd>・<kbd>Shift+F2</kbd></td></tr>
+<tr><td>一覧を見る</td><td><kbd>Alt+F2</kbd></td></tr>
+<tr><td>すべて外す</td><td><kbd>Shift+Ctrl+F2</kbd></td></tr>
+</tbody>
+</table>
+</div>
+<p>メニューでは「移動 ▸ ブックマーク」にあります。ファイルを閉じても覚えていて、次に開いたときに戻ります。検索のパネルの「該当行マーク」で、見つかった行にまとめて付けることもできます。</p>
+
+<h2 id="outline">アウトライン</h2>
+<p>「表示 ▸ アウトライン」（<kbd>F11</kbd>）で、見出しや関数の一覧を別のウィンドウに出します。項目をダブルクリックするか <kbd>Enter</kbd> を押すと、その場所へ移ります。</p>
+<ul>
+<li>何を見出しにするかは、ファイルの種類ごとに決まっています。<a href="type-screen.html#outline">タイプ別設定の「スクリーン」</a>で変えられます。</li>
+<li>文書を書き換えても、一覧は自動では変わりません。もう一度 <kbd>F11</kbd> を押すと作り直します。</li>
+<li>アウトラインウィンドウの上のタブで、ブックマークの一覧と<a href="external.html#file-tree">ファイルツリー</a>に切り替えられます。</li>
+</ul>
+<h3 id="outline-dock">アウトラインを本文のウィンドウの端に貼り付ける</h3>
+<p>アウトラインウィンドウのタイトルバーをつかんで、本文のウィンドウの左・右・上・下の端に近づけて離すと、その端に貼り付きます。アウトラインウィンドウの「▼」のメニューの「左ドッキング」などでも貼り付けられます。外すときは「フローティング」を選びます。</p>
+<p>貼り付け方は、すべてのファイルで同じにするか（ドッキング配置を共通継承）、ファイルの種類ごとに変えるか（ドッキング配置をタイプ別継承）を、同じメニューで選べます。</p>
+
+<h2 id="tag">タグジャンプ</h2>
+<p>カーソルのある行に書いてあるファイル名と行の番号を読んで、そのファイルのその場所を開きます。「移動 ▸ タグジャンプ」（<kbd>F12</kbd>）で移り、「タグジャンプから戻る」（<kbd>Shift+F12</kbd>）で戻ります。</p>
+<div class="table">
+<table>
+<thead><tr><th>読める行の例</th><th>開く場所</th></tr></thead>
+<tbody>
+<tr><td><code>C:\work\a.txt(12,5): …</code></td><td>12 行目の 5 文字目。Grep の結果もこの形です</td></tr>
+<tr><td><code>a.c(12): …</code>・<code>a.c 12</code></td><td>12 行目</td></tr>
+<tr><td><code>a.txt</code></td><td>ファイルの先頭</td></tr>
+<tr><td><code>#include "a.h"</code></td><td>同じフォルダーの a.h</td></tr>
+</tbody>
+</table>
+</div>
+
+<h3 id="tag-file">タグファイルを使って、関数の定義へ移る</h3>
+<p>プログラムの中の関数などの場所を集めた「タグファイル」を作っておくと、名前から定義へ移れます。</p>
+<ol>
+<li>タグファイルを作るソフト <code>ctags.exe</code> を自分で用意して、烈風エディタと同じフォルダーに置きます。</li>
+<li>「移動 ▸ タグファイルの作成...」で、プログラムのあるフォルダーを選んで「作成」を押します。</li>
+<li>名前の上にカーソルを置いて、「移動 ▸ ダイレクトタグジャンプ」を選びます。<kbd>F12</kbd> でも移れます。</li>
+</ol>
+<ul>
+<li>同じ名前が 2 つ以上あるときは、一覧から選びます。</li>
+<li>名前の一部しか分からないときは、「移動 ▸ キーワードを指定してタグジャンプ...」を使います。</li>
+<li>上のフォルダーのタグファイルも探すかは、<a href="settings-search.html#tag-range">共通設定の「検索」</a>で決めます。</li>
+</ul>
+
+<h2 id="others">そのほかの行き先</h2>
+<div class="table">
+<table>
+<thead><tr><th>行き先</th><th>操作</th></tr></thead>
+<tbody>
+<tr><td>対になる括弧</td><td>移動 ▸ 対応する括弧へ（<kbd>Ctrl+[</kbd>）</td></tr>
+<tr><td>書き換えた行</td><td>移動 ▸ 次の変更行へ・前の変更行へ。書き換えた行は、行番号の色が変わります</td></tr>
+<tr><td>差分のある行</td><td>移動 ▸ 次の差分へ・前の差分へ。差分の出し方は<a href="compare.html">ファイルの比較と差分</a>にあります</td></tr>
+<tr><td>となりの見出し</td><td>移動 ▸ アウトラインの次の項目へ・前の項目へ。先にアウトラインを出しておきます</td></tr>
+</tbody>
+</table>
+</div>
+
+<h2 id="rule-file">アウトラインのルールファイル</h2>
+<p>自分で決めた形の行を見出しにするときは、ルールをファイルに書きます。書いたファイルを、<a href="type-screen.html#outline">タイプ別設定の「スクリーン」</a>の「ルールファイル」で選びます。</p>
+<p>1 行に 1 つ、「行の始まりの文字」と「グループの名前」を、前後に空白を付けた <code>///</code> で区切って書きます。</p>
+<pre>; 「;」で始まる行は説明です
+第 /// 章,Lv=1
+■ /// 節,Lv=2
+・ /// 項,Lv=3</pre>
+<ul>
+<li>行の始まりが当てはまる行が、見出しになります。<code>,</code> で区切ると、いくつも書けます。</li>
+<li><code>,Lv=数</code> で階層を決めます。数の大きいグループが、小さいグループの下に入ります。</li>
+<li>グループの名前を <code>Except</code> にすると、当てはまる行を見出しから外します。ルールは上から順に見るので、先に書きます。</li>
+</ul>
+<div class="table">
+<table>
+<thead><tr><th>特別な行</th><th>働き</th></tr></thead>
+<tbody>
+<tr><td><code>;Mode=Regex</code></td><td>次の行から、行の始まりの文字の代わりに<a href="regex.html">正規表現</a>で書きます</td></tr>
+<tr><td><code>;Mode=RegexReplace</code></td><td>次の行から、「正規表現 /// 見出しにする文字 /// グループの名前」で書きます。見出しにする文字には <code>$1</code> などを使えます</td></tr>
+<tr><td><code>;Title=名前</code></td><td>アウトラインウィンドウのタイトルを決めます</td></tr>
+<tr><td><code>;RegexOption=i</code></td><td>正規表現で、大文字と小文字を区別しません</td></tr>
+</tbody>
+</table>
+</div>
+</main>
+</body>
+</html>

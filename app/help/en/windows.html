@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Windows and tabs - Reppuu Editor Help</title>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="top">
+<nav>
+<span class="product">Reppuu Editor Help</span>
+<a href="index.html">Contents</a>
+<a href="search.html">Search</a>
+<a href="commands.html">Command List</a>
+</nav>
+</header>
+<main>
+<h1>Windows and tabs</h1>
+<p>This page explains how to switch between and arrange windows when you have several files open, how to use the notification area, and the options you can add when starting the program.</p>
+<!-- generated:begin -->
+<nav class="toc">
+<p>On this page</p>
+<ul>
+<li><a href="#tabs">Use tabs</a></li>
+<li><a href="#switch">Switch between and close windows</a></li>
+<li><a href="#arrange">Arrange windows</a></li>
+<li><a href="#tray">Notification area</a></li>
+<li><a href="#command-line">Command line options</a></li>
+</ul>
+</nav>
+<!-- generated:end -->
+
+<h2 id="tabs">Use tabs</h2>
+<p>Show the tab bar with <b>View ▸ Tab bar</b>. By default, the files you open are then gathered in one window, and you switch between them with tabs. To use a separate window for each file, turn off <b>Window ▸ Tabs ▸ Group windows</b>.</p>
+<div class="table">
+<table>
+<thead><tr><th>To do this</th><th>Do this</th></tr></thead>
+<tbody>
+<tr><td>Switch tabs</td><td>Click a tab. <kbd>Ctrl+Tab</kbd> goes to the next one, and <kbd>Shift+Ctrl+Tab</kbd> to the previous one</td></tr>
+<tr><td>Close a tab</td><td>Click it with the middle button (the wheel), or right-click it and use the menu</td></tr>
+<tr><td>Create a new document</td><td>Double-click where there are no tabs</td></tr>
+<tr><td>Change the order</td><td>Drag a tab left or right</td></tr>
+<tr><td>Move a tab to its own window</td><td>Drag the tab off the tab bar</td></tr>
+<tr><td>Move a tab to another window</td><td>Drag the tab to the tab bar of that window</td></tr>
+<tr><td>Choose from a list</td><td>Click ▼ at the right end of the tab bar. Right-click it to see a list of paths</td></tr>
+</tbody>
+</table>
+</div>
+<p>By default, clicking × at the top right of the window closes all the tabs in it. To close only the current tab, change the setting on the <a href="settings-tab_bar.html">Tab bar page of Common settings</a>.</p>
+
+<h2 id="switch">Switch between and close windows</h2>
+<div class="table">
+<table>
+<thead><tr><th>To do this</th><th>Do this</th></tr></thead>
+<tbody>
+<tr><td>Choose from the open windows</td><td>Window ▸ Window list</td></tr>
+<tr><td>Find windows by name, and switch to, close, or save them</td><td>Window ▸ Manage windows...</td></tr>
+<tr><td>Close all windows</td><td>Window ▸ Close all (<kbd>Shift+Alt+F4</kbd>)</td></tr>
+<tr><td>Close all windows except the current one</td><td>Window ▸ Close others</td></tr>
+<tr><td>Exit Reppuu Editor</td><td>File ▸ Exit (<kbd>Ctrl+Alt+F4</kbd>)</td></tr>
+</tbody>
+</table>
+</div>
+<p>When windows are grouped into tabs, <b>Close all</b> and <b>Close others</b> apply only to the tabs of the current window.</p>
+
+<h2 id="arrange">Arrange windows</h2>
+<div class="table">
+<table>
+<thead><tr><th>Command (Window menu)</th><th>Key</th></tr></thead>
+<tbody>
+<tr><td>Cascade</td><td><kbd>Ctrl+Alt+E</kbd></td></tr>
+<tr><td>Show windows stacked</td><td><kbd>Ctrl+Alt+H</kbd></td></tr>
+<tr><td>Show windows side by side</td><td><kbd>Ctrl+Alt+T</kbd></td></tr>
+<tr><td>Maximize vertically, Maximize horizontally</td><td><kbd>Shift+Ctrl+Alt+↑</kbd>, <kbd>Shift+Ctrl+Alt+→</kbd></td></tr>
+<tr><td>Minimize all</td><td><kbd>Shift+Ctrl+Alt+↓</kbd></td></tr>
+<tr><td>Always on top</td><td></td></tr>
+</tbody>
+</table>
+</div>
+<p>The position and size of the window at startup are set on the <a href="settings-window.html">Window page of Common settings</a>.</p>
+
+<h2 id="tray">Notification area</h2>
+<p>If you turn on <b>Use the notification area icon</b> on the <a href="settings-general.html#tray">General page of Common settings</a>, an icon appears at the bottom right of the screen.</p>
+<ul>
+<li>Click the icon to see a menu with New, Open, Grep, recently used files, and so on.</li>
+<li>Double-click the icon to create a new document.</li>
+<li>If you also turn on <b>Stay in the notification area after all windows are closed</b>, the program keeps running after you close all the windows, so it opens quickly the next time.</li>
+</ul>
+
+<h2 id="command-line">Command line options</h2>
+<p>When you start the program from a shortcut or a command prompt, you can put the following options before the file name. Uppercase and lowercase are treated the same. You can use <code>:</code> instead of <code>=</code>.</p>
+<div class="table">
+<table>
+<thead><tr><th>Option</th><th>What it does</th></tr></thead>
+<tbody>
+<tr><td><code>-Y=line</code>, <code>-X=column</code></td><td>Where to put the cursor</td></tr>
+<tr><td><code>-VY=line</code>, <code>-VX=column</code></td><td>The line to show at the top of the screen, and the column to show at the left edge</td></tr>
+<tr><td><code>-R</code></td><td>Opens the file in view mode</td></tr>
+<tr><td><code>-CODE=number</code></td><td>Opens the file in a certain encoding. The numbers are in the table below</td></tr>
+<tr><td><code>-TYPE=extension</code></td><td>Colors the text as a file with that extension</td></tr>
+<tr><td><code>-SX=width</code>, <code>-SY=height</code>, <code>-WX=horizontal position</code>, <code>-WY=vertical position</code></td><td>The size and position of the window</td></tr>
+<tr><td><code>-GROUP=number</code></td><td>The group of tabs to open the file in. 0 is the current one</td></tr>
+<tr><td><code>-PROF=name</code></td><td>The <a href="settings.html#profile">profile</a> to use</td></tr>
+<tr><td><code>-PROFMGR</code></td><td>Shows the dialog for choosing a profile</td></tr>
+<tr><td><code>-NOWIN</code></td><td>Stays in the notification area without showing a window</td></tr>
+<tr><td><code>-GREPMODE</code></td><td>Starts Grep. The conditions are in the table below</td></tr>
+<tr><td><code>-GREPDLG</code></td><td>Shows the Grep panel with the conditions filled in</td></tr>
+<tr><td><code>-DEBUGMODE</code></td><td>Shows the Output window</td></tr>
+<tr><td><code>-@=file</code></td><td>Reads options from a file. Separate them with spaces or line breaks</td></tr>
+<tr><td><code>--</code></td><td>Everything after this is treated as a file name, even if it begins with <code>-</code></td></tr>
+</tbody>
+</table>
+</div>
+<p>Example: to open a file at line 100, write the following.</p>
+<pre>reppuu.exe -Y=100 "C:\work\memo.txt"</pre>
+
+<h3 id="command-line-code">Encoding numbers</h3>
+<div class="table">
+<table>
+<thead><tr><th>Number</th><th>Encoding</th><th>Number</th><th>Encoding</th></tr></thead>
+<tbody>
+<tr><td>0</td><td>SJIS</td><td>6</td><td>UTF-16BE</td></tr>
+<tr><td>1</td><td>JIS</td><td>7</td><td>CESU-8</td></tr>
+<tr><td>2</td><td>EUC-JP</td><td>8</td><td>Latin1</td></tr>
+<tr><td>3</td><td>UTF-16</td><td>99</td><td>Detect automatically</td></tr>
+<tr><td>4</td><td>UTF-8</td><td>Others</td><td>The number of a Windows code page</td></tr>
+<tr><td>5</td><td>UTF-7</td><td></td><td></td></tr>
+</tbody>
+</table>
+</div>
+
+<h3 id="command-line-grep">Grep options</h3>
+<div class="table">
+<table>
+<thead><tr><th>Option</th><th>What it does</th></tr></thead>
+<tbody>
+<tr><td><code>-GKEY=text</code></td><td>The text to find</td></tr>
+<tr><td><code>-GFOLDER=folder</code></td><td>The folder to search</td></tr>
+<tr><td><code>-GFILE=files</code></td><td>The files to search. Example: <code>*.txt</code></td></tr>
+<tr><td><code>-GREPR=text</code></td><td>The replacement text. If you add this, Grep replace is performed and the files are changed without asking you to confirm</td></tr>
+<tr><td><code>-GCODE=number</code></td><td>The encoding</td></tr>
+<tr><td><code>-GOPT=letters</code></td><td>Detailed options. Put the letters below in a row</td></tr>
+</tbody>
+</table>
+</div>
+<div class="table">
+<table>
+<thead><tr><th>Letter</th><th>Meaning in <code>-GOPT=</code></th></tr></thead>
+<tbody>
+<tr><td>S</td><td>Also search subfolders</td></tr>
+<tr><td>L</td><td>Distinguish uppercase and lowercase</td></tr>
+<tr><td>R</td><td>Regular expression</td></tr>
+<tr><td>W</td><td>Match whole words</td></tr>
+<tr><td>P</td><td>Show the lines that match. Without this, only the matching text is shown</td></tr>
+<tr><td>1, 2, 3</td><td>The form of the results: Normal, Each File, and Result Only in that order</td></tr>
+<tr><td>K</td><td>Detect the encoding automatically</td></tr>
+<tr><td>F</td><td>Only the first match in each file</td></tr>
+<tr><td>B, G</td><td>Add headings for each folder searched (B) or for each folder (G)</td></tr>
+<tr><td>H</td><td>Leave out the lines with the conditions and totals at the beginning and end of the results</td></tr>
+<tr><td>E</td><td>Write the files to exclude as a regular expression</td></tr>
+<tr><td>O</td><td>Make backups in Grep replace</td></tr>
+<tr><td>C</td><td>Read the replacement text from the clipboard in Grep replace</td></tr>
+</tbody>
+</table>
+</div>
+<p>Example: search a folder and its subfolders for "TODO".</p>
+<pre>reppuu.exe -GREPMODE -GKEY=TODO -GFOLDER="C:\work" -GFILE=*.txt -GOPT=SP1</pre>
+</main>
+</body>
+</html>

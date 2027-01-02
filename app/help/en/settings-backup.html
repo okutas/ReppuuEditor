@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Common settings: Backup - Reppuu Editor Help</title>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="top">
+<nav>
+<span class="product">Reppuu Editor Help</span>
+<a href="index.html">Contents</a>
+<a href="search.html">Search</a>
+<a href="commands.html">Command List</a>
+</nav>
+</header>
+<main>
+<h1>Common settings: Backup</h1>
+<p>How to keep the previous version of a file when you save. To open this page, choose <b>Tools ▸ Common settings...</b> (<kbd>Ctrl+6</kbd>) and select <b>Backup</b>.</p>
+<!-- generated:begin -->
+<nav class="toc">
+<p>On this page</p>
+<ul>
+<li><a href="#backup-create">Backup creation</a></li>
+<li><a href="#names">How backups are named</a></li>
+<li><a href="#format">Name format</a></li>
+</ul>
+</nav>
+<h2 id="backup-create">Backup creation</h2>
+<div class="table">
+<table class="settings">
+<thead><tr><th>Item</th><th>Description</th><th>Default</th><th>Settings file key</th></tr></thead>
+<tbody>
+<tr><td>Create a backup when saving</td><td>When you save to a file that already exists, the previous version is kept under a different name. No backup is made when you create a new file. When this is off, the items below are not available.</td><td>Off</td><td><code>backup.enabled</code></td></tr>
+<tr><td>Backup naming</td><td>Choose from changing the extension to .bak, changing the extension to a number, appending the date and time of saving to the file name, and appending the date and time of the previous save. There are examples in the table below.</td><td>Append the date and time of saving to the file name</td><td><code>backup.kind</code></td></tr>
+<tr><td>Keep the original extension</td><td>When .bak is selected, the original extension is kept and .bak is added after it (<code>memo.txt.bak</code>).</td><td>Off</td><td><code>backup.retain_extension</code></td></tr>
+<tr><td>Generations to keep (1-99)</td><td>When numbers are selected, how many previous versions to keep.</td><td>10 (1 to 99)</td><td><code>backup.generations</code></td></tr>
+<tr><td>Date and time parts in the name</td><td>When a date and time is selected, which of the year, month, day, hour, minute, and second to add to the name. If the name is the same as an existing backup, that backup is overwritten. With only the date, one backup is kept for each day. With everything down to the second, one is kept each time you save.</td><td>Year, Month, Day</td><td><code>backup.date_parts</code></td></tr>
+<tr><td>Specify in detail</td><td>Lets you decide the name freely in <b>Name format</b> below. When this is on, the choices above are not used.</td><td></td><td></td></tr>
+<tr><td>Name format</td><td>The format of backup names. The symbols you can use are in the table below.</td><td>.\$0_%Y%m%d.*</td><td><code>backup.format</code></td></tr>
+<tr><td>Date and time source</td><td>Whether the date and time in the name is when you save, or when the file was last updated before that.</td><td>Use the date and time of saving</td><td><code>backup.date_base</code></td></tr>
+<tr><td>Create in a specific folder</td><td>Creates backups in the folder below. When this is off, they are created in the same folder as the original file.</td><td>On</td><td><code>backup.use_folder</code></td></tr>
+<tr><td>Folder name</td><td>The folder for backups. It is created if it does not exist. If this is empty, the folder of the original file is used.</td><td>(empty)</td><td><code>backup.folder</code></td></tr>
+<tr><td>Removable media only</td><td>Uses the specified folder only when the original file is on a USB drive or similar.</td><td>Off</td><td><code>backup.folder_removable_only</code></td></tr>
+<tr><td>Move backup files to the Recycle Bin</td><td>Puts backups in the Recycle Bin. USB drives and network locations have no Recycle Bin, so backups there are left as they are.</td><td>Off</td><td><code>backup.recycle</code></td></tr>
+<tr><td>Confirm before creating</td><td>Shows you the name of the backup and asks you to confirm before creating it. If you choose <b>No</b>, the file is saved without a backup.</td><td>On</td><td><code>backup.confirm</code></td></tr>
+</tbody>
+</table>
+</div>
+<!-- generated:end -->
+
+<h2 id="names">How backups are named</h2>
+<p>These are examples for <code>memo.txt</code> saved on April 5, 2026.</p>
+<div class="table">
+<table>
+<thead><tr><th>Naming</th><th>Name of the backup</th></tr></thead>
+<tbody>
+<tr><td>.bak</td><td><code>memo.bak</code> (<code>memo.txt.bak</code> if <b>Keep the original extension</b> is on)</td></tr>
+<tr><td>Number</td><td><code>memo.b00</code>, then <code>memo.b01</code> for the one before it, and <code>memo.b02</code> for the one before that. Smaller numbers are newer</td></tr>
+<tr><td>Date and time</td><td><code>memo_20260405.txt</code></td></tr>
+</tbody>
+</table>
+</div>
+
+<h2 id="format">Name format</h2>
+<div class="table">
+<table>
+<thead><tr><th>Symbol</th><th>What it is replaced with</th></tr></thead>
+<tbody>
+<tr><td><code>$0</code></td><td>File name (without the extension)</td></tr>
+<tr><td><code>$1</code> to <code>$9</code></td><td>Name of the folder that contains the file, name of the folder above it, and so on</td></tr>
+<tr><td><code>*</code></td><td>Extension</td></tr>
+<tr><td><code>%Y</code>, <code>%y</code></td><td>Year with 4 digits, with 2 digits</td></tr>
+<tr><td><code>%m</code>, <code>%d</code></td><td>Month, day</td></tr>
+<tr><td><code>%H</code>, <code>%M</code>, <code>%S</code></td><td>Hour, minute, second</td></tr>
+<tr><td><code>%%</code></td><td>The character <code>%</code></td></tr>
+</tbody>
+</table>
+</div>
+<p>Example: <code>.\old\$0_%Y%m%d.*</code> creates <code>memo_20260405.txt</code> in the <code>old</code> folder inside the place where backups are created.</p>
+</main>
+</body>
+</html>

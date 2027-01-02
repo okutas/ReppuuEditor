@@ -1,0 +1,32 @@
+# 検索・置換の照合、行単位の走査、上下・折り返し検索、置換後文字列の展開（OS 非依存）
+[package]
+name = "reppuu-search"
+version.workspace = true
+edition.workspace = true
+publish.workspace = true
+
+[dependencies]
+memchr.workspace = true
+# 正規表現。後方参照・先読み・後読みが使える。日本語の \w や全角の大小無視のため unicode を有効にする
+fancy-regex = { workspace = true, features = ["std", "unicode"] }
+reppuu-core = { path = "../core" }
+# 結果の見出し・末尾の文言（言語テーブル）
+reppuu-config = { path = "../config" }
+# Grep 置換の書き戻しで使う保存先操作（トレイトのみ。OS 機能そのものは持たない）
+reppuu-platform = { path = "../platform" }
+# ラウンドトリップしない SJIS の符号を表す文字を、本来の文字として検索する
+reppuu-encoding = { path = "../encoding" }
+
+[dev-dependencies]
+reppuu-platform = { path = "../platform", features = ["testkit"] }
+
+[[test]]
+name = "all"
+path = "../../test/search/integration/all.rs"
+
+[[test]]
+name = "grep_big"
+path = "../../test/search/integration/grep_big.rs"
+
+[lints]
+workspace = true

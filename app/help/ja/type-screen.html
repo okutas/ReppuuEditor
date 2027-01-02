@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>タイプ別設定: スクリーン - 烈風エディタ ヘルプ</title>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="top">
+<nav>
+<span class="product">烈風エディタ ヘルプ</span>
+<a href="index.html">目次</a>
+<a href="search.html">キーワード検索</a>
+<a href="commands.html">コマンド一覧</a>
+</nav>
+</header>
+<main>
+<h1>タイプ別設定: スクリーン</h1>
+<p>ファイルの種類（タイプ）の名前と拡張子、折り返し、タブの幅、インデントなどを決めます。「ツール ▸ タイプ別設定...」（<kbd>Ctrl+5</kbd>）の「スクリーン」で開きます。タイプとは何かは、<a href="settings.html#type">設定のしくみ</a>にあります。</p>
+<!-- generated:begin -->
+<nav class="toc">
+<p>このページの内容</p>
+<ul>
+<li><a href="#items">項目</a></li>
+<li><a href="#layout">レイアウト</a></li>
+<li><a href="#csv">CSV</a></li>
+<li><a href="#line-breaking">禁則処理</a></li>
+<li><a href="#indent">インデント</a></li>
+<li><a href="#outline">アウトライン解析</a></li>
+<li><a href="#tips">使い方</a></li>
+</ul>
+</nav>
+<h2 id="items">項目</h2>
+<div class="table">
+<table class="settings">
+<thead><tr><th>項目</th><th>説明</th><th>はじめの値</th><th>設定ファイルのキー</th></tr></thead>
+<tbody>
+<tr><td>タイプの名前</td><td>タイプ別設定一覧に出る名前です。空にはできません。</td><td></td><td></td></tr>
+<tr><td>英語での名前</td><td>表示の言語が英語のときに出る名前です。空のときは「タイプの名前」が出ます。</td><td></td><td></td></tr>
+<tr><td>ファイル拡張子</td><td>このタイプで開くファイルの拡張子です。<code>txt,log</code> のように、点を付けずにカンマで区切ります。<code>readme*</code> のように <code>*</code> と <code>?</code> を使うと、ファイル名の全体と比べます。</td><td></td><td></td></tr>
+</tbody>
+</table>
+</div>
+<h2 id="layout">レイアウト</h2>
+<div class="table">
+<table class="settings">
+<thead><tr><th>項目</th><th>説明</th><th>はじめの値</th><th>設定ファイルのキー</th></tr></thead>
+<tbody>
+<tr><td>折り返し</td><td>長い行を、画面の中で次の行に送るかです。ファイルの中身は変わりません。</td><td>折り返さない</td><td><code>wrap_mode</code></td></tr>
+<tr><td>折り返し桁数</td><td>「指定桁で折り返す」のときの桁数です。半角 1、全角 2 で数えます。</td><td>120（10〜10240）</td><td><code>wrap_column</code></td></tr>
+<tr><td>タブ幅</td><td>タブ 1 つで進む桁数です。</td><td>4（1〜64）</td><td><code>tab_width</code></td></tr>
+<tr><td>TSV/CSV モード</td><td>文字のまま、列の始まりをそろえて見せます。「TSV」はタブ、「CSV」はカンマで区切った列をそろえます。</td><td>通常</td><td><code>tsv_mode</code></td></tr>
+<tr><td>タブの代わりに空白を入れる</td><td><kbd>Tab</kbd> を押したとき、タブの代わりに半角の空白を入れます。もう入っているタブは変わりません。</td><td>切</td><td><code>insert_spaces</code></td></tr>
+</tbody>
+</table>
+</div>
+<h2 id="csv">CSV</h2>
+<div class="table">
+<table class="settings">
+<thead><tr><th>項目</th><th>説明</th><th>はじめの値</th><th>設定ファイルのキー</th></tr></thead>
+<tbody>
+<tr><td>区切り文字</td><td>表で見るときの、列の区切りの文字です。「自動判定」は、ファイルの中身から決めます。</td><td>自動判定</td><td><code>csv_delimiter</code></td></tr>
+<tr><td>囲み文字</td><td>値を囲む文字です。囲まれた中の区切り文字は、値の一部として読みます。</td><td>自動判定</td><td><code>csv_quote</code></td></tr>
+<tr><td>列ごとに色分けする</td><td>列ごとに文字の色を変えます。文字のまま見ているときにも効きます。</td><td>切</td><td><code>csv_column_colors</code></td></tr>
+<tr><td>先頭行を見出しにする</td><td>表で見るとき、先頭の行を見出しとして、いつも上に出しておきます。</td><td>入</td><td><code>csv_header</code></td></tr>
+</tbody>
+</table>
+</div>
+<h2 id="line-breaking">禁則処理</h2>
+<div class="table">
+<table class="settings">
+<thead><tr><th>項目</th><th>説明</th><th>はじめの値</th><th>設定ファイルのキー</th></tr></thead>
+<tbody>
+<tr><td>英文ワードラップ</td><td>折り返すとき、英単語や数字の途中で切らないようにします。</td><td>切</td><td><code>word_wrap</code></td></tr>
+<tr><td>行頭禁則</td><td>折り返した行の先頭に「、」「。」「）」などが来ないようにします。</td><td>切</td><td><code>kinsoku_head</code></td></tr>
+<tr><td>行頭禁則の文字</td><td>行の先頭に置かない文字です。区切らずに並べて書きます。</td><td>、。，．・：；？！゛゜ヽヾゝゞ々ー）］｝〕〉》」』】〙〗’”ぁぃぅぇぉっゃゅょゎゕゖァィゥェォッャュョヮヵヶ!),.:;?]}｡｣､･ｧｨｩｪｫｬｭｮｯｰﾞﾟ</td><td><code>kinsoku_head_chars</code></td></tr>
+<tr><td>行末禁則</td><td>折り返す行の最後に「（」「「」などが来ないようにします。</td><td>切</td><td><code>kinsoku_tail</code></td></tr>
+<tr><td>行末禁則の文字</td><td>行の最後に置かない文字です。区切らずに並べて書きます。</td><td>（［｛〔〈《「『【〘〖‘“([{｢</td><td><code>kinsoku_tail_chars</code></td></tr>
+<tr><td>句読点ぶら下げ</td><td>「、」「。」などが折り返しの位置を越えるとき、次の行に送らず、行の最後にはみ出させます。</td><td>切</td><td><code>hang_punctuation</code></td></tr>
+<tr><td>改行ぶら下げ</td><td>折り返しの桁ちょうどで終わる行の後ろに、改行の印だけの行を作りません。</td><td>入</td><td><code>hang_eol</code></td></tr>
+<tr><td>ぶら下げの余白を取らない</td><td>句読点をはみ出させるための、右のすき間を作りません。</td><td>切</td><td><code>hide_hanging_margin</code></td></tr>
+</tbody>
+</table>
+</div>
+<h2 id="indent">インデント</h2>
+<div class="table">
+<table class="settings">
+<thead><tr><th>項目</th><th>説明</th><th>はじめの値</th><th>設定ファイルのキー</th></tr></thead>
+<tbody>
+<tr><td>自動インデント</td><td><kbd>Enter</kbd> で改行したとき、前の行と同じだけ字下げします。</td><td>入</td><td><code>auto_indent</code></td></tr>
+<tr><td>全角空白も字下げとみなす</td><td>字下げに、全角の空白も含めます。</td><td>入</td><td><code>auto_indent_zenkaku_space</code></td></tr>
+<tr><td>スマートインデント</td><td>「C/C++」にすると、<code>{</code>・<code>}</code>・<code>(</code> に合わせて字下げを自動で直します。細かい動きは<a href="type-support.html#smart-indent">支援</a>で決めます。</td><td>なし</td><td><code>smart_indent</code></td></tr>
+<tr><td>ほかのインデント文字</td><td>空白とタブのほかに、字下げとしてコピーする文字です。<code>&gt;</code> と書いておくと、引用の行の続きを書くときに <code>&gt;</code> もコピーされます。</td><td>（空）</td><td><code>indent_chars</code></td></tr>
+<tr><td>折り返した行の字下げ</td><td>折り返した 2 行目からの始まりを、行の先頭の字下げか、タブの後ろにそろえます。</td><td>しない</td><td><code>wrap_indent</code></td></tr>
+<tr><td>改行時に行末の空白を削除</td><td><kbd>Enter</kbd> で改行したとき、カーソルのすぐ前の空白を消します。</td><td>切</td><td><code>trim_on_newline</code></td></tr>
+<tr><td>ファイルを開くときにインデントスタイルを検出する</td><td>ファイルを開いたとき、字下げがタブか空白かを調べて、<kbd>Tab</kbd> で入る文字をそれに合わせます。</td><td>切</td><td><code>detect_indent_style</code></td></tr>
+</tbody>
+</table>
+</div>
+<!-- generated:end -->
+
+<h2 id="outline">アウトライン解析</h2>
+<p>「表示 ▸ アウトライン」（<kbd>F11</kbd>）で出す見出しの、見つけ方を決めます。</p>
+<div class="table">
+<table>
+<thead><tr><th>選ぶもの</th><th>見出しになるもの</th></tr></thead>
+<tbody>
+<tr><td>標準ルール: テキスト</td><td>「■」「●」などの記号や「1.」「第1章」などの番号で始まる行。使う記号は<a href="settings-format.html">共通設定の「書式」</a>で決めます</td></tr>
+<tr><td>標準ルール: WZ 階層付きテキスト</td><td>先頭に <code>.</code> を付けた行。<code>.</code> の数が深さになります</td></tr>
+<tr><td>標準ルール: HTML・TeX</td><td><code>&lt;h1&gt;</code>〜<code>&lt;h6&gt;</code>、<code>\section</code> など</td></tr>
+<tr><td>標準ルール: C/C++ などの言語</td><td>関数・メソッド・クラスなど</td></tr>
+<tr><td>ルールファイル</td><td>自分で書いたルールに当てはまる行。書き方は<a href="jump.html#rule-file">ジャンプ</a>にあります</td></tr>
+</tbody>
+</table>
+</div>
+
+<h2 id="tips">使い方</h2>
+<h3 id="tips-default">「はじめの値」について</h3>
+<p>表の「はじめの値」は、ほとんどのタイプに当てはまる値です。C/C++ や CSV のように、はじめから違う値になっているタイプもあります。</p>
+<h3 id="tips-order">拡張子が重なったとき</h3>
+<p>2 つのタイプに同じ拡張子を書いたときは、<a href="settings.html#type-list">タイプ別設定一覧</a>で上にあるタイプになります。</p>
+</main>
+</body>
+</html>

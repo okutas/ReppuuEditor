@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Regular expressions - Reppuu Editor Help</title>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="top">
+<nav>
+<span class="product">Reppuu Editor Help</span>
+<a href="index.html">Contents</a>
+<a href="search.html">Search</a>
+<a href="commands.html">Command List</a>
+</nav>
+</header>
+<main>
+<h1>Regular expressions</h1>
+<p>A regular expression describes a pattern of characters, such as "three digits in a row" or "at the start of a line". You can use one in find, replace, and Grep by selecting the <b>Regex</b> check box.</p>
+<!-- generated:begin -->
+<nav class="toc">
+<p>On this page</p>
+<ul>
+<li><a href="#examples">Common examples</a></li>
+<li><a href="#chars">Characters</a></li>
+<li><a href="#repeat">Repetition</a></li>
+<li><a href="#place">Positions</a></li>
+<li><a href="#group">Grouping and remembering</a></li>
+<li><a href="#replace">Writing the replacement</a></li>
+<li><a href="#library">When bregonig.dll is used</a></li>
+</ul>
+</nav>
+<!-- generated:end -->
+
+<h2 id="examples">Common examples</h2>
+<div class="table">
+<table>
+<thead><tr><th>To find this</th><th>Write this</th></tr></thead>
+<tbody>
+<tr><td>"cat" or "dog"</td><td><code>cat|dog</code></td></tr>
+<tr><td>A row of digits</td><td><code>\d+</code></td></tr>
+<tr><td>A date such as 2026-04-05</td><td><code>\d{4}-\d{2}-\d{2}</code></td></tr>
+<tr><td>An empty line</td><td><code>^$</code></td></tr>
+<tr><td>Spaces at the end of a line</td><td><code>[ \t　]+$</code></td></tr>
+<tr><td>A line that begins with "#"</td><td><code>^#.*</code></td></tr>
+<tr><td>Text inside double quotes</td><td><code>&quot;[^&quot;]*&quot;</code></td></tr>
+<tr><td>A row of letters from a to z</td><td><code>[a-z]+</code></td></tr>
+</tbody>
+</table>
+</div>
+
+<h2 id="chars">Characters</h2>
+<div class="table">
+<table>
+<thead><tr><th>Write this</th><th>It matches</th></tr></thead>
+<tbody>
+<tr><td><code>.</code></td><td>Any one character</td></tr>
+<tr><td><code>[abc]</code></td><td>One of a, b, and c</td></tr>
+<tr><td><code>[a-z]</code></td><td>One character from a to z</td></tr>
+<tr><td><code>[^abc]</code></td><td>One character other than a, b, and c</td></tr>
+<tr><td><code>\d</code>, <code>\D</code></td><td>A digit; anything other than a digit</td></tr>
+<tr><td><code>\w</code>, <code>\W</code></td><td>A letter, digit, or <code>_</code> (including Japanese characters); anything else</td></tr>
+<tr><td><code>\s</code>, <code>\S</code></td><td>A space or tab (including a full-width space); anything else</td></tr>
+<tr><td><code>\t</code></td><td>A tab</td></tr>
+<tr><td><code>\p{Hiragana}</code>, <code>\p{Katakana}</code>, <code>\p{Han}</code></td><td>Hiragana, katakana, kanji</td></tr>
+<tr><td><code>\x{3042}</code></td><td>The character with that number (in this example, "あ")</td></tr>
+</tbody>
+</table>
+</div>
+<p><code>\d</code> also matches full-width digits. To find only half-width digits, write <code>[0-9]</code>.</p>
+<p>To search for one of the characters <code>. * + ? ( ) [ ] { } ^ $ | \</code> itself, put <code>\</code> before it. Example: <code>3\.14</code></p>
+
+<h2 id="repeat">Repetition</h2>
+<div class="table">
+<table>
+<thead><tr><th>Write this</th><th>Meaning</th></tr></thead>
+<tbody>
+<tr><td><code>*</code></td><td>The preceding character, 0 or more times</td></tr>
+<tr><td><code>+</code></td><td>The preceding character, 1 or more times</td></tr>
+<tr><td><code>?</code></td><td>The preceding character, 0 or 1 time</td></tr>
+<tr><td><code>{3}</code></td><td>The preceding character, exactly 3 times</td></tr>
+<tr><td><code>{2,5}</code></td><td>The preceding character, 2 to 5 times</td></tr>
+<tr><td><code>*?</code>, <code>+?</code></td><td>Matches as little as possible</td></tr>
+</tbody>
+</table>
+</div>
+<p>Repetition matches as much as possible. In <code>&lt;b&gt;a&lt;/b&gt;&lt;b&gt;c&lt;/b&gt;</code>, <code>&lt;b&gt;.*&lt;/b&gt;</code> matches the whole text, while <code>&lt;b&gt;.*?&lt;/b&gt;</code> matches only <code>&lt;b&gt;a&lt;/b&gt;</code>.</p>
+
+<h2 id="place">Positions</h2>
+<div class="table">
+<table>
+<thead><tr><th>Write this</th><th>Meaning</th></tr></thead>
+<tbody>
+<tr><td><code>^</code></td><td>The start of a line</td></tr>
+<tr><td><code>$</code></td><td>The end of a line</td></tr>
+<tr><td><code>\b</code></td><td>The edge of a word</td></tr>
+<tr><td><code>(?=kg)</code></td><td>A place followed by "kg". Example: <code>\d+(?=kg)</code> matches "500" in "500kg"</td></tr>
+<tr><td><code>(?!kg)</code></td><td>A place not followed by "kg"</td></tr>
+<tr><td><code>(?&lt;=No\.)</code></td><td>A place preceded by "No.". Example: <code>(?&lt;=No\.)\d+</code> matches "3" in "No.3"</td></tr>
+<tr><td><code>(?&lt;!No\.)</code></td><td>A place not preceded by "No."</td></tr>
+</tbody>
+</table>
+</div>
+<p>The search works on one line at a time. Patterns that span line breaks cannot be used.</p>
+
+<h2 id="group">Grouping and remembering</h2>
+<div class="table">
+<table>
+<thead><tr><th>Write this</th><th>Meaning</th></tr></thead>
+<tbody>
+<tr><td><code>(…)</code></td><td>Treats the contents as one unit and remembers the text that matched. The groups are numbered 1, 2, and so on from the left</td></tr>
+<tr><td><code>(?:…)</code></td><td>Treats the contents as one unit without remembering the text</td></tr>
+<tr><td><code>(?&lt;name&gt;…)</code></td><td>Remembers the text under a name. Write the name in English letters</td></tr>
+<tr><td><code>\1</code></td><td>The same text as group 1. Example: <code>(.)\1</code> matches the same character twice in a row</td></tr>
+</tbody>
+</table>
+</div>
+
+<h2 id="replace">Writing the replacement</h2>
+<div class="table">
+<table>
+<thead><tr><th>Write this</th><th>It becomes</th></tr></thead>
+<tbody>
+<tr><td><code>$1</code> to <code>$9</code> (or <code>\1</code> to <code>\9</code>)</td><td>The text remembered by groups 1 to 9</td></tr>
+<tr><td><code>${10}</code>, <code>${name}</code></td><td>The text remembered by group 10 and above, or by a named group</td></tr>
+<tr><td><code>$0</code>, <code>$&amp;</code></td><td>The whole text that matched</td></tr>
+<tr><td><code>\t</code>, <code>\n</code></td><td>A tab, a line break</td></tr>
+<tr><td><code>$$</code>, <code>\\</code></td><td>The character <code>$</code>, the character <code>\</code></td></tr>
+</tbody>
+</table>
+</div>
+<div class="table">
+<table>
+<thead><tr><th>To do this</th><th>Find what</th><th>Replace with</th></tr></thead>
+<tbody>
+<tr><td>Change 2026-04-05 to 2026/04/05</td><td><code>(\d{4})-(\d{2})-(\d{2})</code></td><td><code>$1/$2/$3</code></td></tr>
+<tr><td>Add "- " to the start of every line</td><td><code>^</code></td><td><code>- </code></td></tr>
+<tr><td>Start a new line after each comma</td><td><code>,</code></td><td><code>,\n</code></td></tr>
+</tbody>
+</table>
+</div>
+
+<h2 id="library">When bregonig.dll is used</h2>
+<p>If <code>bregonig.dll</code> is in the same folder as Reppuu Editor, or if you set its location on the <a href="settings-search.html">Search page of Common settings</a>, regular expressions follow the rules of that DLL. Most of them are the same, but some details may differ. The Search page of Common settings shows which one is in use.</p>
+</main>
+</body>
+</html>

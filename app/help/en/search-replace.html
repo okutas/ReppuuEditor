@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Find and replace - Reppuu Editor Help</title>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="top">
+<nav>
+<span class="product">Reppuu Editor Help</span>
+<a href="index.html">Contents</a>
+<a href="search.html">Search</a>
+<a href="commands.html">Command List</a>
+</nav>
+</header>
+<main>
+<h1>Find and replace</h1>
+<p>This page explains how to find and replace text in the current document. To search many files, use <a href="grep.html">Grep and Grep replace</a>.</p>
+<!-- generated:begin -->
+<nav class="toc">
+<p>On this page</p>
+<ul>
+<li><a href="#find">Find</a></li>
+<li><a href="#replace">Replace</a></li>
+<li><a href="#marks">Search marks</a></li>
+<li><a href="#incremental">Search as you type (incremental search)</a></li>
+<li><a href="#migemo">Find Japanese text by typing romaji (MIGEMO)</a></li>
+<li><a href="#search-box">Search from the toolbar</a></li>
+</ul>
+</nav>
+<!-- generated:end -->
+
+<h2 id="find">Find</h2>
+<ol>
+<li>Choose <b>Search ▸ Find...</b> (<kbd>Ctrl+F</kbd>) to show the find panel above the text. The selected text, or the word at the cursor, is entered in <b>Find what</b>.</li>
+<li>Enter the text to find and press <kbd>Enter</kbd> to search down from the cursor. To search up, click <b>Search Up</b>.</li>
+<li>The panel closes when a match is found. To continue, press <kbd>F3</kbd> (next) or <kbd>Shift+F3</kbd> (previous).</li>
+</ol>
+<div class="table">
+<table>
+<thead><tr><th>Check box</th><th>What it does</th></tr></thead>
+<tbody>
+<tr><td>Match Whole Word</td><td>Does not match part of a word. If you enter several words separated by spaces, any of them is found</td></tr>
+<tr><td>Case Sensitive</td><td>Treats "ABC" and "abc" as different</td></tr>
+<tr><td>Regex</td><td>Searches for a pattern of characters. For how to write one, see <a href="regex.html">Regular expressions</a></td></tr>
+<tr><td>Display a message if not found</td><td>When this is off, you are told only by a sound and the status bar</td></tr>
+<tr><td>Automatically close the search panel</td><td>When this is off, the panel stays open even after a match is found</td></tr>
+<tr><td>Re-start search from beginning(end)</td><td>If nothing is found before the end of the file, the search continues from the top</td></tr>
+</tbody>
+</table>
+</div>
+<ul>
+<li>To choose text you searched for before, click ▼ to the right of the box, or press <kbd>↑</kbd> or <kbd>↓</kbd> in the box.</li>
+<li><b>Bookmark</b> adds a <a href="jump.html#bookmark">bookmark</a> to every line that matches.</li>
+<li>If a search in a large file takes a long time, press <kbd>Esc</kbd> to stop it.</li>
+<li>You cannot search for text that spans more than one line.</li>
+</ul>
+
+<h2 id="replace">Replace</h2>
+<ol>
+<li>Choose <b>Search ▸ Replace...</b> (<kbd>Ctrl+R</kbd>) to show the replace panel.</li>
+<li>Fill in <b>Find what</b> and <b>Replace with</b>. If you leave <b>Replace with</b> empty, the text that is found is deleted.</li>
+<li>Click <b>Replace</b> to check and change matches one at a time, or <b>Replace All</b> to change them all at once.</li>
+</ol>
+<p>A single Undo (<kbd>Ctrl+Z</kbd>) reverses the whole of <b>Replace All</b>.</p>
+<div class="table">
+<table>
+<thead><tr><th>Item</th><th>What it does</th></tr></thead>
+<tbody>
+<tr><td>Scope</td><td><b>Selected text</b> replaces only within the selection. It is chosen automatically if two or more lines are selected when you open the panel. In this case, only <b>Replace All</b> is available</td></tr>
+<tr><td>Replace: Overwrite</td><td>Changes the text that is found to the text in <b>Replace with</b>. This is the one you normally use</td></tr>
+<tr><td>Replace: Insert before, Insert after</td><td>Keeps the text that is found, and adds the text in <b>Replace with</b> before or after it</td></tr>
+<tr><td>Replace: Delete line</td><td>Deletes every line that contains the text</td></tr>
+<tr><td>Paste from Clipboard</td><td>Uses the text you have copied instead of <b>Replace with</b>. Handy when the new text contains line breaks</td></tr>
+<tr><td>Replace All iteratively</td><td>After each replacement, checks whether the new text matches again before moving on. Available only with regular expressions</td></tr>
+</tbody>
+</table>
+</div>
+
+<h2 id="marks">Search marks</h2>
+<p>The text you searched for is highlighted throughout the screen. To remove the highlight, choose <b>Search ▸ Toggle search marks</b> (<kbd>Ctrl+F3</kbd>). If you select text and then press <kbd>Ctrl+F3</kbd>, that text is highlighted, and you can go through the matches with <kbd>F3</kbd>.</p>
+<p><b>Search ▸ Back to search start</b> (<kbd>Shift+Ctrl+F3</kbd>) takes you back to where you were before you opened the panel and started searching.</p>
+
+<h2 id="incremental">Search as you type (incremental search)</h2>
+<p>Choose <b>Search ▸ Incremental search ▸ Next</b> and start typing. With each character, the cursor moves to the next match. What you type is shown on the status bar.</p>
+<ul>
+<li>Choose the same command again to go to the next match.</li>
+<li>Press <kbd>Backspace</kbd> to delete one character, and <kbd>Enter</kbd> or <kbd>Esc</kbd> to finish.</li>
+<li>No key is assigned at first. If you use this often, assign one in <a href="settings-keys.html">Key bindings</a>.</li>
+</ul>
+
+<h2 id="migemo">Find Japanese text by typing romaji (MIGEMO)</h2>
+<p>With <b>Search ▸ Incremental search ▸ Migemo next</b>, you can find Japanese text by typing it in the Latin alphabet (romaji) without turning on Japanese input. For example, typing <code>kensaku</code> finds "検索" and "けんさく".</p>
+<p>To use this, get the MIGEMO DLL (the 64-bit version of <code>migemo.dll</code>) and its dictionary, and put them in the same folder as Reppuu Editor. If you put them somewhere else, set the location on the <a href="settings-assist.html#migemo">Assistance page of Common settings</a>.</p>
+
+<h2 id="search-box">Search from the toolbar</h2>
+<p>If you turn on <b>Show search box</b> on the <a href="settings-toolbar.html">Toolbar page of Common settings</a>, a search box appears on the toolbar. Press <kbd>Enter</kbd> to search down and <kbd>Shift+Enter</kbd> to search up.</p>
+</main>
+</body>
+</html>

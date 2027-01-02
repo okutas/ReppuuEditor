@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>タイプ別設定: カラー - 烈風エディタ ヘルプ</title>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="top">
+<nav>
+<span class="product">烈風エディタ ヘルプ</span>
+<a href="index.html">目次</a>
+<a href="search.html">キーワード検索</a>
+<a href="commands.html">コマンド一覧</a>
+</nav>
+</header>
+<main>
+<h1>タイプ別設定: カラー</h1>
+<p>文字の色と、行番号・記号・カーソル行などを出すかどうかを決めます。「ツール ▸ タイプ別設定...」（<kbd>Ctrl+5</kbd>）の「カラー」で開きます。</p>
+<!-- generated:begin -->
+<nav class="toc">
+<p>このページの内容</p>
+<ul>
+<li><a href="#heredoc">ヒアドキュメント</a></li>
+<li><a href="#colors">色指定</a></li>
+<li><a href="#keywords">強調キーワード</a></li>
+<li><a href="#comments">コメント</a></li>
+<li><a href="#strings">文字列エスケープ</a></li>
+</ul>
+</nav>
+<h2 id="heredoc">ヒアドキュメント</h2>
+<div class="table">
+<table class="settings">
+<thead><tr><th>項目</th><th>説明</th><th>はじめの値</th><th>設定ファイルのキー</th></tr></thead>
+<tbody>
+<tr><td>ヒアドキュメントの書き方</td><td>ヒアドキュメントの始まりの書き方です。色を付けるには、「色指定」の一覧の「ヒアドキュメント」にもチェックを付けます。</td><td>なし</td><td><code>heredoc</code></td></tr>
+</tbody>
+</table>
+</div>
+<!-- generated:end -->
+
+<h2 id="colors">色指定</h2>
+<p>色の一覧の 1 行が、1 つの項目です。行の見た目が、そのまま見本になっています。</p>
+<div class="table">
+<table>
+<thead><tr><th>したいこと</th><th>操作</th></tr></thead>
+<tbody>
+<tr><td>出す・出さないを決める</td><td>行の左のチェック。行番号・ルーラー・改行記号・全角空白・カーソル行の下線などは、ここで切り替えます</td></tr>
+<tr><td>文字色・背景色を変える</td><td>行の色の四角をクリックするか、下の「文字色...」「背景色...」</td></tr>
+<tr><td>太字にする</td><td>行をダブルクリックするか、下の「太字」</td></tr>
+<tr><td>下線を付ける</td><td>行を右クリックするか、下の「下線」</td></tr>
+<tr><td>いくつもの項目を同じ色にする</td><td>もとにする行を選んで「文字色を統一...」か「背景色を統一...」。出てきた一覧で、同じ色にする項目にチェックを付けます</td></tr>
+<tr><td>色をファイルに残す・読む</td><td>「エクスポート...」「インポート...」。ライトとダークの両方の色が入ります</td></tr>
+</tbody>
+</table>
+</div>
+<ul>
+<li>色は、明るい画面用（ライト）と暗い画面用（ダーク）の 2 組あります。「編集するテーマ」で、どちらを変えるかを選びます。</li>
+<li><strong>色は、すべてのタイプに共通です。</strong>どのタイプで変えても、ほかのタイプの色も変わります。左のチェックは、タイプごとの設定です。</li>
+<li>「正規表現キーワード1」〜「10」の色分けは、ここでは切り替えられません。<a href="type-regex.html">正規表現キーワード</a>のページで切り替えます。</li>
+</ul>
+
+<h2 id="keywords">強調キーワード</h2>
+<p>色を付ける語の集まり（セット）を選びます。「2～10...」で、全部で 10 セットまで使えます。同じ語が 2 つのセットにあるときは、番号の小さい方の色になります。</p>
+<p>セットの中の語を変えるときは、「キーワードの共通設定...」を押します。このページの変更を保存してから、共通設定の<a href="settings-keywords.html">強調キーワード</a>が開きます。</p>
+
+<h2 id="comments">コメント</h2>
+<div class="table">
+<table>
+<thead><tr><th>欄</th><th>書くもの</th></tr></thead>
+<tbody>
+<tr><td>ブロック型</td><td>コメントの始まりと終わりの文字です。例: <code>/*</code> と <code>*/</code>。2 組まで書けます。片方だけ書くことはできません</td></tr>
+<tr><td>行型</td><td>そこから行の終わりまでがコメントになる文字です。例: <code>//</code>。3 つまで書けます</td></tr>
+<tr><td>桁</td><td>チェックを付けると、その桁から始まるときだけコメントにします。COBOL の 7 桁目の <code>*</code> のような書き方に使います</td></tr>
+</tbody>
+</table>
+</div>
+
+<h2 id="strings">文字列エスケープ</h2>
+<p><code>'</code> と <code>"</code> で囲んだ文字列の中で、囲みの文字そのものを書く方法を選びます。</p>
+<div class="table">
+<table>
+<thead><tr><th>選ぶもの</th><th>文字列の中の書き方</th></tr></thead>
+<tbody>
+<tr><td>C/C++ 風</td><td><code>\"</code> のように <code>\</code> を付けます</td></tr>
+<tr><td>PL/SQL 風</td><td><code>""</code> のように 2 つ続けます</td></tr>
+<tr><td>HTML/XML 風</td><td><code>=</code> のすぐ後ろの引用符だけを、文字列の始まりとして見ます</td></tr>
+<tr><td>C# 風</td><td>C/C++ 風に加えて、<code>@"..."</code> を使えます</td></tr>
+<tr><td>Python 風</td><td>C/C++ 風に加えて、<code>"""..."""</code> を使えます</td></tr>
+</tbody>
+</table>
+</div>
+<ul>
+<li>「行内のみ」を入にすると、文字列は行の終わりで必ず終わります。</li>
+<li>「終了文字がない場合行末まで色分け」を入にすると、閉じる引用符が無い行は、行の終わりまで文字列の色になります。</li>
+</ul>
+</main>
+</body>
+</html>

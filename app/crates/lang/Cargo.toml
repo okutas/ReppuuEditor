@@ -1,0 +1,11 @@
+# UI の言語設定と文字列テーブル(日本語・英語)。他クレートに依存しない
+[package]
+name = "reppuu-lang"
+version.workspace = true
+edition.workspace = true
+publish.workspace = true
+
+[dependencies]
+
+[lints]
+workspace = true

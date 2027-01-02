@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>共通設定: ウィンドウ - 烈風エディタ ヘルプ</title>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="top">
+<nav>
+<span class="product">烈風エディタ ヘルプ</span>
+<a href="index.html">目次</a>
+<a href="search.html">キーワード検索</a>
+<a href="commands.html">コマンド一覧</a>
+</nav>
+</header>
+<main>
+<h1>共通設定: ウィンドウ</h1>
+<p>画面に出すもの、テーマ、表示の言語、フォント、タイトルバーの書き方を決めます。「ツール ▸ 共通設定...」（<kbd>Ctrl+6</kbd>）の「ウィンドウ」で開きます。</p>
+<!-- generated:begin -->
+<nav class="toc">
+<p>このページの内容</p>
+<ul>
+<li><a href="#basic">基本</a></li>
+<li><a href="#function-keys">ファンクションキーとミニマップ</a></li>
+<li><a href="#ruler-lines">ルーラーと行番号</a></li>
+<li><a href="#language">言語</a></li>
+<li><a href="#font">フォント</a></li>
+<li><a href="#split">分割ウィンドウ</a></li>
+<li><a href="#title-bar">タイトルバー</a></li>
+<li><a href="#title-format">タイトルの書き方</a></li>
+</ul>
+</nav>
+<h2 id="basic">基本</h2>
+<div class="table">
+<table class="settings">
+<thead><tr><th>項目</th><th>説明</th><th>はじめの値</th><th>設定ファイルのキー</th></tr></thead>
+<tbody>
+<tr><td>ツールバーを表示</td><td>ツールバーを出します。「表示 ▸ ツールバー」（<kbd>Ctrl+1</kbd>）でも切り替えられます。</td><td>入</td><td><code>view.toolbar</code></td></tr>
+<tr><td>ステータスバーを表示</td><td>ステータスバーを出します。「表示 ▸ ステータスバー」（<kbd>Ctrl+3</kbd>）でも切り替えられます。</td><td>入</td><td><code>view.status_bar</code></td></tr>
+<tr><td>水平スクロールバーを表示</td><td>本文の下に、横に動かすためのスクロールバーを出します。</td><td>入</td><td><code>view.hscrollbar</code></td></tr>
+<tr><td>アイコン付きメニュー</td><td>メニューの項目の左に、ツールバーと同じアイコンを付けます。</td><td>切</td><td><code>view.menu_icon</code></td></tr>
+<tr><td>テーマ</td><td>画面の明るさです。「OS に従う」は、Windows の設定に合わせて切り替わります。</td><td>OS に従う</td><td><code>ui.theme</code></td></tr>
+<tr><td>ウィンドウの位置とサイズ</td><td>起動したときのウィンドウの位置とサイズを決める画面を開きます。下の 7 つの項目は、その画面で変えます。</td><td></td><td></td></tr>
+<tr><td>起動時の位置</td><td>「指定しない」は Windows に任せます。「前回の位置を使う」は、最後に使った位置に開きます。「直接指定」は、下の X 座標と Y 座標に開きます。</td><td>指定しない</td><td><code>window.position_mode</code></td></tr>
+<tr><td>X 座標</td><td>「直接指定」のときの、画面の左からの位置です。</td><td>0（-32768〜32767）</td><td><code>window.x</code></td></tr>
+<tr><td>Y 座標</td><td>「直接指定」のときの、画面の上からの位置です。</td><td>0（-32768〜32767）</td><td><code>window.y</code></td></tr>
+<tr><td>サイズ</td><td>「指定しない」は、決まったサイズで開きます。「前回のサイズを使う」は、最後に使ったサイズで開きます。「直接指定」は、下の幅と高さで開きます。</td><td>前回のサイズを使う</td><td><code>window.size_mode</code></td></tr>
+<tr><td>起動時の状態</td><td>普通のサイズで開くか、最大化して開くかです。「前回のサイズを使う」のときは、前回の状態になります。</td><td>通常</td><td><code>window.state</code></td></tr>
+<tr><td>幅</td><td>「直接指定」のときの幅です。</td><td>1000（200〜20000）</td><td><code>window.width</code></td></tr>
+<tr><td>高さ</td><td>「直接指定」のときの高さです。</td><td>700（200〜20000）</td><td><code>window.height</code></td></tr>
+</tbody>
+</table>
+</div>
+<h2 id="function-keys">ファンクションキーとミニマップ</h2>
+<div class="table">
+<table class="settings">
+<thead><tr><th>項目</th><th>説明</th><th>はじめの値</th><th>設定ファイルのキー</th></tr></thead>
+<tbody>
+<tr><td>ファンクションキーを表示</td><td><kbd>F1</kbd>〜<kbd>F12</kbd> に割り当てた機能のボタンを並べた帯を出します。<kbd>Shift</kbd> などを押している間は、その組み合わせの機能に変わります。</td><td>切</td><td><code>view.function_keys</code></td></tr>
+<tr><td>ファンクションキーの位置</td><td>帯を、ウィンドウの上と下のどちらに出すかです。</td><td>下</td><td><code>view.function_keys_position</code></td></tr>
+<tr><td>グループのボタンの数</td><td>ボタンをいくつごとに区切るかです。区切りごとに、少しすき間があきます。</td><td>4（1〜12）</td><td><code>view.function_keys_group</code></td></tr>
+<tr><td>ミニマップを表示</td><td>本文の右に、文書の全体を小さくした図を出します。「表示 ▸ ミニマップ」でも切り替えられます。</td><td>切</td><td><code>view.minimap</code></td></tr>
+<tr><td>ミニマップの幅</td><td>ミニマップの幅です。</td><td>150（40〜400）</td><td><code>view.minimap_width</code></td></tr>
+</tbody>
+</table>
+</div>
+<h2 id="ruler-lines">ルーラーと行番号</h2>
+<div class="table">
+<table class="settings">
+<thead><tr><th>項目</th><th>説明</th><th>はじめの値</th><th>設定ファイルのキー</th></tr></thead>
+<tbody>
+<tr><td>ルーラーの高さ</td><td>ルーラーの高さです。0 にすると、本文の 1 行と同じ高さになります。</td><td>0（0〜100）</td><td><code>view.ruler_height</code></td></tr>
+<tr><td>ルーラーと本文の間隔</td><td>ルーラーと本文の間のすき間です。</td><td>0（0〜100）</td><td><code>view.ruler_gap</code></td></tr>
+<tr><td>行番号と本文の間隔</td><td>行番号と本文の間のすき間です。</td><td>0（0〜100）</td><td><code>view.line_number_gap</code></td></tr>
+</tbody>
+</table>
+</div>
+<h2 id="language">言語</h2>
+<div class="table">
+<table class="settings">
+<thead><tr><th>項目</th><th>説明</th><th>はじめの値</th><th>設定ファイルのキー</th></tr></thead>
+<tbody>
+<tr><td>表示言語</td><td>メニューや画面の言葉です。変えると、次に起動したときから切り替わります。言語ファイルを足すと、選べる言語が増えます。</td><td>OS に従う</td><td><code>ui.language</code></td></tr>
+<tr><td>言語ファイルのひな形を書き出す</td><td>画面の言葉を自分で変えるための、もとになるファイルを書き出します。使い方は<a href="customize.html#language">カスタマイズ</a>にあります。</td><td></td><td></td></tr>
+</tbody>
+</table>
+</div>
+<h2 id="font">フォント</h2>
+<div class="table">
+<table class="settings">
+<thead><tr><th>項目</th><th>説明</th><th>はじめの値</th><th>設定ファイルのキー</th></tr></thead>
+<tbody>
+<tr><td>フォント名</td><td>本文の文字のフォントです。「フォント...」のボタンで選びます。「ツール ▸ フォント...」（<kbd>Ctrl+7</kbd>）でも変えられます。</td><td>ＭＳ ゴシック</td><td><code>font.face</code></td></tr>
+<tr><td>フォントのサイズ</td><td>本文の文字の大きさです。単位はポイントです。</td><td>11（6〜72）</td><td><code>font.size</code></td></tr>
+<tr><td>あいまい幅の文字</td><td>「○」「α」など、フォントによって幅が違う文字を、半角と全角のどちらで数えるかです。桁がずれて見えるときに変えてください。</td><td>フォントに合わせる</td><td><code>view.ambiguous_width</code></td></tr>
+</tbody>
+</table>
+</div>
+<h2 id="split">分割ウィンドウ</h2>
+<div class="table">
+<table class="settings">
+<thead><tr><th>項目</th><th>説明</th><th>はじめの値</th><th>設定ファイルのキー</th></tr></thead>
+<tbody>
+<tr><td>垂直スクロールを同期する</td><td>分割した画面の片方を上下に動かすと、もう片方も一緒に動きます。</td><td>入</td><td><code>split.sync_vscroll</code></td></tr>
+<tr><td>水平スクロールを同期する</td><td>分割した画面の片方を左右に動かすと、もう片方も一緒に動きます。</td><td>入</td><td><code>split.sync_hscroll</code></td></tr>
+</tbody>
+</table>
+</div>
+<h2 id="title-bar">タイトルバー</h2>
+<div class="table">
+<table class="settings">
+<thead><tr><th>項目</th><th>説明</th><th>はじめの値</th><th>設定ファイルのキー</th></tr></thead>
+<tbody>
+<tr><td>アクティブ時</td><td>使っているウィンドウの、タイトルバーの書き方です。空にすると、はじめの書き方になります。</td><td>${U?*$}${w?$h$:$h$:$f$} - $A$q$m</td><td><code>view.title_active</code></td></tr>
+<tr><td>非アクティブ時</td><td>使っていないウィンドウの、タイトルバーの書き方です。</td><td>${U?*$}${w?$h$:$h$:$f$} - $A$q$m</td><td><code>view.title_inactive</code></td></tr>
+</tbody>
+</table>
+</div>
+<!-- generated:end -->
+
+<h2 id="title-format">タイトルの書き方</h2>
+<p>タイトルバーと、<a href="settings-tab_bar.html">タブバー</a>の「タブのタイトル」では、次の記号を使えます。記号は、表示するときに中身と置き換わります。</p>
+<div class="table">
+<table>
+<thead><tr><th>記号</th><th>置き換わるもの</th></tr></thead>
+<tbody>
+<tr><td><code>$f</code></td><td>ファイル名</td></tr>
+<tr><td><code>$g</code></td><td>ファイル名から拡張子を除いたもの</td></tr>
+<tr><td><code>$b</code></td><td>拡張子</td></tr>
+<tr><td><code>$F</code></td><td>フルパス</td></tr>
+<tr><td><code>$/</code></td><td>フルパスの <code>\</code> を <code>/</code> にしたもの</td></tr>
+<tr><td><code>$N</code></td><td>短くしたフルパス。短くし方は<a href="settings-display.html">ファイル名表示</a>で決めます</td></tr>
+<tr><td><code>$e</code>・<code>$E</code></td><td>ファイルのあるフォルダー。<code>$E</code> は短くしたもの</td></tr>
+<tr><td><code>$n</code></td><td>名前の無い文書の番号。1 つ目は空</td></tr>
+<tr><td><code>$A</code>・<code>$V</code></td><td>「烈風エディタ」、バージョン</td></tr>
+<tr><td><code>$B</code></td><td>タイプの名前</td></tr>
+<tr><td><code>$C</code></td><td>選んだ文字。選んでいなければ、カーソルの位置の単語</td></tr>
+<tr><td><code>$x</code>・<code>$y</code></td><td>カーソルの桁（バイト数）と行</td></tr>
+<tr><td><code>$d</code>・<code>$t</code></td><td>今日の日付、今の時刻。時計のように動き続けはしません</td></tr>
+<tr><td><code>$D</code>・<code>$T</code></td><td>ファイルの更新日、更新時刻</td></tr>
+<tr><td><code>$h</code></td><td>Grep の結果とアウトプットのウィンドウの名前</td></tr>
+<tr><td><code>$m</code></td><td>「(ビューモード)」「(上書き禁止)」「【キーマクロの記録中】」のうち、当てはまるもの</td></tr>
+<tr><td><code>$q</code></td><td>復元した文書の「(復元)」</td></tr>
+<tr><td><code>$S</code>・<code>$I</code></td><td>烈風エディタの実行ファイル、設定ファイルのフルパス</td></tr>
+<tr><td><code>$&lt;profile&gt;</code></td><td>使っているプロファイルの名前</td></tr>
+<tr><td><code>$$</code></td><td><code>$</code> の文字</td></tr>
+</tbody>
+</table>
+</div>
+<p>タブのタイトルでは、<code>$C</code>・<code>$x</code>・<code>$y</code> は空になります。</p>
+<h3 id="title-condition">場合によって変える</h3>
+<p><code>${条件?当てはまるとき$:当てはまらないとき$}</code> の形で書くと、場合によって出すものを変えられます。</p>
+<div class="table">
+<table>
+<thead><tr><th>条件</th><th>当てはまるとき</th></tr></thead>
+<tbody>
+<tr><td><code>U</code></td><td>保存していない変更がある</td></tr>
+<tr><td><code>M</code></td><td>このウィンドウでキーマクロを記録している</td></tr>
+<tr><td><code>I</code></td><td>使っていないウィンドウ</td></tr>
+<tr><td><code>R</code></td><td>3 つに分けます。順に、ビューモード、上書き禁止、どちらでもない</td></tr>
+<tr><td><code>w</code></td><td>3 つに分けます。順に、Grep の結果、アウトプット、普通の文書</td></tr>
+</tbody>
+</table>
+</div>
+<p>例: <code>${U?*$}$f - $A</code> と書くと、変更があるときは「*メモ.txt - 烈風エディタ」、無いときは「メモ.txt - 烈風エディタ」になります。</p>
+</main>
+</body>
+</html>

@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Files - Reppuu Editor Help</title>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="top">
+<nav>
+<span class="product">Reppuu Editor Help</span>
+<a href="index.html">Contents</a>
+<a href="search.html">Search</a>
+<a href="commands.html">Command List</a>
+</nav>
+</header>
+<main>
+<h1>Files</h1>
+<p>This page explains how to open and save files, what happens when another program changes a file you have open, and how your unsaved work is protected.</p>
+<!-- generated:begin -->
+<nav class="toc">
+<p>On this page</p>
+<ul>
+<li><a href="#open">Open</a></li>
+<li><a href="#view-mode">Open a file just to read it</a></li>
+<li><a href="#save">Save</a></li>
+<li><a href="#reopen">Reopen</a></li>
+<li><a href="#changed">When another program changes the file</a></li>
+<li><a href="#read-only">Files that cannot be overwritten</a></li>
+<li><a href="#backup">Backups</a></li>
+<li><a href="#autosave">Autosave</a></li>
+<li><a href="#recovery">Recovery after an unexpected exit</a></li>
+<li><a href="#info">File information and opening in other programs</a></li>
+</ul>
+</nav>
+<!-- generated:end -->
+
+<h2 id="open">Open</h2>
+<div class="table">
+<table>
+<thead><tr><th>To do this</th><th>Do this</th></tr></thead>
+<tbody>
+<tr><td>Choose a file to open</td><td>File ▸ Open... (<kbd>Ctrl+O</kbd>)</td></tr>
+<tr><td>Open a file you used before</td><td>File ▸ Recent files</td></tr>
+<tr><td>Choose a file from a folder you used before</td><td>File ▸ Recent folders</td></tr>
+<tr><td>Close the current file and open another</td><td>File ▸ Close and open... (<kbd>Shift+Ctrl+F4</kbd>)</td></tr>
+<tr><td>Switch between a C/C++ header and its source file</td><td>File ▸ Open header/source by name (<kbd>Shift+Ctrl+H</kbd>)</td></tr>
+</tbody>
+</table>
+</div>
+<ul>
+<li>You can also drop files from File Explorer. Folders cannot be opened.</li>
+<li>By default, you can open up to 8 files at once. You can change this on the <a href="settings-file.html">Files page of Common settings</a>.</li>
+<li>If you choose a file that is already open, its window comes to the front instead of the file being opened again.</li>
+<li>When you open a file you have opened before, the cursor position and the bookmarks are restored.</li>
+</ul>
+
+<h2 id="view-mode">Open a file just to read it</h2>
+<p>Select <b>Open as read-only</b> in the Open dialog, or choose <b>Edit ▸ View mode</b> after opening the file. The text can then no longer be changed. Use this for files you do not want to change by mistake. Choose <b>View mode</b> again to go back to editing.</p>
+
+<h2 id="save">Save</h2>
+<div class="table">
+<table>
+<thead><tr><th>To do this</th><th>Do this</th></tr></thead>
+<tbody>
+<tr><td>Save to the current file</td><td>File ▸ Save (<kbd>Ctrl+S</kbd>)</td></tr>
+<tr><td>Save with a different name or encoding</td><td>File ▸ Save as... (<kbd>Shift+Ctrl+S</kbd>)</td></tr>
+<tr><td>Save all the open documents</td><td>File ▸ Save all</td></tr>
+<tr><td>Save and close</td><td>File ▸ Save, then close</td></tr>
+</tbody>
+</table>
+</div>
+<ul>
+<li>You can keep writing while a file is being saved. Press <kbd>Esc</kbd> to stop saving a large file. The original file is then left unchanged.</li>
+<li>If a file cannot be saved, the reason is shown. Your text is still there, so save it under a different name.</li>
+<li><b>Save all</b> saves only the documents that have changes. Documents that do not have a name yet are not saved.</li>
+</ul>
+
+<h2 id="reopen">Reopen</h2>
+<p><b>File ▸ Reopen</b> reads the current file again. You can choose the encoding to use, so this is also how you fix garbled text. Unsaved changes are lost, so you are asked to confirm if there are any.</p>
+
+<h2 id="changed">When another program changes the file</h2>
+<p>When another program changes a file you have open, the <b>File has changed</b> dialog appears.</p>
+<div class="table">
+<table>
+<thead><tr><th>Button</th><th>This time</th><th>The next time the file changes</th></tr></thead>
+<tbody>
+<tr><td>Reload</td><td>Reads the new contents</td><td>Asks again</td></tr>
+<tr><td>Close</td><td>Keeps the current contents without reading the file</td><td>Asks again</td></tr>
+<tr><td>Autoreload while not modified</td><td>Reads the new contents</td><td>Reads the file without asking, as long as you have not changed anything. This is handy for watching a log file</td></tr>
+<tr><td>Notify me only</td><td>Does not read the file</td><td>Only shows a message on the status bar</td></tr>
+<tr><td>Don't watch for updates</td><td>Does not read the file</td><td>Does nothing</td></tr>
+</tbody>
+</table>
+</div>
+<p>Your choice stays in effect until you close the file. If you have made changes in Reppuu Editor and click <b>Reload</b>, those changes are lost.</p>
+<p>By default, other programs cannot overwrite a file while it is open here. If other programs need to write to it, set <a href="settings-file.html#lock">Locking mode</a> to <b>Don't lock</b>.</p>
+
+<h2 id="read-only">Files that cannot be overwritten</h2>
+<p>When you open a file that is read-only or in use by another program, the title bar shows "(Read only)". You can edit the text, but you cannot save it to the same file. When you try to save, you are asked whether to save it under a different name.</p>
+
+<h2 id="backup">Backups</h2>
+<p>You can keep a copy of the previous version of a file every time you save. This is off by default. To turn it on, select <b>Create a backup when saving</b> on the <a href="settings-backup.html">Backup page of Common settings</a>. You can also choose how backups are named and where they are stored.</p>
+
+<h2 id="autosave">Autosave</h2>
+<p>If you turn on <b>Save automatically</b> on the <a href="settings-file.html">Files page of Common settings</a>, documents with changes are saved to their files at the interval you set.</p>
+<ul>
+<li>Documents without a name are not saved.</li>
+<li>If saving would need your confirmation (for example, another program has changed the file, or some characters would be lost), the document is not saved, and the reason is shown on the status bar.</li>
+<li>If <b>Confirm before creating</b> is on in the backup settings, a confirmation is always needed, so autosave does not work. Turn it off if you want to use backups together with autosave.</li>
+</ul>
+
+<h2 id="recovery">Recovery after an unexpected exit</h2>
+<p>About 30 seconds after you stop typing, your unsaved text is automatically stored in a separate place. This includes documents without a name. If the program ends unexpectedly, for example because of a power failure, you are asked the next time it starts whether to recover them.</p>
+<div class="table">
+<table>
+<thead><tr><th>Answer</th><th>What happens</th></tr></thead>
+<tbody>
+<tr><td>Yes</td><td>Opens the unsaved documents. The title bar shows "(Recovered)". The original files have not been changed yet, so check the contents before saving</td></tr>
+<tr><td>No</td><td>Discards the stored text</td></tr>
+<tr><td>Cancel</td><td>Does nothing. You are asked again the next time the program starts</td></tr>
+</tbody>
+</table>
+</div>
+
+<h2 id="info">File information and opening in other programs</h2>
+<div class="table">
+<table>
+<thead><tr><th>To do this</th><th>Do this</th></tr></thead>
+<tbody>
+<tr><td>See the size, date modified, encoding, and number of lines</td><td>File ▸ File properties... (<kbd>Alt+Enter</kbd>)</td></tr>
+<tr><td>Open the file in the program Windows uses for it</td><td>File ▸ Open in default app (<kbd>Ctrl+B</kbd>)</td></tr>
+<tr><td>Open the folder that contains the file</td><td>File ▸ Open containing folder</td></tr>
+<tr><td>Type commands in that folder</td><td>File ▸ Open in terminal</td></tr>
+</tbody>
+</table>
+</div>
+<p><b>Open in default app</b> opens the contents as they were last saved.</p>
+</main>
+</body>
+</html>

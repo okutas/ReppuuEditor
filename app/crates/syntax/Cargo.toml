@@ -1,0 +1,17 @@
+# タイプ(ファイル種別)の定義とキーワードセット(OS 非依存)
+[package]
+name = "reppuu-syntax"
+version.workspace = true
+edition.workspace = true
+publish.workspace = true
+
+[dependencies]
+# 正規表現キーワードの照合(検索と同じ書式)
+fancy-regex = { workspace = true, features = ["std", "unicode"] }
+# 改行ルール(NEL・LS・PS も改行として扱うかの指定と改行検索関数)。本文保持部は使わない
+reppuu-core = { path = "../core" }
+# 色項目名の表(設定ファイルのキー)
+reppuu-platform = { path = "../platform" }
+
+[lints]
+workspace = true

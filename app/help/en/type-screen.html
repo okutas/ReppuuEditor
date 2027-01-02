@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>File type settings: Screen - Reppuu Editor Help</title>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="top">
+<nav>
+<span class="product">Reppuu Editor Help</span>
+<a href="index.html">Contents</a>
+<a href="search.html">Search</a>
+<a href="commands.html">Command List</a>
+</nav>
+</header>
+<main>
+<h1>File type settings: Screen</h1>
+<p>The name and extensions of a file type, wrapping, tab width, indentation, and so on. To open this page, choose <b>Tools ▸ File type settings...</b> (<kbd>Ctrl+5</kbd>) and select <b>Screen</b>. For what a file type is, see <a href="settings.html#type">How settings work</a>.</p>
+<!-- generated:begin -->
+<nav class="toc">
+<p>On this page</p>
+<ul>
+<li><a href="#items">Item</a></li>
+<li><a href="#layout">Layout</a></li>
+<li><a href="#csv">CSV</a></li>
+<li><a href="#line-breaking">Line breaking</a></li>
+<li><a href="#indent">Indent</a></li>
+<li><a href="#outline">Outline analysis</a></li>
+<li><a href="#tips">Tips</a></li>
+</ul>
+</nav>
+<h2 id="items">Item</h2>
+<div class="table">
+<table class="settings">
+<thead><tr><th>Item</th><th>Description</th><th>Default</th><th>Settings file key</th></tr></thead>
+<tbody>
+<tr><td>Name</td><td>The name shown in the file type list. It cannot be empty.</td><td></td><td></td></tr>
+<tr><td>English name</td><td>The name shown when the display language is English. If this is empty, <b>Name</b> is shown.</td><td></td><td></td></tr>
+<tr><td>File extensions</td><td>The extensions of the files that use this type. Write them without dots and separate them with commas, as in <code>txt,log</code>. If you use <code>*</code> or <code>?</code>, as in <code>readme*</code>, the whole file name is compared.</td><td></td><td></td></tr>
+</tbody>
+</table>
+</div>
+<h2 id="layout">Layout</h2>
+<div class="table">
+<table class="settings">
+<thead><tr><th>Item</th><th>Description</th><th>Default</th><th>Settings file key</th></tr></thead>
+<tbody>
+<tr><td>Line wrap</td><td>Whether to continue long lines on the next line of the screen. The contents of the file do not change.</td><td>Don't wrap</td><td><code>wrap_mode</code></td></tr>
+<tr><td>Wrap column</td><td>The number of columns when <b>Wrap at column</b> is selected. Half-width characters count as 1 and full-width characters as 2.</td><td>120 (10 to 10240)</td><td><code>wrap_column</code></td></tr>
+<tr><td>Tab width</td><td>The number of columns a tab moves forward.</td><td>4 (1 to 64)</td><td><code>tab_width</code></td></tr>
+<tr><td>TSV/CSV mode</td><td>Lines up the starts of the columns while showing the file as plain text. <b>TSV</b> lines up columns separated by tabs, and <b>CSV</b> columns separated by commas.</td><td>Normal</td><td><code>tsv_mode</code></td></tr>
+<tr><td>Insert spaces instead of tabs</td><td>Inserts spaces instead of a tab when you press <kbd>Tab</kbd>. Tabs that are already in the text do not change.</td><td>Off</td><td><code>insert_spaces</code></td></tr>
+</tbody>
+</table>
+</div>
+<h2 id="csv">CSV</h2>
+<div class="table">
+<table class="settings">
+<thead><tr><th>Item</th><th>Description</th><th>Default</th><th>Settings file key</th></tr></thead>
+<tbody>
+<tr><td>Delimiter</td><td>The character that separates the columns when viewing as a table. <b>Auto</b> determines it from the contents of the file.</td><td>Auto</td><td><code>csv_delimiter</code></td></tr>
+<tr><td>Quote character</td><td>The character that encloses values. Delimiters inside it are read as part of the value.</td><td>Auto</td><td><code>csv_quote</code></td></tr>
+<tr><td>Color each column</td><td>Shows each column in a different color. This also works when viewing the file as plain text.</td><td>Off</td><td><code>csv_column_colors</code></td></tr>
+<tr><td>Use the first row as the header</td><td>When viewing as a table, uses the first row as the header and keeps it at the top.</td><td>On</td><td><code>csv_header</code></td></tr>
+</tbody>
+</table>
+</div>
+<h2 id="line-breaking">Line breaking</h2>
+<div class="table">
+<table class="settings">
+<thead><tr><th>Item</th><th>Description</th><th>Default</th><th>Settings file key</th></tr></thead>
+<tbody>
+<tr><td>English word wrap</td><td>Does not break lines in the middle of an English word or a number when wrapping.</td><td>Off</td><td><code>word_wrap</code></td></tr>
+<tr><td>Don't start a line with</td><td>Keeps "、", "。", "）", and similar characters from coming at the start of a wrapped line.</td><td>Off</td><td><code>kinsoku_head</code></td></tr>
+<tr><td>Characters not to start a line</td><td>The characters that are not put at the start of a line. Write them in a row without separators.</td><td>、。，．・：；？！゛゜ヽヾゝゞ々ー）］｝〕〉》」』】〙〗’”ぁぃぅぇぉっゃゅょゎゕゖァィゥェォッャュョヮヵヶ!),.:;?]}｡｣､･ｧｨｩｪｫｬｭｮｯｰﾞﾟ</td><td><code>kinsoku_head_chars</code></td></tr>
+<tr><td>Don't end a line with</td><td>Keeps "（", "「", and similar characters from coming at the end of a wrapped line.</td><td>Off</td><td><code>kinsoku_tail</code></td></tr>
+<tr><td>Characters not to end a line</td><td>The characters that are not put at the end of a line. Write them in a row without separators.</td><td>（［｛〔〈《「『【〘〖‘“([{｢</td><td><code>kinsoku_tail_chars</code></td></tr>
+<tr><td>Hang punctuation marks</td><td>When "、", "。", or a similar mark goes past the wrap position, it is left hanging at the end of the line instead of being moved to the next line.</td><td>Off</td><td><code>hang_punctuation</code></td></tr>
+<tr><td>Never wrap only the line end</td><td>When a line ends exactly at the wrap column, no extra line with only the line break mark is made after it.</td><td>On</td><td><code>hang_eol</code></td></tr>
+<tr><td>Hide the hanging-mark zone</td><td>Does not leave a gap on the right for hanging punctuation marks.</td><td>Off</td><td><code>hide_hanging_margin</code></td></tr>
+</tbody>
+</table>
+</div>
+<h2 id="indent">Indent</h2>
+<div class="table">
+<table class="settings">
+<thead><tr><th>Item</th><th>Description</th><th>Default</th><th>Settings file key</th></tr></thead>
+<tbody>
+<tr><td>Auto indent</td><td>When you press <kbd>Enter</kbd>, the new line gets the same indent as the line above.</td><td>On</td><td><code>auto_indent</code></td></tr>
+<tr><td>Treat full-width spaces as indent</td><td>Also counts full-width spaces as part of the indent.</td><td>On</td><td><code>auto_indent_zenkaku_space</code></td></tr>
+<tr><td>Smart indent</td><td>If you select <b>C/C++</b>, the indent is adjusted automatically to match <code>{</code>, <code>}</code>, and <code>(</code>. Details are set on the <a href="type-support.html#smart-indent">Assistance</a> page.</td><td>None</td><td><code>smart_indent</code></td></tr>
+<tr><td>Other indent characters</td><td>Characters other than spaces and tabs to copy as part of the indent. If you enter <code>&gt;</code>, it is copied to the next line when you continue writing a quoted line.</td><td>(empty)</td><td><code>indent_chars</code></td></tr>
+<tr><td>Adjust wrapped lines</td><td>Lines up the second and later lines of a wrapped line with the indent at the start of the line or with the position after a tab.</td><td>None</td><td><code>wrap_indent</code></td></tr>
+<tr><td>Trim trailing spaces on line break</td><td>When you press <kbd>Enter</kbd>, the spaces just before the cursor are deleted.</td><td>Off</td><td><code>trim_on_newline</code></td></tr>
+<tr><td>Detect the indent style when opening a file</td><td>When you open a file, checks whether it is indented with tabs or spaces, and makes the <kbd>Tab</kbd> key insert the same.</td><td>Off</td><td><code>detect_indent_style</code></td></tr>
+</tbody>
+</table>
+</div>
+<!-- generated:end -->
+
+<h2 id="outline">Outline analysis</h2>
+<p>How to find the headings shown with <b>View ▸ Outline</b> (<kbd>F11</kbd>).</p>
+<div class="table">
+<table>
+<thead><tr><th>Choice</th><th>What becomes a heading</th></tr></thead>
+<tbody>
+<tr><td>Standard rules: Text</td><td>Lines that begin with a mark such as "■" or "●", or with a number such as "1." or "第1章". The marks to use are set on the <a href="settings-format.html">Format page of Common settings</a></td></tr>
+<tr><td>Standard rules: WZ hierarchical text</td><td>Lines that begin with <code>.</code>. The number of <code>.</code> is the level</td></tr>
+<tr><td>Standard rules: HTML and TeX</td><td><code>&lt;h1&gt;</code> to <code>&lt;h6&gt;</code>, <code>\section</code>, and so on</td></tr>
+<tr><td>Standard rules: C/C++ and other languages</td><td>Functions, methods, classes, and so on</td></tr>
+<tr><td>Rule file</td><td>Lines that match the rules you have written. For how to write them, see <a href="jump.html#rule-file">Jumping</a></td></tr>
+</tbody>
+</table>
+</div>
+
+<h2 id="tips">Tips</h2>
+<h3 id="tips-default">About the default values</h3>
+<p>The defaults in the tables apply to most types. Some types, such as C/C++ and CSV, have different values from the start.</p>
+<h3 id="tips-order">When two types have the same extension</h3>
+<p>If you give two types the same extension, the one higher in the <a href="settings.html#type-list">file type list</a> is used.</p>
+</main>
+</body>
+</html>

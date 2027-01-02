@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Customizing - Reppuu Editor Help</title>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="top">
+<nav>
+<span class="product">Reppuu Editor Help</span>
+<a href="index.html">Contents</a>
+<a href="search.html">Search</a>
+<a href="commands.html">Command List</a>
+</nav>
+</header>
+<main>
+<h1>Customizing</h1>
+<p>This page explains how to change the keys, menus, toolbar, icons, and the wording on the screen to suit you.</p>
+<!-- generated:begin -->
+<nav class="toc">
+<p>On this page</p>
+<ul>
+<li><a href="#where">Where to change things</a></li>
+<li><a href="#icons">Change the icons of buttons and menus</a></li>
+<li><a href="#app-icon">Change the icon of the window</a></li>
+<li><a href="#language">Change the wording on the screen</a></li>
+<li><a href="#move">Move to another computer</a></li>
+</ul>
+</nav>
+<!-- generated:end -->
+
+<h2 id="where">Where to change things</h2>
+<div class="table">
+<table>
+<thead><tr><th>To change this</th><th>Page in Common settings</th></tr></thead>
+<tbody>
+<tr><td>Keys and mouse buttons</td><td><a href="settings-keys.html">Key bindings</a></td></tr>
+<tr><td>The menu at the top of the window</td><td><a href="settings-main_menu.html">Main menu</a></td></tr>
+<tr><td>The right-click menu and your own menus</td><td><a href="settings-custom_menus.html">Custom menus</a></td></tr>
+<tr><td>The toolbar buttons</td><td><a href="settings-toolbar.html">Toolbar</a></td></tr>
+<tr><td>The text on the title bar and the tabs</td><td><a href="settings-window.html#title-format">Window</a>, <a href="settings-tab_bar.html">Tab bar</a></td></tr>
+</tbody>
+</table>
+</div>
+<p>Open Common settings with <b>Tools ▸ Common settings...</b> (<kbd>Ctrl+6</kbd>). To change colors, use the <a href="type-color.html">Colors page of File type settings</a>.</p>
+
+<h2 id="icons">Change the icons of buttons and menus</h2>
+<ol>
+<li>On the Toolbar page of Common settings, click <b>Open icon folder</b>. A folder called <code>icons</code> opens.</li>
+<li>Look up the identifier of the command in the <a href="commands.html">Command List</a>. For example, the identifier of New is <code>File.New</code>.</li>
+<li>Save your icon as a PNG file named after the identifier, such as <code>File.New.png</code>, and put it in the folder.</li>
+<li>Click <b>OK</b> in Common settings. The icon changes.</li>
+</ol>
+<ul>
+<li>Icons look best at 32×32 or 48×48 pixels with a transparent background.</li>
+<li>To use a different icon for the dark screen, also add a file with <code>.dark</code> in its name, such as <code>File.New.dark.png</code>.</li>
+<li>You can also give icons to commands that do not have one at first.</li>
+<li>Delete the file to go back to the original icon.</li>
+</ul>
+
+<h2 id="app-icon">Change the icon of the window</h2>
+<p>Put icon files with the following names in the same <code>icons</code> folder.</p>
+<div class="table">
+<table>
+<thead><tr><th>File</th><th>What changes</th></tr></thead>
+<tbody>
+<tr><td><code>app.ico</code></td><td>The title bar, the taskbar, and the notification area</td></tr>
+<tr><td><code>grep.ico</code></td><td>The window with the results of Grep</td></tr>
+</tbody>
+</table>
+</div>
+<p>The icon of the program file in File Explorer and the icon pinned to the taskbar do not change.</p>
+
+<h2 id="language">Change the wording on the screen</h2>
+<p>You can change the wording of the menus and dialogs with a language file. You can change just part of the English wording, or add a new language.</p>
+<h3 id="language-edit">Change some of the wording</h3>
+<ol>
+<li>On the <a href="settings-window.html#language">Window page of Common settings</a>, click <b>Export language file template...</b> and save the file with the suggested name (<code>en.toml</code> for English).</li>
+<li>Open the saved file, delete the <code># </code> at the start of the lines you want to change, and rewrite the text on the right.</li>
+<li>Save the file and restart Reppuu Editor.</li>
+</ol>
+<pre># "menu.top.file" = "&amp;File"
+"menu.top.edit" = "&amp;Modify"</pre>
+<ul>
+<li>In this example, only the wording on the second line, where <code>#</code> was deleted, changes. Lines that still have <code>#</code> keep the original wording.</li>
+<li>The character after <code>&amp;</code> is the access key, which is used to choose the item with the keyboard.</li>
+<li>Numbers and names are put in places such as <code>{0}</code>. You can delete them, but you cannot add higher numbers.</li>
+<li>Lines that are not written correctly are not used, and you are told about them when the program starts.</li>
+</ul>
+<h3 id="language-add">Add a new language</h3>
+<ol>
+<li>Export the template to the same folder with a different name, such as <code>zh.toml</code>.</li>
+<li>In <code>name</code> under <code>[language]</code>, enter the name of the language to show on the screen.</li>
+<li>Translate the text and delete the <code># </code> at the start of the lines. Text that is not translated is shown in the language written in <code>base</code> (<code>ja</code> or <code>en</code>).</li>
+<li>Select the language under <b>Display language</b> in Common settings. It is used from the next time the program starts.</li>
+</ol>
+
+<h2 id="move">Move to another computer</h2>
+<p>For key bindings, custom menus, and the main menu, write them to a file with <b>Export...</b> on each page, and read the file with <b>Import...</b> on the other computer. For how to move all the settings, see <a href="settings.html#move">How settings work</a>.</p>
+</main>
+</body>
+</html>

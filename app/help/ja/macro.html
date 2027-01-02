@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>キーマクロ - 烈風エディタ ヘルプ</title>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="top">
+<nav>
+<span class="product">烈風エディタ ヘルプ</span>
+<a href="index.html">目次</a>
+<a href="search.html">キーワード検索</a>
+<a href="commands.html">コマンド一覧</a>
+</nav>
+</header>
+<main>
+<h1>キーマクロ</h1>
+<p>何度も繰り返す操作を記録しておき、1 回のキーでまとめて行う機能です。</p>
+<!-- generated:begin -->
+<nav class="toc">
+<p>このページの内容</p>
+<ul>
+<li><a href="#record">記録して実行する</a></li>
+<li><a href="#example">例: 行の先頭に「・」を付ける</a></li>
+<li><a href="#what">記録されるもの</a></li>
+<li><a href="#stop">途中で止まるとき</a></li>
+<li><a href="#file">ファイルに残す</a></li>
+</ul>
+</nav>
+<!-- generated:end -->
+
+<h2 id="record">記録して実行する</h2>
+<ol>
+<li>「ツール ▸ キーマクロ ▸ 記録開始」（<kbd>Shift+Ctrl+M</kbd>）を選びます。ステータスバーに「REC」と出ます。</li>
+<li>いつもどおりに操作します。</li>
+<li>もう一度 <kbd>Shift+Ctrl+M</kbd> を押して、記録を終えます。</li>
+<li>「ツール ▸ キーマクロ ▸ 実行」（<kbd>Shift+Ctrl+L</kbd>）で、同じ操作を行います。</li>
+</ol>
+<p>1 回の実行は、1 回の「元に戻す」（<kbd>Ctrl+Z</kbd>）でまとめて戻せます。</p>
+
+<h2 id="example">例: 行の先頭に「・」を付ける</h2>
+<ol>
+<li>付けたい行にカーソルを置き、<kbd>Shift+Ctrl+M</kbd> で記録を始めます。</li>
+<li><kbd>Home</kbd> を押し、「・」を打ち、<kbd>↓</kbd> を押します。</li>
+<li><kbd>Shift+Ctrl+M</kbd> で記録を終えます。</li>
+<li><kbd>Shift+Ctrl+L</kbd> を押すたびに、次の行に「・」が付きます。</li>
+</ol>
+
+<h2 id="what">記録されるもの</h2>
+<div class="table">
+<table>
+<thead><tr><th>記録される</th><th>記録されない</th></tr></thead>
+<tbody>
+<tr><td>文字の入力、カーソルの移動、選択</td><td>マウスでのクリックとドラッグ</td></tr>
+<tr><td>コピー、貼り付け、変換、行の操作</td><td>ファイルを開く・保存する</td></tr>
+<tr><td>検索、置換、指定行への移動</td><td>設定、ウィンドウとタブの操作</td></tr>
+<tr><td>Grep、外部コマンドの実行</td><td>画面を開いたり閉じたりする操作</td></tr>
+</tbody>
+</table>
+</div>
+<p>記録するのは、記録を始めたウィンドウでの操作だけです。</p>
+
+<h2 id="stop">途中で止まるとき</h2>
+<ul>
+<li>実行している間に <kbd>Esc</kbd> を押すと止まります。</li>
+<li>検索で見つからなかったときなど、続けられないときは、そこで止まり、何番目の操作で止まったかをステータスバーに出します。</li>
+</ul>
+
+<h2 id="file">ファイルに残す</h2>
+<p>記録は、烈風エディタを終えるまで覚えています。あとで使うものは、「ツール ▸ キーマクロ ▸ 保存...」（<kbd>Ctrl+M</kbd>）でファイルに残します。使うときは、「読み込み...」（<kbd>Ctrl+L</kbd>）で読んでから、「実行」を選びます。</p>
+<p>記録を終えるたびに、<a href="settings-macro.html">マクロフォルダー</a>の <code>recorded.rkm</code> にも自動で残ります。次に記録すると、新しい中身に変わります。</p>
+
+<h3 id="file-format">ファイルの中身</h3>
+<p>1 行に 1 つの操作を書いた、文字だけのファイルです。烈風エディタで開いて直せます。</p>
+<pre># 行の先頭に「・」を付ける
+Go.CursorLineStart
+Edit.Text "・"
+Go.CursorDown</pre>
+<p>機能の名前は、<a href="commands.html">コマンド一覧</a>の「識別名」です。文字の入力は <code>Edit.Text</code> と書き、文字を <code>"</code> で囲みます。<code>#</code> で始まる行は読み飛ばします。</p>
+</main>
+</body>
+</html>

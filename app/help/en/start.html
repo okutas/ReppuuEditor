@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Getting started - Reppuu Editor Help</title>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="top">
+<nav>
+<span class="product">Reppuu Editor Help</span>
+<a href="index.html">Contents</a>
+<a href="search.html">Search</a>
+<a href="commands.html">Command List</a>
+</nav>
+</header>
+<main>
+<h1>Getting started</h1>
+<p>This page explains how to open a file, edit it, and save it, and how to open the settings and this help.</p>
+<!-- generated:begin -->
+<nav class="toc">
+<p>On this page</p>
+<ul>
+<li><a href="#screen">The parts of the window</a></li>
+<li><a href="#open">Open a file</a></li>
+<li><a href="#write">Write and edit</a></li>
+<li><a href="#save">Save</a></li>
+<li><a href="#settings">Change the settings</a></li>
+<li><a href="#help">Open the help</a></li>
+</ul>
+</nav>
+<!-- generated:end -->
+
+<h2 id="screen">The parts of the window</h2>
+<p>From top to bottom, the window contains the following.</p>
+<div class="table">
+<table>
+<thead><tr><th>Name</th><th>What it shows and does</th></tr></thead>
+<tbody>
+<tr><td>Menu bar</td><td>The starting point for every command. The key for the same command is shown to the right of each item.</td></tr>
+<tr><td>Toolbar</td><td>Buttons for common commands. Point to a button to see its name and key. Click ▼ next to the Open button to choose a recently used file.</td></tr>
+<tr><td>Tab bar</td><td>Switches between open files with tabs. It is hidden at first. Show it with <b>View ▸ Tab bar</b>.</td></tr>
+<tr><td>Ruler and line numbers</td><td>The scale above the text and the numbers to its left. They help you count columns and lines.</td></tr>
+<tr><td>Text area</td><td>This is where you write.</td></tr>
+<tr><td>Status bar</td><td>The left side shows messages, such as the result of a command. The right side shows the line and column of the cursor, the encoding, the line ending, and whether you are in insert mode (INS) or overwrite mode (OVR).</td></tr>
+</tbody>
+</table>
+</div>
+<p>You can show or hide the toolbar, the tab bar, and the status bar from the <b>View</b> menu.</p>
+
+<h2 id="open">Open a file</h2>
+<p>You can open a file in any of these ways.</p>
+<ul>
+<li>Choose <b>File ▸ Open...</b> (<kbd>Ctrl+O</kbd>) and select the file. You can select more than one.</li>
+<li>Drag a file from File Explorer to a Reppuu Editor window.</li>
+<li>Choose the file from <b>File ▸ Recent files</b>.</li>
+</ul>
+<p>If the current window has a new document with nothing written in it, the file opens in that window. Otherwise it opens in a new window, and the current document stays as it is. When the tab bar is shown, it opens in a new tab.</p>
+<p>The encoding is detected automatically. If the text is garbled, choose the right encoding from <b>File ▸ Reopen</b>. For details, see <a href="encoding.html">Encodings and line endings</a>.</p>
+
+<h2 id="write">Write and edit</h2>
+<div class="table">
+<table>
+<thead><tr><th>To do this</th><th>Do this</th><th>Details</th></tr></thead>
+<tbody>
+<tr><td>Undo a mistake</td><td>Edit ▸ Undo (<kbd>Ctrl+Z</kbd>)</td><td><a href="edit.html">Editing</a></td></tr>
+<tr><td>Redo what you undid</td><td>Edit ▸ Redo (<kbd>Ctrl+Y</kbd>)</td><td><a href="edit.html">Editing</a></td></tr>
+<tr><td>Find text</td><td>Search ▸ Find... (<kbd>Ctrl+F</kbd>). Press <kbd>F3</kbd> for the next match and <kbd>Shift+F3</kbd> for the previous one</td><td><a href="search-replace.html">Find and replace</a></td></tr>
+<tr><td>Replace text</td><td>Search ▸ Replace... (<kbd>Ctrl+R</kbd>)</td><td><a href="search-replace.html">Find and replace</a></td></tr>
+<tr><td>Search the files in a folder</td><td>Search ▸ Grep... (<kbd>Ctrl+G</kbd>)</td><td><a href="grep.html">Grep and Grep replace</a></td></tr>
+<tr><td>Select a rectangular area</td><td>Hold down <kbd>Alt</kbd> and drag</td><td><a href="select.html">Moving and selecting</a></td></tr>
+<tr><td>View a CSV file as a table</td><td>View ▸ Table view (<kbd>Shift+F5</kbd>)</td><td><a href="table.html">CSV and TSV tables</a></td></tr>
+</tbody>
+</table>
+</div>
+
+<h2 id="save">Save</h2>
+<ul>
+<li><b>File ▸ Save</b> (<kbd>Ctrl+S</kbd>) saves to the current file. For a new document, you are asked for a name.</li>
+<li><b>File ▸ Save as...</b> (<kbd>Shift+Ctrl+S</kbd>) saves under a different name. You can also change the encoding and the line ending here.</li>
+<li><b>File ▸ Save all</b> saves all the open documents at once.</li>
+</ul>
+<p>If there are unsaved changes, you are asked whether to save them before the document closes.</p>
+
+<h2 id="settings">Change the settings</h2>
+<p>There are two settings dialogs.</p>
+<div class="table">
+<table>
+<thead><tr><th>Dialog</th><th>What it covers</th><th>How to open it</th></tr></thead>
+<tbody>
+<tr><td>Common settings</td><td>Settings shared by all files: what is shown on the screen, the font, how files are saved, key bindings, and so on</td><td>Tools ▸ Common settings... (<kbd>Ctrl+6</kbd>)</td></tr>
+<tr><td>File type settings</td><td>Settings for each type of file: tab width, wrapping, syntax coloring, and so on. The type is determined by the file extension</td><td>Tools ▸ File type settings... (<kbd>Ctrl+5</kbd>)</td></tr>
+</tbody>
+</table>
+</div>
+<p>If you do not know which page an item is on, type a word in <b>Search settings</b> at the top left of the dialog. Click <b>OK</b> to apply your changes, or <b>Cancel</b> to leave everything as it was.</p>
+
+<h2 id="help">Open the help</h2>
+<div class="table">
+<table>
+<thead><tr><th>To see this</th><th>Do this</th></tr></thead>
+<tbody>
+<tr><td>The table of contents</td><td>Help ▸ Help contents (<kbd>Alt+F1</kbd>)</td></tr>
+<tr><td>Topics that contain a word</td><td>Help ▸ Search help (<kbd>Shift+Alt+F1</kbd>)</td></tr>
+<tr><td>All commands and keys</td><td>Help ▸ Command list</td></tr>
+<tr><td>Help for the dialog you are using</td><td>Press <kbd>F1</kbd> in the dialog. In Common settings and File type settings, you can also click the Help button</td></tr>
+</tbody>
+</table>
+</div>
+<p class="note">Another program, such as a screen recorder, may already be using <kbd>Alt+F1</kbd>. If the help does not open, open it from the menu, or assign a different key in <a href="settings-keys.html">Key bindings</a>.</p>
+</main>
+</body>
+</html>

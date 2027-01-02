@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>File type settings: Window - Reppuu Editor Help</title>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="top">
+<nav>
+<span class="product">Reppuu Editor Help</span>
+<a href="index.html">Contents</a>
+<a href="search.html">Search</a>
+<a href="commands.html">Command List</a>
+</nav>
+</header>
+<main>
+<h1>File type settings: Window</h1>
+<p>The encoding of new documents, how Japanese input starts, line numbers, the font, and the spacing of characters and lines. To open this page, choose <b>Tools ▸ File type settings...</b> (<kbd>Ctrl+5</kbd>) and select <b>Window</b>.</p>
+<!-- generated:begin -->
+<nav class="toc">
+<p>On this page</p>
+<ul>
+<li><a href="#encoding">Default encoding</a></li>
+<li><a href="#ime">IME at startup</a></li>
+<li><a href="#line-number">Line numbers</a></li>
+<li><a href="#separator">Line number separator</a></li>
+<li><a href="#display">Display</a></li>
+<li><a href="#window">Window</a></li>
+<li><a href="#tips">Tips</a></li>
+</ul>
+</nav>
+<h2 id="encoding">Default encoding</h2>
+<div class="table">
+<table class="settings">
+<thead><tr><th>Item</th><th>Description</th><th>Default</th><th>Settings file key</th></tr></thead>
+<tbody>
+<tr><td>Line ending</td><td>The line ending inserted when you press <kbd>Enter</kbd> in a new document.</td><td>CRLF</td><td><code>new_eol</code></td></tr>
+<tr><td>Add BOM</td><td>Adds a BOM to new documents. This works only with encodings that can have a BOM.</td><td>Off</td><td><code>new_bom</code></td></tr>
+<tr><td>Encoding</td><td>The encoding of new documents.</td><td>UTF-8</td><td><code>new_encoding</code></td></tr>
+<tr><td>Code page</td><td>The number to use when <b>Code page</b> is selected as the encoding.</td><td>1252 (1 to 65535)</td><td><code>new_code_page</code></td></tr>
+<tr><td>Prefer CESU-8 when detecting</td><td>Opens files that can be read as both UTF-8 and CESU-8 as CESU-8.</td><td>Off</td><td><code>prefer_cesu8</code></td></tr>
+</tbody>
+</table>
+</div>
+<h2 id="ime">IME at startup</h2>
+<div class="table">
+<table class="settings">
+<thead><tr><th>Item</th><th>Description</th><th>Default</th><th>Settings file key</th></tr></thead>
+<tbody>
+<tr><td>IME on/off</td><td>Whether to turn Japanese input (IME) on or off when you open a document of this type. <b>Leave as is</b> does not change it.</td><td>Leave as is</td><td><code>ime_switch</code></td></tr>
+<tr><td>Input mode</td><td>The kind of input when <b>Always on</b> is selected.</td><td>Default</td><td><code>ime_state</code></td></tr>
+</tbody>
+</table>
+</div>
+<h2 id="line-number">Line numbers</h2>
+<div class="table">
+<table class="settings">
+<thead><tr><th>Item</th><th>Description</th><th>Default</th><th>Settings file key</th></tr></thead>
+<tbody>
+<tr><td>Numbering</td><td><b>Each logical line</b> gives one number to each line. <b>Each display row</b> also gives numbers to the lines made by wrapping on the screen.</td><td>Each logical line</td><td><code>line_number_unit</code></td></tr>
+<tr><td>Minimum digits</td><td>The number of digits in the line number area when it is narrowest. It becomes wider automatically when there are many lines.</td><td>3 (2 to 10)</td><td><code>line_number_digits</code></td></tr>
+</tbody>
+</table>
+</div>
+<h2 id="separator">Line number separator</h2>
+<div class="table">
+<table class="settings">
+<thead><tr><th>Item</th><th>Description</th><th>Default</th><th>Settings file key</th></tr></thead>
+<tbody>
+<tr><td>Line number delimiter</td><td>What to show between the line numbers and the text.</td><td>Vertical line</td><td><code>line_number_separator</code></td></tr>
+<tr><td>Character</td><td>The half-width character to use when <b>Custom character</b> is selected.</td><td>:</td><td><code>line_number_separator_char</code></td></tr>
+</tbody>
+</table>
+</div>
+<h2 id="display">Display</h2>
+<div class="table">
+<table class="settings">
+<thead><tr><th>Item</th><th>Description</th><th>Default</th><th>Settings file key</th></tr></thead>
+<tbody>
+<tr><td>Use a type-specific font</td><td>Uses a different font from Common settings for this type only.</td><td>Off</td><td><code>use_type_font</code></td></tr>
+<tr><td>Character spacing</td><td>The gap between characters.</td><td>0 (0 to 64)</td><td><code>char_spacing</code></td></tr>
+<tr><td>Line spacing</td><td>The gap between lines.</td><td>0 (0 to 128)</td><td><code>line_spacing</code></td></tr>
+<tr><td>Tab mark</td><td>The shape of the mark shown for a tab.</td><td>Text</td><td><code>tab_mark</code></td></tr>
+<tr><td>Tab mark text</td><td>The text shown for a tab when <b>Text</b> is selected. It can be up to 8 half-width characters. If it is empty, nothing is shown.</td><td>^</td><td><code>tab_mark_text</code></td></tr>
+<tr><td>Vertical line columns</td><td>The columns at which to draw vertical lines. Separate them with commas, as in <code>40,80</code>.</td><td>(empty)</td><td><code>vertical_lines</code></td></tr>
+</tbody>
+</table>
+</div>
+<h2 id="window">Window</h2>
+<div class="table">
+<table class="settings">
+<thead><tr><th>Item</th><th>Description</th><th>Default</th><th>Settings file key</th></tr></thead>
+<tbody>
+<tr><td>Use document icon</td><td>Uses the icon of the file type as the icon of the window.</td><td>Off</td><td><code>doc_icon</code></td></tr>
+</tbody>
+</table>
+</div>
+<!-- generated:end -->
+
+<h2 id="tips">Tips</h2>
+<h3 id="tips-font">Font for a file type</h3>
+<p>Turn on <b>Use a type-specific font</b> and choose the font with <b>Choose font...</b>. Until you choose one, the font in Common settings is used.</p>
+<h3 id="tips-lines">Vertical lines</h3>
+<p><code>5(6,21), 80</code> draws lines on the right of every 5th column from column 6 to column 21 (6, 11, 16, and 21) and of column 80. You can draw up to 16 lines. To show them, select the check box of <b>Vertical lines</b> in the list on the <a href="type-color.html#colors">Colors</a> page.</p>
+<h3 id="tips-line-number">Show or hide line numbers</h3>
+<p>Whether to show line numbers, the ruler, and marks for tabs and line breaks is also set with the check boxes in the list on the <a href="type-color.html#colors">Colors</a> page.</p>
+</main>
+</body>
+</html>

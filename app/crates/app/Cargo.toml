@@ -1,0 +1,34 @@
+# 実行ファイル reppuu.exe。winit のイベントループとウィンドウ
+[package]
+name = "reppuu"
+version.workspace = true
+edition.workspace = true
+publish.workspace = true
+
+[[bin]]
+name = "reppuu"
+path = "src/main.rs"
+
+[dependencies]
+reppuu-core = { path = "../core" }
+reppuu-view = { path = "../view" }
+reppuu-platform = { path = "../platform" }
+# 検索・置換の照合と、パネル用コンポーネント
+reppuu-search = { path = "../search" }
+reppuu-ui = { path = "../ui" }
+# 設定・履歴
+reppuu-config = { path = "../config" }
+# タイプ(ファイルの種類)の定義
+reppuu-syntax = { path = "../syntax" }
+# CSV・TSV の読み方、判定、レコードの区切りの表
+reppuu-csv = { path = "../csv" }
+# 具象実装を選択・生成する箇所(app.rs の create_gfx)でのみ使用
+reppuu-platform-win = { path = "../platform-win" }
+winit = { workspace = true, features = ["rwh_06"] }
+raw-window-handle.workspace = true
+
+[dev-dependencies]
+reppuu-platform = { path = "../platform", features = ["testkit"] }
+
+[lints]
+workspace = true

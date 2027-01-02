@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ファイルの比較と差分 - 烈風エディタ ヘルプ</title>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="top">
+<nav>
+<span class="product">烈風エディタ ヘルプ</span>
+<a href="index.html">目次</a>
+<a href="search.html">キーワード検索</a>
+<a href="commands.html">コマンド一覧</a>
+</nav>
+</header>
+<main>
+<h1>ファイルの比較と差分</h1>
+<p>2 つのファイルの違いを調べる方法は 2 つあります。最初に違う場所だけを知りたいときは「ファイルを比較」、違う行のすべてに印を付けたいときは「差分を表示」を使います。</p>
+<!-- generated:begin -->
+<nav class="toc">
+<p>このページの内容</p>
+<ul>
+<li><a href="#compare">ファイルを比較</a></li>
+<li><a href="#diff">差分を表示</a></li>
+<li><a href="#options">細かい違いを見ないようにする</a></li>
+</ul>
+</nav>
+<!-- generated:end -->
+
+<h2 id="compare">ファイルを比較</h2>
+<ol>
+<li>比べたい 2 つのファイルを開きます。</li>
+<li>それぞれのウィンドウで、比べ始めたい場所にカーソルを置きます。全体を比べるときは、<kbd>Ctrl+Home</kbd> で先頭に置きます。</li>
+<li>「ツール ▸ ファイルを比較...」（<kbd>Ctrl+Enter</kbd>）を選び、相手のファイルを選んで「OK」を押します。</li>
+</ol>
+<p>違う場所が見つかると、両方のカーソルがそこへ移ります。続けて次の違いを探すときは、両方のカーソルを違いの後ろに置いて、もう一度比べます。「左右に表示」にチェックを付けておくと、2 つのウィンドウを並べます。</p>
+
+<h2 id="diff">差分を表示</h2>
+<ol>
+<li>片方のファイルを開きます。</li>
+<li>「ツール ▸ 差分を表示...」を選びます。</li>
+<li>相手を選びます。開いているファイルなら「他の編集中のファイル」、開いていないファイルなら「外部ファイルを指定」です。</li>
+<li>今のファイルが新しい方なら「新ファイル」、古い方なら「旧ファイル」を選んで、「OK」を押します。</li>
+</ol>
+<p>今のファイルの違う行に、印と色が付きます。</p>
+<div class="table">
+<table>
+<thead><tr><th>印</th><th>「新ファイル」のときの意味</th><th>「旧ファイル」のときの意味</th></tr></thead>
+<tbody>
+<tr><td>＋</td><td>今のファイルで増えた行</td><td>—</td></tr>
+<tr><td>－</td><td>—</td><td>相手のファイルで無くなった行</td></tr>
+<tr><td>！</td><td>中身の変わった行</td><td>中身の変わった行</td></tr>
+<tr><td>↑・↓</td><td>ここにあった行が無くなった場所</td><td>相手のファイルで行が増えた場所</td></tr>
+</tbody>
+</table>
+</div>
+<ul>
+<li>「移動 ▸ 次の差分へ」「前の差分へ」で、違う場所を順に見て回れます。</li>
+<li>「ツール ▸ 差分の表示を消す」で、印を消します。</li>
+<li>書き換えても、自動では比べ直しません。もう一度「差分を表示...」を選んでください。</li>
+<li>「外部ファイルを指定」で今のファイルそのものを選ぶと、最後に保存した内容からの違いが分かります。</li>
+</ul>
+
+<h2 id="options">細かい違いを見ないようにする</h2>
+<p>「差分を表示」の画面で選べます。</p>
+<div class="table">
+<table>
+<thead><tr><th>チェック</th><th>働き</th></tr></thead>
+<tbody>
+<tr><td>大文字小文字の同一視</td><td>「ABC」と「abc」を同じとみなします</td></tr>
+<tr><td>空白無視</td><td>空白の有無を見ません</td></tr>
+<tr><td>空白変更無視</td><td>空白の数の違いと、行の終わりの空白を見ません</td></tr>
+<tr><td>空白行無視</td><td>空の行が増えた・減っただけの所には、印を付けません</td></tr>
+<tr><td>タブ空白変換</td><td>タブと、同じ幅の空白を同じとみなします</td></tr>
+</tbody>
+</table>
+</div>
+<p>どちらの比べ方でも、改行コードの違い（CRLF と LF など）は見ません。</p>
+</main>
+</body>
+</html>

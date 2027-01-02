@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>はじめに - 烈風エディタ ヘルプ</title>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="top">
+<nav>
+<span class="product">烈風エディタ ヘルプ</span>
+<a href="index.html">目次</a>
+<a href="search.html">キーワード検索</a>
+<a href="commands.html">コマンド一覧</a>
+</nav>
+</header>
+<main>
+<h1>はじめに</h1>
+<p>ファイルを開き、書いて、保存するまでと、設定・ヘルプの開き方を説明します。</p>
+<nav class="toc">
+<p>このページの内容</p>
+<ul>
+<li><a href="#screen">画面の見方</a></li>
+<li><a href="#open">ファイルを開く</a></li>
+<li><a href="#write">書く・直す</a></li>
+<li><a href="#save">保存する</a></li>
+<li><a href="#settings">設定を変える</a></li>
+<li><a href="#help">ヘルプを開く</a></li>
+</ul>
+</nav>
+
+<h2 id="screen">画面の見方</h2>
+<p>ウィンドウの上から順に、次のものが並びます。</p>
+<div class="table">
+<table>
+<thead><tr><th>名前</th><th>見えるもの・できること</th></tr></thead>
+<tbody>
+<tr><td>メニューバー</td><td>すべての操作の入り口です。項目の右に、同じ操作のキーが出ます。</td></tr>
+<tr><td>ツールバー</td><td>よく使う操作のボタンです。マウスを乗せると、名前とキーが出ます。「開く」の横の ▼ から、最近使ったファイルを選べます。</td></tr>
+<tr><td>タブバー</td><td>開いているファイルをタブで切り替えます。はじめは出ていません。「表示 ▸ タブバー」で出します。</td></tr>
+<tr><td>ルーラーと行番号</td><td>本文の上と左にある目盛りと番号です。桁と行を数えるときの目安になります。</td></tr>
+<tr><td>本文</td><td>文章を書く所です。</td></tr>
+<tr><td>ステータスバー</td><td>左に操作の結果などの知らせ、右にカーソルの行と桁、文字コード、改行コード、「挿入」か「上書き」かが出ます。</td></tr>
+</tbody>
+</table>
+</div>
+<p>ツールバー・タブバー・ステータスバーは、「表示」メニューで出したり隠したりできます。</p>
+
+<h2 id="open">ファイルを開く</h2>
+<p>次のどれでも開けます。</p>
+<ul>
+<li>「ファイル ▸ 開く...」（<kbd>Ctrl+O</kbd>）で選ぶ。複数のファイルをまとめて選べます。</li>
+<li>エクスプローラーから、烈風エディタのウィンドウへファイルをドラッグする。</li>
+<li>「ファイル ▸ 最近使ったファイル」から選ぶ。</li>
+</ul>
+<p>何も書いていない新しい文書のウィンドウでは、そのウィンドウに開きます。ほかのときは新しいウィンドウに開き、今の文書はそのまま残ります。タブバーを出しているときは、新しいタブになります。</p>
+<p>文字コードは自動で判別します。文字化けしたときは、「ファイル ▸ 開き直す」で文字コードを選んでください。くわしくは<a href="encoding.html">文字コードと改行</a>にあります。</p>
+
+<h2 id="write">書く・直す</h2>
+<div class="table">
+<table>
+<thead><tr><th>したいこと</th><th>操作</th><th>くわしい説明</th></tr></thead>
+<tbody>
+<tr><td>間違えた操作を取り消す</td><td>編集 ▸ 元に戻す（<kbd>Ctrl+Z</kbd>）</td><td><a href="edit.html">編集</a></td></tr>
+<tr><td>取り消したものを、もう一度行う</td><td>編集 ▸ やり直し（<kbd>Ctrl+Y</kbd>）</td><td><a href="edit.html">編集</a></td></tr>
+<tr><td>文字を探す</td><td>検索 ▸ 検索...（<kbd>Ctrl+F</kbd>）。次は <kbd>F3</kbd>、前は <kbd>Shift+F3</kbd></td><td><a href="search-replace.html">検索と置換</a></td></tr>
+<tr><td>文字を置き換える</td><td>検索 ▸ 置換...（<kbd>Ctrl+R</kbd>）</td><td><a href="search-replace.html">検索と置換</a></td></tr>
+<tr><td>フォルダーの中のファイルから探す</td><td>検索 ▸ Grep...（<kbd>Ctrl+G</kbd>）</td><td><a href="grep.html">Grep と Grep 置換</a></td></tr>
+<tr><td>四角い範囲を選ぶ</td><td><kbd>Alt</kbd> を押しながらドラッグ</td><td><a href="select.html">移動と選択</a></td></tr>
+<tr><td>CSV を表で見る</td><td>表示 ▸ 表として表示（<kbd>Shift+F5</kbd>）</td><td><a href="table.html">CSV・TSV の表</a></td></tr>
+</tbody>
+</table>
+</div>
+
+<h2 id="save">保存する</h2>
+<ul>
+<li>「ファイル ▸ 上書き保存」（<kbd>Ctrl+S</kbd>）で、今のファイルに保存します。新しい文書では、名前を付ける画面が出ます。</li>
+<li>「ファイル ▸ 名前を付けて保存...」（<kbd>Shift+Ctrl+S</kbd>）で、別の名前で保存します。文字コードと改行コードも、ここで変えられます。</li>
+<li>「ファイル ▸ すべて保存」で、開いている文書をまとめて保存します。</li>
+</ul>
+<p>保存していない変更があるときは、閉じる前に保存するかを確認します。</p>
+
+<h2 id="settings">設定を変える</h2>
+<p>設定の画面は 2 つあります。</p>
+<div class="table">
+<table>
+<thead><tr><th>画面</th><th>決めること</th><th>開き方</th></tr></thead>
+<tbody>
+<tr><td>共通設定</td><td>すべてのファイルに共通のこと。画面に出すもの、フォント、保存のしかた、キー割り当てなど</td><td>ツール ▸ 共通設定...（<kbd>Ctrl+6</kbd>）</td></tr>
+<tr><td>タイプ別設定</td><td>ファイルの種類ごとのこと。タブの幅、折り返し、色分けなど。種類は拡張子で決まります</td><td>ツール ▸ タイプ別設定...（<kbd>Ctrl+5</kbd>）</td></tr>
+</tbody>
+</table>
+</div>
+<p>どの項目がどのページにあるか分からないときは、画面の左上の「設定を検索」に語を入れてください。「OK」を押すと変更が効き、「キャンセル」を押すと何も変わりません。</p>
+
+<h2 id="help">ヘルプを開く</h2>
+<div class="table">
+<table>
+<thead><tr><th>見たいもの</th><th>操作</th></tr></thead>
+<tbody>
+<tr><td>目次</td><td>ヘルプ ▸ ヘルプの目次（<kbd>Alt+F1</kbd>）</td></tr>
+<tr><td>語で探す</td><td>ヘルプ ▸ ヘルプのキーワード検索（<kbd>Shift+Alt+F1</kbd>）</td></tr>
+<tr><td>すべての機能とキー</td><td>ヘルプ ▸ コマンド一覧</td></tr>
+<tr><td>今出ている画面の説明</td><td>設定などの画面で <kbd>F1</kbd>。共通設定とタイプ別設定では「ヘルプ」ボタンでも開けます</td></tr>
+</tbody>
+</table>
+</div>
+<p class="note"><kbd>Alt+F1</kbd> は、画面を録画するソフトなどが先に使っていることがあります。ヘルプが開かないときは、メニューから開くか、<a href="settings-keys.html">キー割り当て</a>で別のキーに変えてください。</p>
+</main>
+</body>
+</html>

@@ -1,0 +1,7 @@
+/app/target/
+
+# テスト
+/app/test/
+
+# MSIX の定義と台本
+/msix/

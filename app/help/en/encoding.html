@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Encodings and line endings - Reppuu Editor Help</title>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="top">
+<nav>
+<span class="product">Reppuu Editor Help</span>
+<a href="index.html">Contents</a>
+<a href="search.html">Search</a>
+<a href="commands.html">Command List</a>
+</nav>
+</header>
+<main>
+<h1>Encodings and line endings</h1>
+<p>An encoding is the set of rules for writing characters to a file. If a file is opened with the wrong rules, its text is garbled. This page explains how to check and change the encoding and the line endings.</p>
+<!-- generated:begin -->
+<nav class="toc">
+<p>On this page</p>
+<ul>
+<li><a href="#see">See the current encoding</a></li>
+<li><a href="#garbled">Fix garbled text</a></li>
+<li><a href="#auto">Automatic detection</a></li>
+<li><a href="#change">Save in a different encoding</a></li>
+<li><a href="#list">Available encodings</a></li>
+<li><a href="#eol">Line endings</a></li>
+<li><a href="#convert">Convert only the selected text</a></li>
+<li><a href="#gaiji">User-defined characters and special kanji</a></li>
+</ul>
+</nav>
+<!-- generated:end -->
+
+<h2 id="see">See the current encoding</h2>
+<p>The right side of the status bar shows the encoding, such as "UTF-8" or "SJIS", and the line ending, such as "CRLF". If "BOM" is shown after the encoding, the file begins with a mark called a BOM (byte order mark).</p>
+
+<h2 id="garbled">Fix garbled text</h2>
+<ol>
+<li>Open <b>File ▸ Reopen</b>.</li>
+<li>Choose the encoding that seems right. For an old Japanese file, try SJIS (<kbd>Ctrl+Alt+F12</kbd>). For a newer file or a web page, try UTF-8 (<kbd>Ctrl+Alt+F8</kbd>).</li>
+<li>Try other encodings until you can read the text.</li>
+</ol>
+<p class="note">Do not edit and save the file while the text is garbled. Reopen it with the right encoding first.</p>
+
+<h2 id="auto">Automatic detection</h2>
+<p>When you open a file, its encoding is determined from its contents. A file that contains only English letters, digits, and symbols is the same in most encodings, so it is treated as UTF-8. With short files, the result is sometimes wrong.</p>
+<p>If the detected encoding differs from the one used the last time you opened the file, you are asked which one to use. You can also choose the encoding in advance with <b>Encoding</b> in the Open dialog.</p>
+
+<h2 id="change">Save in a different encoding</h2>
+<div class="table">
+<table>
+<thead><tr><th>To do this</th><th>Do this</th></tr></thead>
+<tbody>
+<tr><td>Change the encoding of the same file</td><td>Choose <b>File ▸ Set encoding...</b>, or double-click the encoding on the status bar, select an encoding, and then save</td></tr>
+<tr><td>Save as a different file</td><td>Choose <b>File ▸ Save as...</b> (<kbd>Shift+Ctrl+S</kbd>) and select the encoding under <b>Encoding</b></td></tr>
+</tbody>
+</table>
+</div>
+<p>If the text contains characters that cannot be written in the selected encoding, you are shown where the first one is and asked to confirm before saving. If you choose <b>Yes</b>, those characters become "?". If you choose <b>Cancel</b>, the file is not saved and the cursor moves to that place.</p>
+
+<h2 id="list">Available encodings</h2>
+<div class="table">
+<table>
+<thead><tr><th>Name</th><th>Description</th><th>BOM</th></tr></thead>
+<tbody>
+<tr><td>UTF-8</td><td>The most widely used encoding today. It can hold characters from all over the world</td><td>Optional</td></tr>
+<tr><td>SJIS</td><td>Long used by Japanese versions of Windows. Also called Shift_JIS</td><td>—</td></tr>
+<tr><td>EUC-JP</td><td>A Japanese encoding that was used on UNIX</td><td>—</td></tr>
+<tr><td>JIS</td><td>A Japanese encoding that was used for email</td><td>—</td></tr>
+<tr><td>UTF-16, UTF-16BE</td><td>Used by some Windows files</td><td>Optional</td></tr>
+<tr><td>Latin1</td><td>For English and Western European languages. It is never selected automatically</td><td>—</td></tr>
+<tr><td>CESU-8, UTF-7</td><td>Special encodings used by some programs</td><td>Optional</td></tr>
+<tr><td>Code page...</td><td>Encodings for other languages, chosen from the list in Windows</td><td>—</td></tr>
+</tbody>
+</table>
+</div>
+<p>The encoding for new documents is set on the <a href="type-window.html#encoding">Window page of File type settings</a>.</p>
+
+<h2 id="eol">Line endings</h2>
+<p>There are three kinds of marks for the end of a line: CRLF (Windows), LF (UNIX and Mac), and CR (old Mac). In the text, CRLF is shown as "↵", LF as "↓", and CR as "←".</p>
+<div class="table">
+<table>
+<thead><tr><th>To do this</th><th>Do this</th></tr></thead>
+<tbody>
+<tr><td>Change the line endings of the whole file</td><td>Choose <b>File ▸ Save as...</b>, select one under <b>End of line</b>, and save</td></tr>
+<tr><td>Change only the line ending inserted by <kbd>Enter</kbd> from now on</td><td>Choose it from <b>Edit ▸ Input line ending</b>, or right-click the line ending on the status bar</td></tr>
+</tbody>
+</table>
+</div>
+<p>If a file contains different kinds of line endings, the status bar shows something like "CRLF(mixed)". When you save, you are asked whether to convert them all to one kind. If you choose <b>No</b>, the file is saved with its line endings still mixed.</p>
+
+<h2 id="convert">Convert only the selected text</h2>
+<p>If only part of a file is garbled, select that part and use <b>Edit ▸ Convert ▸ Code conversion</b>. Try <b>Auto-detect to SJIS</b> (<kbd>Alt+F12</kbd>) first. <b>Decode Base64 and save...</b> and <b>Uudecode and save...</b>, which extract the contents of email attachments, are also in this menu.</p>
+
+<h2 id="gaiji">User-defined characters and special kanji</h2>
+<p>User-defined characters in an SJIS file are shown with the shapes registered on your computer. Saving the file as it is does not change their values. If you change the encoding to EUC-JP or JIS, they are lost, so you are asked to confirm before saving.</p>
+</main>
+</body>
+</html>

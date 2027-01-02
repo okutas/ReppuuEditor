@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>共通設定: ファイル - 烈風エディタ ヘルプ</title>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="top">
+<nav>
+<span class="product">烈風エディタ ヘルプ</span>
+<a href="index.html">目次</a>
+<a href="search.html">キーワード検索</a>
+<a href="commands.html">コマンド一覧</a>
+</nav>
+</header>
+<main>
+<h1>共通設定: ファイル</h1>
+<p>ファイルを開くとき・保存するとき、ほかのソフトが同じファイルを変えたときの動きを決めます。「ツール ▸ 共通設定...」（<kbd>Ctrl+6</kbd>）の「ファイル」で開きます。</p>
+<!-- generated:begin -->
+<nav class="toc">
+<p>このページの内容</p>
+<ul>
+<li><a href="#file-lock">排他制御</a></li>
+<li><a href="#saving">保存</a></li>
+<li><a href="#save-all-types">「名前を付けて保存」の一覧(種類が[ユーザー指定]のとき)</a></li>
+<li><a href="#file-open">ファイルを開くとき</a></li>
+<li><a href="#lock">排他制御</a></li>
+</ul>
+</nav>
+<h2 id="file-lock">排他制御</h2>
+<div class="table">
+<table class="settings">
+<thead><tr><th>項目</th><th>説明</th><th>はじめの値</th><th>設定ファイルのキー</th></tr></thead>
+<tbody>
+<tr><td>排他制御</td><td>開いている間、ほかのソフトにそのファイルを触らせないようにします。くわしくは下の「排他制御」にあります。</td><td>上書きを禁止する</td><td><code>file.share_mode</code></td></tr>
+<tr><td>更新を監視する</td><td>開いているファイルをほかのソフトが変えたとき、知らせます。</td><td>入</td><td><code>file.watch_updates</code></td></tr>
+<tr><td>自動読み込みの遅延</td><td>ほかのソフトが変えたことに気づいてから、知らせるまでの秒数です。何度も続けて書かれるファイルでは、長くすると落ち着きます。</td><td>1（0〜60）</td><td><code>file.autoload_delay</code></td></tr>
+<tr><td>上書き禁止を検出したら編集も禁止にする</td><td>上書きできないファイル（読み取り専用など）を、編集もできないようにします。切のときは、編集はでき、保存のときに別の名前を付けます。</td><td>切</td><td><code>file.uneditable_if_unwritable</code></td></tr>
+</tbody>
+</table>
+</div>
+<h2 id="saving">保存</h2>
+<div class="table">
+<table class="settings">
+<thead><tr><th>項目</th><th>説明</th><th>はじめの値</th><th>設定ファイルのキー</th></tr></thead>
+<tbody>
+<tr><td>変更がなくても上書き保存する</td><td>変更が無くても、「上書き保存」でファイルを書き直します。切のときは、変更が無ければ何もしません。</td><td>入</td><td><code>file.save_unmodified</code></td></tr>
+<tr><td>自動保存する</td><td>変更のある文書を、決めた間隔で上書き保存します。</td><td>切</td><td><code>file.autosave</code></td></tr>
+<tr><td>保存の間隔</td><td>自動保存の間隔です。単位は分です。</td><td>5（1〜999）</td><td><code>file.autosave_minutes</code></td></tr>
+<tr><td>異常終了に備えて復元用データを書き出す</td><td>停電などで急に終わったときのために、書きかけの内容を別の場所に残します。次に起動したとき、元に戻すかを聞きます。</td><td>入</td><td><code>recovery.enabled</code></td></tr>
+</tbody>
+</table>
+</div>
+<h2 id="save-all-types">「名前を付けて保存」の一覧(種類が[ユーザー指定]のとき)</h2>
+<div class="table">
+<table class="settings">
+<thead><tr><th>項目</th><th>説明</th><th>はじめの値</th><th>設定ファイルのキー</th></tr></thead>
+<tbody>
+<tr><td>新規ファイルの保存時は、すべてのファイルを表示</td><td>新しい文書に名前を付けて保存するとき、保存の画面にすべての種類のファイルを出します。切のときは、今のタイプの拡張子のファイルだけを出します。</td><td>切</td><td><code>file.save_all_types_new</code></td></tr>
+<tr><td>保存済みファイルの保存時は、すべてのファイルを表示</td><td>すでに名前のある文書を、別の名前で保存するときの、同じ項目です。</td><td>切</td><td><code>file.save_all_types_existing</code></td></tr>
+</tbody>
+</table>
+</div>
+<h2 id="file-open">ファイルを開くとき</h2>
+<div class="table">
+<table class="settings">
+<thead><tr><th>項目</th><th>説明</th><th>はじめの値</th><th>設定ファイルのキー</th></tr></thead>
+<tbody>
+<tr><td>ファイルをドロップしたら、今のファイルを閉じて開く</td><td>ファイルをウィンドウに落としたとき、今のファイルを閉じて、同じウィンドウに開きます。いくつも落としたときは、最初の 1 つだけを開きます。</td><td>切</td><td><code>file.drop_close_open</code></td></tr>
+<tr><td>一度にドロップできる最大数</td><td>一度に開くファイルの数の上限です。「開く」の画面でいくつも選んだときも、この数までです。</td><td>8（1〜100）</td><td><code>file.drop_max</code></td></tr>
+<tr><td>カーソル位置を復元する</td><td>前に閉じたときのカーソルの位置から始めます。</td><td>入</td><td><code>file.restore_caret</code></td></tr>
+<tr><td>ブックマークを復元する</td><td>前に付けたブックマークを戻します。</td><td>入</td><td><code>file.restore_bookmarks</code></td></tr>
+<tr><td>MIME エンコードされたヘッダーをデコードする</td><td>メールのファイルを開くとき、件名などの <code>=?ISO-2022-JP?B?...?=</code> の形を、読める文字に直します。そのまま保存すると、直した文字で書かれます。</td><td>切</td><td><code>file.decode_mime_header</code></td></tr>
+<tr><td>前回と異なる文字コードのとき確認する</td><td>自動で判別した文字コードが、前に開いたときと違うとき、どちらで開くかを聞きます。</td><td>入</td><td><code>file.ask_code_change</code></td></tr>
+<tr><td>存在しないファイルを開こうとしたとき警告する</td><td>無いファイルを開こうとしたとき、知らせてから新しい文書にします。</td><td>切</td><td><code>file.warn_missing</code></td></tr>
+<tr><td>大きいファイルを開くとき警告する</td><td>決めた大きさより大きいファイルを開くとき、開いてよいかを聞きます。</td><td>切</td><td><code>file.warn_large</code></td></tr>
+<tr><td>MB</td><td>すぐ上の確認を出す大きさです。</td><td>10（1〜10240）</td><td><code>file.warn_large_mb</code></td></tr>
+</tbody>
+</table>
+</div>
+<!-- generated:end -->
+
+<h2 id="lock">排他制御</h2>
+<div class="table">
+<table>
+<thead><tr><th>選ぶもの</th><th>開いている間のほかのソフト</th></tr></thead>
+<tbody>
+<tr><td>しない</td><td>読むことも、書くこともできます</td></tr>
+<tr><td>上書きを禁止する</td><td>読めますが、書き換え・削除・名前の変更はできません</td></tr>
+<tr><td>読み書きを禁止する</td><td>読むこともできません。烈風エディタの Grep からも読めなくなります</td></tr>
+</tbody>
+</table>
+</div>
+<p>ほかのソフトが書き足していくログを見るときは、「しない」にしてください。ビューモードで開いた文書は、どれを選んでいても、ほかのソフトを止めません。</p>
+<p>ほかのソフトがファイルを変えたときの動き、自動保存、復元のくわしい説明は、<a href="files.html">ファイル</a>にあります。</p>
+</main>
+</body>
+</html>

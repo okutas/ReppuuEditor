@@ -1,0 +1,506 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>コマンド一覧 - 烈風エディタ ヘルプ</title>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="top">
+<nav>
+<span class="product">烈風エディタ ヘルプ</span>
+<a href="index.html">目次</a>
+<a href="search.html">キーワード検索</a>
+<a href="commands.html">コマンド一覧</a>
+</nav>
+</header>
+<main>
+<h1>コマンド一覧</h1>
+<p>烈風エディタのすべての機能です。キーは、はじめの割り当てです。自分で変えたあとの割り当ては、「ツール ▸ キー割り当て一覧をコピー」でコピーし、文書に貼り付けて見られます。</p>
+<p>「識別名」は、設定ファイルやキーマクロのファイルに書く名前です。画面だけで使うときは気にしなくてかまいません。キーの変え方は<a href="settings-keys.html">キー割り当て</a>にあります。</p>
+<!-- generated:begin -->
+<nav class="toc">
+<p>このページの内容</p>
+<ul>
+<li><a href="#file">ファイル</a></li>
+<li><a href="#edit">編集</a></li>
+<li><a href="#search">検索</a></li>
+<li><a href="#go">移動</a></li>
+<li><a href="#view">表示</a></li>
+<li><a href="#tools">ツール</a></li>
+<li><a href="#window">ウィンドウ</a></li>
+<li><a href="#help">ヘルプ</a></li>
+<li><a href="#menu">メニュー</a></li>
+<li><a href="#table">表形式表示</a></li>
+</ul>
+</nav>
+<h2 id="file">ファイル</h2>
+<div class="table">
+<table class="commands">
+<thead><tr><th>機能</th><th>キー</th><th>識別名</th></tr></thead>
+<tbody>
+<tr><td>新規作成</td><td><kbd>Ctrl+N</kbd></td><td><code>File.New</code></td></tr>
+<tr><td>新しいウィンドウ</td><td></td><td><code>File.NewWindow</code></td></tr>
+<tr><td>開く</td><td><kbd>Ctrl+O</kbd></td><td><code>File.Open</code></td></tr>
+<tr><td>同名のヘッダー・ソースを開く</td><td><kbd>Shift+Ctrl+H</kbd></td><td><code>File.OpenHeaderSource</code></td></tr>
+<tr><td>上書き保存</td><td><kbd>Ctrl+S</kbd></td><td><code>File.Save</code></td></tr>
+<tr><td>名前を付けて保存</td><td><kbd>Shift+Ctrl+S</kbd></td><td><code>File.SaveAs</code></td></tr>
+<tr><td>すべて保存</td><td></td><td><code>File.SaveAll</code></td></tr>
+<tr><td>保存して閉じる</td><td></td><td><code>File.SaveAndClose</code></td></tr>
+<tr><td>開き直す ▸ 今の文字コード</td><td></td><td><code>File.ReopenCurrent</code></td></tr>
+<tr><td>開き直す ▸ SJIS</td><td><kbd>Ctrl+Alt+F12</kbd></td><td><code>File.ReopenSjis</code></td></tr>
+<tr><td>開き直す ▸ JIS</td><td><kbd>Ctrl+Alt+F11</kbd></td><td><code>File.ReopenJis</code></td></tr>
+<tr><td>開き直す ▸ EUC</td><td><kbd>Ctrl+Alt+F10</kbd></td><td><code>File.ReopenEuc</code></td></tr>
+<tr><td>開き直す ▸ Latin1</td><td></td><td><code>File.ReopenLatin1</code></td></tr>
+<tr><td>開き直す ▸ UTF-16</td><td><kbd>Ctrl+Alt+F9</kbd></td><td><code>File.ReopenUtf16</code></td></tr>
+<tr><td>開き直す ▸ UTF-16BE</td><td></td><td><code>File.ReopenUtf16Be</code></td></tr>
+<tr><td>開き直す ▸ UTF-8</td><td><kbd>Ctrl+Alt+F8</kbd></td><td><code>File.ReopenUtf8</code></td></tr>
+<tr><td>開き直す ▸ CESU-8</td><td></td><td><code>File.ReopenCesu8</code></td></tr>
+<tr><td>開き直す ▸ UTF-7</td><td><kbd>Ctrl+Alt+F7</kbd></td><td><code>File.ReopenUtf7</code></td></tr>
+<tr><td>開き直す ▸ コードページ</td><td></td><td><code>File.ReopenCodePage</code></td></tr>
+<tr><td>文字コードを指定</td><td></td><td><code>File.SetEncoding</code></td></tr>
+<tr><td>ファイルのプロパティ</td><td><kbd>Alt+Enter</kbd></td><td><code>File.FileProperties</code></td></tr>
+<tr><td>既定のアプリで開く</td><td><kbd>Ctrl+B</kbd></td><td><code>File.OpenInDefaultApp</code></td></tr>
+<tr><td>ファイルの場所を開く</td><td></td><td><code>File.OpenContainingFolder</code></td></tr>
+<tr><td>ターミナルで開く ▸ コマンドプロンプト</td><td></td><td><code>File.TerminalCmd</code></td></tr>
+<tr><td>ターミナルで開く ▸ PowerShell</td><td></td><td><code>File.TerminalPowerShell</code></td></tr>
+<tr><td>ターミナルで開く ▸ コマンドプロンプト(管理者)</td><td></td><td><code>File.TerminalCmdAdmin</code></td></tr>
+<tr><td>ターミナルで開く ▸ PowerShell(管理者)</td><td></td><td><code>File.TerminalPowerShellAdmin</code></td></tr>
+<tr><td>閉じる</td><td></td><td><code>File.Close</code></td></tr>
+<tr><td>閉じて新規作成</td><td></td><td><code>File.CloseAndNew</code></td></tr>
+<tr><td>閉じて開く</td><td><kbd>Shift+Ctrl+F4</kbd></td><td><code>File.CloseAndOpen</code></td></tr>
+<tr><td>グループを閉じる</td><td></td><td><code>File.CloseGroup</code></td></tr>
+<tr><td>終了</td><td><kbd>Ctrl+Alt+F4</kbd></td><td><code>File.Exit</code></td></tr>
+<tr><td>編集の全終了</td><td></td><td><code>File.CloseAllAndQuit</code></td></tr>
+<tr><td>開く(一覧)</td><td></td><td><code>File.OpenList</code></td></tr>
+</tbody>
+</table>
+</div>
+<h2 id="edit">編集</h2>
+<div class="table">
+<table class="commands">
+<thead><tr><th>機能</th><th>キー</th><th>識別名</th></tr></thead>
+<tbody>
+<tr><td>元に戻す</td><td><kbd>Ctrl+Z</kbd></td><td><code>Edit.Undo</code></td></tr>
+<tr><td>やり直し</td><td><kbd>Ctrl+Y</kbd> <kbd>Shift+Ctrl+Z</kbd></td><td><code>Edit.Redo</code></td></tr>
+<tr><td>切り取り</td><td><kbd>Ctrl+X</kbd> <kbd>F7</kbd> <kbd>Shift+Delete</kbd> <kbd>Shift+Ctrl+X</kbd></td><td><code>Edit.Cut</code></td></tr>
+<tr><td>コピー</td><td><kbd>Ctrl+C</kbd> <kbd>F8</kbd> <kbd>Ctrl+Insert</kbd> <kbd>Shift+Ctrl+C</kbd></td><td><code>Edit.Copy</code></td></tr>
+<tr><td>貼り付け</td><td><kbd>Ctrl+V</kbd> <kbd>F9</kbd> <kbd>Shift+Insert</kbd> <kbd>Shift+Ctrl+V</kbd></td><td><code>Edit.Paste</code></td></tr>
+<tr><td>矩形で貼り付け</td><td><kbd>Shift+F9</kbd></td><td><code>Edit.PasteBox</code></td></tr>
+<tr><td>削除</td><td><kbd>Delete</kbd> <kbd>Alt+Delete</kbd> <kbd>Shift+Alt+Delete</kbd></td><td><code>Edit.Delete</code></td></tr>
+<tr><td>カーソルの前を削除</td><td><kbd>Backspace</kbd> <kbd>Shift+Backspace</kbd> <kbd>Alt+Backspace</kbd> <kbd>Shift+Alt+Backspace</kbd></td><td><code>Edit.Backspace</code></td></tr>
+<tr><td>すべて選択</td><td><kbd>Ctrl+A</kbd> <kbd>クアドラプルクリック</kbd> <kbd>Shift+クアドラプルクリック</kbd> <kbd>Ctrl+クアドラプルクリック</kbd> <kbd>Shift+Ctrl+クアドラプルクリック</kbd> <kbd>Shift+Ctrl+A</kbd></td><td><code>Edit.SelectAll</code></td></tr>
+<tr><td>単語を選択</td><td><kbd>Ctrl+W</kbd> <kbd>ダブルクリック</kbd> <kbd>Shift+ダブルクリック</kbd> <kbd>Ctrl+ダブルクリック</kbd> <kbd>Shift+Ctrl+ダブルクリック</kbd></td><td><code>Edit.SelectWord</code></td></tr>
+<tr><td>同じ文字を次も選択</td><td><kbd>Shift+Ctrl+W</kbd></td><td><code>Edit.SelectNextMatch</code></td></tr>
+<tr><td>各行の行末にカーソルを置く</td><td><kbd>Shift+Alt+I</kbd></td><td><code>Edit.CursorsAtLineEnds</code></td></tr>
+<tr><td>コピーの形式 ▸ 改行を CRLF にしてコピー</td><td><kbd>Shift+F8</kbd></td><td><code>Edit.CopyCrlf</code></td></tr>
+<tr><td>コピーの形式 ▸ 折り返し位置で改行してコピー</td><td></td><td><code>Edit.CopyWrapBreaks</code></td></tr>
+<tr><td>コピーの形式 ▸ 選択した行をコピー</td><td><kbd>Ctrl+@</kbd> <kbd>Shift+Ctrl+2</kbd> <kbd>Shift+Ctrl+@</kbd></td><td><code>Edit.CopySelectedLines</code></td></tr>
+<tr><td>コピーの形式 ▸ 引用符を付けてコピー</td><td><kbd>Ctrl+.</kbd></td><td><code>Edit.CopyQuoted</code></td></tr>
+<tr><td>コピーの形式 ▸ 行番号を付けてコピー</td><td><kbd>Ctrl+:</kbd> <kbd>Shift+Ctrl+:</kbd></td><td><code>Edit.CopyNumbered</code></td></tr>
+<tr><td>コピーの形式 ▸ 色付きの HTML でコピー</td><td></td><td><code>Edit.CopyHtml</code></td></tr>
+<tr><td>コピーの形式 ▸ 行番号と色付きの HTML でコピー</td><td></td><td><code>Edit.CopyHtmlNumbered</code></td></tr>
+<tr><td>コピーの形式 ▸ ファイル名をコピー</td><td><kbd>Ctrl+-</kbd> <kbd>Ctrl+Num -</kbd></td><td><code>Edit.CopyFileName</code></td></tr>
+<tr><td>コピーの形式 ▸ パスをコピー</td><td><kbd>Ctrl+\</kbd></td><td><code>Edit.CopyFilePath</code></td></tr>
+<tr><td>コピーの形式 ▸ パスとカーソル位置をコピー</td><td><kbd>Ctrl+^</kbd> <kbd>Shift+Ctrl+6</kbd> <kbd>Shift+Ctrl+^</kbd></td><td><code>Edit.CopyPathWithPosition</code></td></tr>
+<tr><td>挿入 ▸ 日付</td><td><kbd>Alt+;</kbd></td><td><code>Edit.InsertDate</code></td></tr>
+<tr><td>挿入 ▸ 時刻</td><td><kbd>Alt+:</kbd> <kbd>Shift+Alt+:</kbd></td><td><code>Edit.InsertTime</code></td></tr>
+<tr><td>挿入 ▸ コントロールコード</td><td></td><td><code>Edit.InsertControlCode</code></td></tr>
+<tr><td>挿入 ▸ 最近使ったファイルの一覧</td><td></td><td><code>Edit.InsertRecentFiles</code></td></tr>
+<tr><td>挿入 ▸ 最近使ったフォルダーの一覧</td><td></td><td><code>Edit.InsertRecentFolders</code></td></tr>
+<tr><td>行 ▸ 行を複製</td><td><kbd>Ctrl+I</kbd> <kbd>Shift+F10</kbd></td><td><code>Edit.DuplicateLine</code></td></tr>
+<tr><td>行 ▸ 行を上へ移動</td><td><kbd>Shift+Alt+↑</kbd></td><td><code>Edit.MoveLineUp</code></td></tr>
+<tr><td>行 ▸ 行を下へ移動</td><td><kbd>Shift+Alt+↓</kbd></td><td><code>Edit.MoveLineDown</code></td></tr>
+<tr><td>行 ▸ 昇順に並べ替え</td><td><kbd>Alt+A</kbd></td><td><code>Edit.SortAscending</code></td></tr>
+<tr><td>行 ▸ 降順に並べ替え</td><td><kbd>Alt+D</kbd></td><td><code>Edit.SortDescending</code></td></tr>
+<tr><td>行 ▸ 続いた重複行を削除</td><td><kbd>Alt+M</kbd></td><td><code>Edit.RemoveConsecutiveDuplicates</code></td></tr>
+<tr><td>削除と切り取り ▸ 単語を削除</td><td><kbd>Shift+Ctrl+D</kbd></td><td><code>Edit.DeleteWord</code></td></tr>
+<tr><td>削除と切り取り ▸ 単語を切り取り</td><td><kbd>Ctrl+D</kbd></td><td><code>Edit.CutWord</code></td></tr>
+<tr><td>削除と切り取り ▸ 単語の先頭まで削除</td><td><kbd>Ctrl+Backspace</kbd> <kbd>Shift+Ctrl+Backspace</kbd> <kbd>Ctrl+Alt+Backspace</kbd> <kbd>Shift+Ctrl+Alt+Backspace</kbd></td><td><code>Edit.DeleteToWordStart</code></td></tr>
+<tr><td>削除と切り取り ▸ 単語の末尾まで削除</td><td><kbd>Ctrl+Delete</kbd> <kbd>Shift+Ctrl+Delete</kbd> <kbd>Ctrl+Alt+Delete</kbd> <kbd>Shift+Ctrl+Alt+Delete</kbd></td><td><code>Edit.DeleteToWordEnd</code></td></tr>
+<tr><td>削除と切り取り ▸ 行頭まで削除</td><td><kbd>Shift+Ctrl+U</kbd></td><td><code>Edit.DeleteToLineStart</code></td></tr>
+<tr><td>削除と切り取り ▸ 行末まで削除</td><td><kbd>Shift+Ctrl+K</kbd></td><td><code>Edit.DeleteToLineEnd</code></td></tr>
+<tr><td>削除と切り取り ▸ 行頭まで切り取り</td><td><kbd>Ctrl+U</kbd></td><td><code>Edit.CutToLineStart</code></td></tr>
+<tr><td>削除と切り取り ▸ 行末まで切り取り</td><td><kbd>Ctrl+K</kbd></td><td><code>Edit.CutToLineEnd</code></td></tr>
+<tr><td>削除と切り取り ▸ 行を削除</td><td><kbd>Shift+Ctrl+E</kbd></td><td><code>Edit.DeleteLine</code></td></tr>
+<tr><td>削除と切り取り ▸ 行を切り取り</td><td><kbd>Ctrl+E</kbd></td><td><code>Edit.CutLine</code></td></tr>
+<tr><td>インデントと空白 ▸ タブでインデント</td><td><kbd>Tab</kbd> <kbd>Alt+Tab</kbd></td><td><code>Edit.IndentWithTab</code></td></tr>
+<tr><td>インデントと空白 ▸ タブのインデントを減らす</td><td><kbd>Shift+Tab</kbd></td><td><code>Edit.OutdentWithTab</code></td></tr>
+<tr><td>インデントと空白 ▸ 空白でインデント</td><td><kbd>Space</kbd></td><td><code>Edit.IndentWithSpaces</code></td></tr>
+<tr><td>インデントと空白 ▸ 空白のインデントを減らす</td><td><kbd>Shift+Space</kbd></td><td><code>Edit.OutdentWithSpaces</code></td></tr>
+<tr><td>インデントと空白 ▸ 先頭の空白を削除</td><td><kbd>Alt+L</kbd></td><td><code>Edit.TrimLeadingWhitespace</code></td></tr>
+<tr><td>インデントと空白 ▸ 末尾の空白を削除</td><td><kbd>Alt+R</kbd></td><td><code>Edit.TrimTrailingWhitespace</code></td></tr>
+<tr><td>インデントと空白 ▸ タブを空白に</td><td><kbd>Ctrl+Alt+F5</kbd></td><td><code>Edit.TabsToSpaces</code></td></tr>
+<tr><td>インデントと空白 ▸ 空白をタブに</td><td><kbd>Shift+Ctrl+Alt+F5</kbd></td><td><code>Edit.SpacesToTabs</code></td></tr>
+<tr><td>変換 ▸ 再変換</td><td></td><td><code>Edit.Reconvert</code></td></tr>
+<tr><td>変換 ▸ 小文字に</td><td><kbd>Ctrl+F6</kbd> <kbd>Ctrl+Alt+L</kbd></td><td><code>Edit.Lowercase</code></td></tr>
+<tr><td>変換 ▸ 大文字に</td><td><kbd>Ctrl+F7</kbd> <kbd>Shift+Ctrl+Alt+L</kbd></td><td><code>Edit.Uppercase</code></td></tr>
+<tr><td>変換 ▸ 全角を半角に</td><td><kbd>Ctrl+F8</kbd></td><td><code>Edit.FullToHalfWidth</code></td></tr>
+<tr><td>変換 ▸ 全角カタカナに</td><td><kbd>Ctrl+F9</kbd></td><td><code>Edit.ToFullKatakana</code></td></tr>
+<tr><td>変換 ▸ 全角ひらがなに</td><td><kbd>Ctrl+F10</kbd></td><td><code>Edit.ToFullHiragana</code></td></tr>
+<tr><td>変換 ▸ 英数字を半角に</td><td></td><td><code>Edit.AlnumToHalfWidth</code></td></tr>
+<tr><td>変換 ▸ 英数字を全角に</td><td></td><td><code>Edit.AlnumToFullWidth</code></td></tr>
+<tr><td>変換 ▸ カタカナを半角に</td><td></td><td><code>Edit.KatakanaToHalfWidth</code></td></tr>
+<tr><td>変換 ▸ 半角カタカナを全角カタカナに</td><td><kbd>Ctrl+F11</kbd></td><td><code>Edit.HalfKatakanaToFullKatakana</code></td></tr>
+<tr><td>変換 ▸ 半角カタカナを全角ひらがなに</td><td><kbd>Ctrl+F12</kbd></td><td><code>Edit.HalfKatakanaToHiragana</code></td></tr>
+<tr><td>変換 ▸ 文字コード変換 ▸ 自動判別して SJIS に</td><td><kbd>Alt+F12</kbd></td><td><code>Edit.CodeAutoToSjis</code></td></tr>
+<tr><td>変換 ▸ 文字コード変換 ▸ メールの JIS を SJIS に</td><td><kbd>Alt+F11</kbd></td><td><code>Edit.CodeMailToSjis</code></td></tr>
+<tr><td>変換 ▸ 文字コード変換 ▸ EUC を SJIS に</td><td><kbd>Alt+F10</kbd></td><td><code>Edit.CodeEucToSjis</code></td></tr>
+<tr><td>変換 ▸ 文字コード変換 ▸ UTF-16 を SJIS に</td><td><kbd>Alt+F9</kbd></td><td><code>Edit.CodeUtf16ToSjis</code></td></tr>
+<tr><td>変換 ▸ 文字コード変換 ▸ UTF-16BE を SJIS に</td><td></td><td><code>Edit.CodeUtf16BeToSjis</code></td></tr>
+<tr><td>変換 ▸ 文字コード変換 ▸ UTF-8 を SJIS に</td><td><kbd>Alt+F8</kbd></td><td><code>Edit.CodeUtf8ToSjis</code></td></tr>
+<tr><td>変換 ▸ 文字コード変換 ▸ UTF-7 を SJIS に</td><td><kbd>Alt+F7</kbd></td><td><code>Edit.CodeUtf7ToSjis</code></td></tr>
+<tr><td>変換 ▸ 文字コード変換 ▸ SJIS を JIS に</td><td><kbd>Shift+Alt+F11</kbd></td><td><code>Edit.CodeSjisToJis</code></td></tr>
+<tr><td>変換 ▸ 文字コード変換 ▸ SJIS を EUC に</td><td><kbd>Shift+Alt+F10</kbd></td><td><code>Edit.CodeSjisToEuc</code></td></tr>
+<tr><td>変換 ▸ 文字コード変換 ▸ SJIS を UTF-8 に</td><td><kbd>Shift+Alt+F8</kbd></td><td><code>Edit.CodeSjisToUtf8</code></td></tr>
+<tr><td>変換 ▸ 文字コード変換 ▸ SJIS を UTF-7 に</td><td><kbd>Shift+Alt+F7</kbd></td><td><code>Edit.CodeSjisToUtf7</code></td></tr>
+<tr><td>変換 ▸ 文字コード変換 ▸ Base64 をデコードして保存</td><td><kbd>Alt+F6</kbd></td><td><code>Edit.DecodeBase64AndSave</code></td></tr>
+<tr><td>変換 ▸ 文字コード変換 ▸ uudecode して保存</td><td><kbd>Alt+F5</kbd></td><td><code>Edit.DecodeUuAndSave</code></td></tr>
+<tr><td>表の行と列 ▸ 行の挿入</td><td></td><td><code>Edit.InsertRows</code></td></tr>
+<tr><td>表の行と列 ▸ 行の削除</td><td></td><td><code>Edit.DeleteRows</code></td></tr>
+<tr><td>表の行と列 ▸ 列の挿入</td><td></td><td><code>Edit.InsertColumns</code></td></tr>
+<tr><td>表の行と列 ▸ 列の削除</td><td></td><td><code>Edit.DeleteColumns</code></td></tr>
+<tr><td>表の行と列 ▸ 列幅の自動調整</td><td></td><td><code>Edit.FitColumns</code></td></tr>
+<tr><td>表の並べ替えと絞り込み ▸ 昇順に並べ替え</td><td><kbd>Alt+A</kbd>（表）</td><td><code>Edit.SortTableAscending</code></td></tr>
+<tr><td>表の並べ替えと絞り込み ▸ 降順に並べ替え</td><td><kbd>Alt+D</kbd>（表）</td><td><code>Edit.SortTableDescending</code></td></tr>
+<tr><td>表の並べ替えと絞り込み ▸ 絞り込み</td><td></td><td><code>Edit.Filter</code></td></tr>
+<tr><td>表の並べ替えと絞り込み ▸ 列の絞り込み</td><td><kbd>Alt+↓</kbd>（表）</td><td><code>Edit.FilterColumn</code></td></tr>
+<tr><td>表の並べ替えと絞り込み ▸ 選んだセルの値で絞り込み</td><td></td><td><code>Edit.FilterBySelectedValue</code></td></tr>
+<tr><td>表の並べ替えと絞り込み ▸ 絞り込みを解除</td><td></td><td><code>Edit.RemoveFilter</code></td></tr>
+<tr><td>表の並べ替えと絞り込み ▸ 絞り込みを再適用</td><td></td><td><code>Edit.ReapplyFilter</code></td></tr>
+<tr><td>挿入モード</td><td><kbd>Insert</kbd> <kbd>Alt+Insert</kbd></td><td><code>Edit.InsertMode</code></td></tr>
+<tr><td>ビューモード</td><td></td><td><code>Edit.ViewMode</code></td></tr>
+<tr><td>入力の改行コード ▸ CRLF</td><td></td><td><code>Edit.InputEolCrlf</code></td></tr>
+<tr><td>入力の改行コード ▸ LF</td><td></td><td><code>Edit.InputEolLf</code></td></tr>
+<tr><td>入力の改行コード ▸ CR</td><td></td><td><code>Edit.InputEolCr</code></td></tr>
+<tr><td>改行</td><td><kbd>Enter</kbd> <kbd>Shift+Enter</kbd> <kbd>Shift+Alt+Enter</kbd></td><td><code>Edit.Newline</code></td></tr>
+<tr><td>各種モードの取り消し</td><td><kbd>Esc</kbd>（Shift・Ctrl・Alt を足しても同じ）</td><td><code>Edit.CancelMode</code></td></tr>
+<tr><td>1 行選択</td><td><kbd>トリプルクリック</kbd> <kbd>Shift+トリプルクリック</kbd> <kbd>Ctrl+トリプルクリック</kbd> <kbd>Shift+Ctrl+トリプルクリック</kbd></td><td><code>Edit.SelectLine</code></td></tr>
+<tr><td>このファイルのフォルダー名をコピー</td><td></td><td><code>Edit.CopyFolderName</code></td></tr>
+</tbody>
+</table>
+</div>
+<h2 id="search">検索</h2>
+<div class="table">
+<table class="commands">
+<thead><tr><th>機能</th><th>キー</th><th>識別名</th></tr></thead>
+<tbody>
+<tr><td>検索</td><td><kbd>Ctrl+F</kbd></td><td><code>Search.Find</code></td></tr>
+<tr><td>次を検索</td><td><kbd>F3</kbd> <kbd>Alt+F3</kbd></td><td><code>Search.FindNext</code></td></tr>
+<tr><td>前を検索</td><td><kbd>Shift+F3</kbd> <kbd>Shift+Alt+F3</kbd></td><td><code>Search.FindPrevious</code></td></tr>
+<tr><td>置換</td><td><kbd>Ctrl+R</kbd></td><td><code>Search.Replace</code></td></tr>
+<tr><td>インクリメンタルサーチ ▸ 次へ</td><td></td><td><code>Search.ISearchNext</code></td></tr>
+<tr><td>インクリメンタルサーチ ▸ 前へ</td><td></td><td><code>Search.ISearchPrevious</code></td></tr>
+<tr><td>インクリメンタルサーチ ▸ 正規表現で次へ</td><td></td><td><code>Search.ISearchRegexNext</code></td></tr>
+<tr><td>インクリメンタルサーチ ▸ 正規表現で前へ</td><td></td><td><code>Search.ISearchRegexPrevious</code></td></tr>
+<tr><td>インクリメンタルサーチ ▸ MIGEMO で次へ</td><td></td><td><code>Search.ISearchMigemoNext</code></td></tr>
+<tr><td>インクリメンタルサーチ ▸ MIGEMO で前へ</td><td></td><td><code>Search.ISearchMigemoPrevious</code></td></tr>
+<tr><td>検索の印を付ける・外す</td><td><kbd>Ctrl+F3</kbd> <kbd>Ctrl+Alt+F3</kbd></td><td><code>Search.ToggleSearchMarks</code></td></tr>
+<tr><td>検索を始めた位置へ戻る</td><td><kbd>Shift+Ctrl+F3</kbd></td><td><code>Search.BackToSearchStart</code></td></tr>
+<tr><td>Grep</td><td><kbd>Ctrl+G</kbd></td><td><code>Search.Grep</code></td></tr>
+<tr><td>Grep 置換</td><td></td><td><code>Search.GrepReplace</code></td></tr>
+<tr><td>検索ボックスへ</td><td></td><td><code>Search.GoToSearchBox</code></td></tr>
+</tbody>
+</table>
+</div>
+<h2 id="go">移動</h2>
+<div class="table">
+<table class="commands">
+<thead><tr><th>機能</th><th>キー</th><th>識別名</th></tr></thead>
+<tbody>
+<tr><td>前の位置へ戻る</td><td><kbd>Alt+P</kbd></td><td><code>Go.JumpBack</code></td></tr>
+<tr><td>次の位置へ進む</td><td><kbd>Alt+N</kbd></td><td><code>Go.JumpForward</code></td></tr>
+<tr><td>今の位置を履歴に追加</td><td></td><td><code>Go.AddJumpPosition</code></td></tr>
+<tr><td>指定行へ移動</td><td><kbd>Ctrl+J</kbd></td><td><code>Go.GoToLine</code></td></tr>
+<tr><td>対応する括弧へ</td><td><kbd>Ctrl+[</kbd> <kbd>Ctrl+]</kbd></td><td><code>Go.MatchingBracket</code></td></tr>
+<tr><td>タグジャンプ</td><td><kbd>F12</kbd> <kbd>Ctrl+T</kbd></td><td><code>Go.TagJump</code></td></tr>
+<tr><td>タグジャンプから戻る</td><td><kbd>Shift+F12</kbd> <kbd>Shift+Ctrl+T</kbd></td><td><code>Go.TagJumpBack</code></td></tr>
+<tr><td>ダイレクトタグジャンプ</td><td></td><td><code>Go.DirectTagJump</code></td></tr>
+<tr><td>キーワードを指定してタグジャンプ</td><td></td><td><code>Go.KeywordTagJump</code></td></tr>
+<tr><td>タグファイルの作成</td><td></td><td><code>Go.MakeTagFile</code></td></tr>
+<tr><td>ブックマーク ▸ ブックマークを付ける・外す</td><td><kbd>Ctrl+F2</kbd></td><td><code>Go.ToggleBookmark</code></td></tr>
+<tr><td>ブックマーク ▸ 次のブックマークへ</td><td><kbd>F2</kbd></td><td><code>Go.NextBookmark</code></td></tr>
+<tr><td>ブックマーク ▸ 前のブックマークへ</td><td><kbd>Shift+F2</kbd></td><td><code>Go.PreviousBookmark</code></td></tr>
+<tr><td>ブックマーク ▸ ブックマークをすべて外す</td><td><kbd>Shift+Ctrl+F2</kbd></td><td><code>Go.ClearBookmarks</code></td></tr>
+<tr><td>ブックマーク ▸ ブックマークの一覧</td><td><kbd>Alt+F2</kbd></td><td><code>Go.BookmarkList</code></td></tr>
+<tr><td>次の変更行へ</td><td></td><td><code>Go.NextChange</code></td></tr>
+<tr><td>前の変更行へ</td><td></td><td><code>Go.PreviousChange</code></td></tr>
+<tr><td>次の差分へ</td><td></td><td><code>Go.NextDifference</code></td></tr>
+<tr><td>前の差分へ</td><td></td><td><code>Go.PreviousDifference</code></td></tr>
+<tr><td>アウトラインの次の項目へ</td><td></td><td><code>Go.NextOutlineItem</code></td></tr>
+<tr><td>アウトラインの前の項目へ</td><td></td><td><code>Go.PreviousOutlineItem</code></td></tr>
+<tr><td>カーソルの移動 ▸ 2 行上へ</td><td></td><td><code>Go.CursorUp2</code></td></tr>
+<tr><td>カーソルの移動 ▸ 2 行下へ</td><td></td><td><code>Go.CursorDown2</code></td></tr>
+<tr><td>カーソルの移動 ▸ 単語の左端へ</td><td><kbd>Ctrl+←</kbd></td><td><code>Go.CursorWordLeft</code></td></tr>
+<tr><td>カーソルの移動 ▸ 単語の右端へ</td><td><kbd>Ctrl+→</kbd></td><td><code>Go.CursorWordRight</code></td></tr>
+<tr><td>カーソルの移動 ▸ 前の段落へ</td><td></td><td><code>Go.CursorPreviousParagraph</code></td></tr>
+<tr><td>カーソルの移動 ▸ 次の段落へ</td><td></td><td><code>Go.CursorNextParagraph</code></td></tr>
+<tr><td>カーソルの移動 ▸ 行頭へ</td><td><kbd>Home</kbd></td><td><code>Go.CursorLineStart</code></td></tr>
+<tr><td>カーソルの移動 ▸ 行末へ</td><td><kbd>End</kbd></td><td><code>Go.CursorLineEnd</code></td></tr>
+<tr><td>カーソルの移動 ▸ 1 ページ上へ</td><td><kbd>PageUp</kbd></td><td><code>Go.CursorPageUp</code></td></tr>
+<tr><td>カーソルの移動 ▸ 1 ページ下へ</td><td><kbd>PageDown</kbd></td><td><code>Go.CursorPageDown</code></td></tr>
+<tr><td>カーソルの移動 ▸ ファイルの先頭へ</td><td><kbd>Ctrl+Home</kbd></td><td><code>Go.CursorTopOfFile</code></td></tr>
+<tr><td>カーソルの移動 ▸ ファイルの末尾へ</td><td><kbd>Ctrl+End</kbd></td><td><code>Go.CursorBottomOfFile</code></td></tr>
+<tr><td>カーソルの移動 ▸ カーソル行を中央へ</td><td><kbd>Ctrl+H</kbd></td><td><code>Go.CenterLine</code></td></tr>
+<tr><td>選択しながら移動 ▸ 範囲選択モード</td><td><kbd>F6</kbd></td><td><code>Go.SelectMode</code></td></tr>
+<tr><td>選択しながら移動 ▸ 2 行上へ</td><td><kbd>Shift+Ctrl+↑</kbd></td><td><code>Go.SelectUp2</code></td></tr>
+<tr><td>選択しながら移動 ▸ 2 行下へ</td><td><kbd>Shift+Ctrl+↓</kbd></td><td><code>Go.SelectDown2</code></td></tr>
+<tr><td>選択しながら移動 ▸ 単語の左端へ</td><td><kbd>Shift+Ctrl+←</kbd></td><td><code>Go.SelectWordLeft</code></td></tr>
+<tr><td>選択しながら移動 ▸ 単語の右端へ</td><td><kbd>Shift+Ctrl+→</kbd></td><td><code>Go.SelectWordRight</code></td></tr>
+<tr><td>選択しながら移動 ▸ 前の段落へ</td><td></td><td><code>Go.SelectPreviousParagraph</code></td></tr>
+<tr><td>選択しながら移動 ▸ 次の段落へ</td><td></td><td><code>Go.SelectNextParagraph</code></td></tr>
+<tr><td>選択しながら移動 ▸ 行頭へ</td><td><kbd>Shift+Home</kbd></td><td><code>Go.SelectLineStart</code></td></tr>
+<tr><td>選択しながら移動 ▸ 行末へ</td><td><kbd>Shift+End</kbd></td><td><code>Go.SelectLineEnd</code></td></tr>
+<tr><td>選択しながら移動 ▸ 1 ページ上へ</td><td><kbd>Shift+PageUp</kbd></td><td><code>Go.SelectPageUp</code></td></tr>
+<tr><td>選択しながら移動 ▸ 1 ページ下へ</td><td><kbd>Shift+PageDown</kbd></td><td><code>Go.SelectPageDown</code></td></tr>
+<tr><td>選択しながら移動 ▸ ファイルの先頭へ</td><td><kbd>Shift+Ctrl+Home</kbd></td><td><code>Go.SelectTopOfFile</code></td></tr>
+<tr><td>選択しながら移動 ▸ ファイルの末尾へ</td><td><kbd>Shift+Ctrl+End</kbd></td><td><code>Go.SelectBottomOfFile</code></td></tr>
+<tr><td>選択しながら移動 ▸ 次の変更行へ</td><td></td><td><code>Go.SelectNextChange</code></td></tr>
+<tr><td>選択しながら移動 ▸ 前の変更行へ</td><td></td><td><code>Go.SelectPreviousChange</code></td></tr>
+<tr><td>矩形で選択しながら移動 ▸ 矩形選択モード</td><td><kbd>Shift+F6</kbd></td><td><code>Go.BoxMode</code></td></tr>
+<tr><td>矩形で選択しながら移動 ▸ 2 行上へ</td><td></td><td><code>Go.BoxUp2</code></td></tr>
+<tr><td>矩形で選択しながら移動 ▸ 2 行下へ</td><td></td><td><code>Go.BoxDown2</code></td></tr>
+<tr><td>矩形で選択しながら移動 ▸ 単語の左端へ</td><td><kbd>Ctrl+Alt+←</kbd> <kbd>Shift+Ctrl+Alt+←</kbd></td><td><code>Go.BoxWordLeft</code></td></tr>
+<tr><td>矩形で選択しながら移動 ▸ 単語の右端へ</td><td><kbd>Ctrl+Alt+→</kbd></td><td><code>Go.BoxWordRight</code></td></tr>
+<tr><td>矩形で選択しながら移動 ▸ 折り返す前の行頭へ</td><td></td><td><code>Go.BoxLogicalLineStart</code></td></tr>
+<tr><td>矩形で選択しながら移動 ▸ 行頭へ</td><td><kbd>Alt+Home</kbd> <kbd>Shift+Alt+Home</kbd></td><td><code>Go.BoxLineStart</code></td></tr>
+<tr><td>矩形で選択しながら移動 ▸ 行末へ</td><td><kbd>Alt+End</kbd> <kbd>Shift+Alt+End</kbd></td><td><code>Go.BoxLineEnd</code></td></tr>
+<tr><td>矩形で選択しながら移動 ▸ 1 ページ上へ</td><td><kbd>Alt+PageUp</kbd> <kbd>Shift+Alt+PageUp</kbd></td><td><code>Go.BoxPageUp</code></td></tr>
+<tr><td>矩形で選択しながら移動 ▸ 1 ページ下へ</td><td><kbd>Alt+PageDown</kbd> <kbd>Shift+Alt+PageDown</kbd></td><td><code>Go.BoxPageDown</code></td></tr>
+<tr><td>矩形で選択しながら移動 ▸ ファイルの先頭へ</td><td><kbd>Ctrl+Alt+Home</kbd> <kbd>Shift+Ctrl+Alt+Home</kbd></td><td><code>Go.BoxTopOfFile</code></td></tr>
+<tr><td>矩形で選択しながら移動 ▸ ファイルの末尾へ</td><td><kbd>Ctrl+Alt+End</kbd> <kbd>Shift+Ctrl+Alt+End</kbd></td><td><code>Go.BoxBottomOfFile</code></td></tr>
+<tr><td>カーソルの移動 ▸ 左へ</td><td><kbd>←</kbd></td><td><code>Go.CursorLeft</code></td></tr>
+<tr><td>カーソルの移動 ▸ 右へ</td><td><kbd>→</kbd></td><td><code>Go.CursorRight</code></td></tr>
+<tr><td>カーソルの移動 ▸ 上へ</td><td><kbd>↑</kbd></td><td><code>Go.CursorUp</code></td></tr>
+<tr><td>カーソルの移動 ▸ 下へ</td><td><kbd>↓</kbd></td><td><code>Go.CursorDown</code></td></tr>
+<tr><td>選択しながら移動 ▸ 左へ</td><td><kbd>Shift+←</kbd></td><td><code>Go.SelectLeft</code></td></tr>
+<tr><td>選択しながら移動 ▸ 右へ</td><td><kbd>Shift+→</kbd></td><td><code>Go.SelectRight</code></td></tr>
+<tr><td>選択しながら移動 ▸ 上へ</td><td><kbd>Shift+↑</kbd></td><td><code>Go.SelectUp</code></td></tr>
+<tr><td>選択しながら移動 ▸ 下へ</td><td><kbd>Shift+↓</kbd></td><td><code>Go.SelectDown</code></td></tr>
+<tr><td>矩形で選択しながら移動 ▸ 左へ</td><td><kbd>Alt+←</kbd> <kbd>Shift+Alt+←</kbd></td><td><code>Go.BoxLeft</code></td></tr>
+<tr><td>矩形で選択しながら移動 ▸ 右へ</td><td><kbd>Alt+→</kbd> <kbd>Shift+Alt+→</kbd></td><td><code>Go.BoxRight</code></td></tr>
+<tr><td>矩形で選択しながら移動 ▸ 上へ</td><td><kbd>Alt+↑</kbd></td><td><code>Go.BoxUp</code></td></tr>
+<tr><td>矩形で選択しながら移動 ▸ 下へ</td><td><kbd>Alt+↓</kbd></td><td><code>Go.BoxDown</code></td></tr>
+<tr><td>カーソルの移動 ▸ 半ページ上へ</td><td><kbd>Ctrl+PageUp</kbd> <kbd>Ctrl+Alt+PageUp</kbd></td><td><code>Go.CursorHalfPageUp</code></td></tr>
+<tr><td>カーソルの移動 ▸ 半ページ下へ</td><td><kbd>Ctrl+PageDown</kbd> <kbd>Ctrl+Alt+PageDown</kbd></td><td><code>Go.CursorHalfPageDown</code></td></tr>
+<tr><td>選択しながら移動 ▸ 半ページ上へ</td><td><kbd>Shift+Ctrl+PageUp</kbd> <kbd>Shift+Ctrl+Alt+PageUp</kbd></td><td><code>Go.SelectHalfPageUp</code></td></tr>
+<tr><td>選択しながら移動 ▸ 半ページ下へ</td><td><kbd>Shift+Ctrl+PageDown</kbd> <kbd>Shift+Ctrl+Alt+PageDown</kbd></td><td><code>Go.SelectHalfPageDown</code></td></tr>
+<tr><td>矩形で選択しながら移動 ▸ 半ページ上へ</td><td></td><td><code>Go.BoxHalfPageUp</code></td></tr>
+<tr><td>矩形で選択しながら移動 ▸ 半ページ下へ</td><td></td><td><code>Go.BoxHalfPageDown</code></td></tr>
+<tr><td>1 行上へスクロール</td><td><kbd>Ctrl+↑</kbd> <kbd>Ctrl+Alt+↑</kbd></td><td><code>Go.ScrollUp</code></td></tr>
+<tr><td>1 行下へスクロール</td><td><kbd>Ctrl+↓</kbd> <kbd>Ctrl+Alt+↓</kbd></td><td><code>Go.ScrollDown</code></td></tr>
+<tr><td>オートスクロール</td><td></td><td><code>Go.AutoScroll</code></td></tr>
+<tr><td>ホイール上</td><td></td><td><code>Go.WheelUp</code></td></tr>
+<tr><td>ホイール下</td><td></td><td><code>Go.WheelDown</code></td></tr>
+<tr><td>ホイール左</td><td></td><td><code>Go.WheelLeft</code></td></tr>
+<tr><td>ホイール右</td><td></td><td><code>Go.WheelRight</code></td></tr>
+<tr><td>ホイールでページ上</td><td></td><td><code>Go.WheelPageUp</code></td></tr>
+<tr><td>ホイールでページ下</td><td></td><td><code>Go.WheelPageDown</code></td></tr>
+<tr><td>ホイールでページ左</td><td></td><td><code>Go.WheelPageLeft</code></td></tr>
+<tr><td>ホイールでページ右</td><td></td><td><code>Go.WheelPageRight</code></td></tr>
+<tr><td>閉じてタグジャンプ</td><td></td><td><code>Go.CloseAndTagJump</code></td></tr>
+</tbody>
+</table>
+</div>
+<h2 id="view">表示</h2>
+<div class="table">
+<table class="commands">
+<thead><tr><th>機能</th><th>キー</th><th>識別名</th></tr></thead>
+<tbody>
+<tr><td>ツールバー</td><td><kbd>Ctrl+1</kbd></td><td><code>View.Toolbar</code></td></tr>
+<tr><td>タブバー</td><td></td><td><code>View.TabBar</code></td></tr>
+<tr><td>ステータスバー</td><td><kbd>Ctrl+3</kbd></td><td><code>View.StatusBar</code></td></tr>
+<tr><td>選択範囲をバイト数で数える</td><td></td><td><code>View.CountSelectionInBytes</code></td></tr>
+<tr><td>ファンクションキー</td><td><kbd>Ctrl+2</kbd></td><td><code>View.FunctionKeys</code></td></tr>
+<tr><td>ミニマップ</td><td></td><td><code>View.Minimap</code></td></tr>
+<tr><td>折り返し ▸ 折り返さない</td><td><kbd>Ctrl+Alt+X</kbd></td><td><code>View.WrapNone</code></td></tr>
+<tr><td>折り返し ▸ 指定の桁で折り返す</td><td><kbd>Ctrl+Alt+S</kbd></td><td><code>View.WrapColumn</code></td></tr>
+<tr><td>折り返し ▸ ウィンドウの幅で折り返す</td><td><kbd>Ctrl+Alt+W</kbd></td><td><code>View.WrapWindow</code></td></tr>
+<tr><td>折り返し ▸ 折り返し桁数を切り替え</td><td><kbd>Ctrl+Alt+U</kbd></td><td><code>View.CycleWrapColumn</code></td></tr>
+<tr><td>分割 ▸ 上下に分割</td><td><kbd>F4</kbd> <kbd>Shift+Ctrl+-</kbd> <kbd>Shift+Ctrl+Num -</kbd></td><td><code>View.SplitTopBottom</code></td></tr>
+<tr><td>分割 ▸ 左右に分割</td><td><kbd>Shift+F4</kbd> <kbd>Shift+Ctrl+\</kbd></td><td><code>View.SplitLeftRight</code></td></tr>
+<tr><td>分割 ▸ 縦横に分割</td><td><kbd>Shift+Ctrl+;</kbd></td><td><code>View.SplitFourWays</code></td></tr>
+<tr><td>アウトライン</td><td><kbd>F11</kbd></td><td><code>View.Outline</code></td></tr>
+<tr><td>ファイルツリー</td><td></td><td><code>View.FileTree</code></td></tr>
+<tr><td>キーワードヘルプを自動で表示</td><td></td><td><code>View.KeywordHelpAuto</code></td></tr>
+<tr><td>表として表示</td><td><kbd>Shift+F5</kbd></td><td><code>View.TableView</code></td></tr>
+<tr><td>見出し行を固定</td><td></td><td><code>View.FreezeHeaderRow</code></td></tr>
+<tr><td>CSV の区切り文字 ▸ 自動判定</td><td></td><td><code>View.CsvDelimiterAuto</code></td></tr>
+<tr><td>CSV の区切り文字 ▸ カンマ(,)</td><td></td><td><code>View.CsvDelimiterComma</code></td></tr>
+<tr><td>CSV の区切り文字 ▸ タブ</td><td></td><td><code>View.CsvDelimiterTab</code></td></tr>
+<tr><td>CSV の区切り文字 ▸ セミコロン(;)</td><td></td><td><code>View.CsvDelimiterSemicolon</code></td></tr>
+<tr><td>CSV の区切り文字 ▸ 縦棒(|)</td><td></td><td><code>View.CsvDelimiterBar</code></td></tr>
+<tr><td>CSV の囲み文字 ▸ 自動判定</td><td></td><td><code>View.CsvQuoteAuto</code></td></tr>
+<tr><td>CSV の囲み文字 ▸ ダブルクォート(&quot;)</td><td></td><td><code>View.CsvQuoteDouble</code></td></tr>
+<tr><td>CSV の囲み文字 ▸ シングルクォート(')</td><td></td><td><code>View.CsvQuoteSingle</code></td></tr>
+<tr><td>CSV の囲み文字 ▸ なし</td><td></td><td><code>View.CsvQuoteNone</code></td></tr>
+<tr><td>再描画</td><td><kbd>F5</kbd></td><td><code>View.Redraw</code></td></tr>
+<tr><td>フォントを大きく</td><td></td><td><code>View.LargerFont</code></td></tr>
+<tr><td>フォントを小さく</td><td></td><td><code>View.SmallerFont</code></td></tr>
+<tr><td>アウトライン(切り替え)</td><td></td><td><code>View.ToggleOutline</code></td></tr>
+</tbody>
+</table>
+</div>
+<h2 id="tools">ツール</h2>
+<div class="table">
+<table class="commands">
+<thead><tr><th>機能</th><th>キー</th><th>識別名</th></tr></thead>
+<tbody>
+<tr><td>キーマクロ ▸ 記録開始</td><td><kbd>Shift+Ctrl+M</kbd></td><td><code>Tools.KeyMacroRecord</code></td></tr>
+<tr><td>キーマクロ ▸ 実行</td><td><kbd>Shift+Ctrl+L</kbd></td><td><code>Tools.KeyMacroRun</code></td></tr>
+<tr><td>キーマクロ ▸ 保存</td><td><kbd>Ctrl+M</kbd></td><td><code>Tools.KeyMacroSave</code></td></tr>
+<tr><td>キーマクロ ▸ 読み込み</td><td><kbd>Ctrl+L</kbd></td><td><code>Tools.KeyMacroLoad</code></td></tr>
+<tr><td>入力補完</td><td><kbd>Ctrl+Space</kbd> <kbd>Ctrl+/</kbd></td><td><code>Tools.AutoComplete</code></td></tr>
+<tr><td>ファイルを比較</td><td><kbd>Ctrl+Enter</kbd></td><td><code>Tools.CompareFiles</code></td></tr>
+<tr><td>差分を表示</td><td></td><td><code>Tools.ShowDifferences</code></td></tr>
+<tr><td>差分の表示を消す</td><td></td><td><code>Tools.ClearDifferences</code></td></tr>
+<tr><td>外部コマンドを実行</td><td><kbd>Ctrl+F5</kbd></td><td><code>Tools.ExternalCommand</code></td></tr>
+<tr><td>SQL*Plus で実行</td><td></td><td><code>Tools.RunInSqlPlus</code></td></tr>
+<tr><td>SQL*Plus に切り替え</td><td><kbd>Shift+F11</kbd></td><td><code>Tools.SwitchToSqlPlus</code></td></tr>
+<tr><td>共通設定</td><td><kbd>Ctrl+6</kbd></td><td><code>Tools.CommonSettings</code></td></tr>
+<tr><td>タイプ別設定一覧</td><td><kbd>Ctrl+4</kbd></td><td><code>Tools.FileTypeList</code></td></tr>
+<tr><td>タイプ別設定</td><td><kbd>Ctrl+5</kbd></td><td><code>Tools.FileTypeSettings</code></td></tr>
+<tr><td>フォント</td><td><kbd>Ctrl+7</kbd></td><td><code>Tools.FontSettings</code></td></tr>
+<tr><td>履歴の管理</td><td></td><td><code>Tools.ManageHistory</code></td></tr>
+<tr><td>プロファイルマネージャ</td><td></td><td><code>Tools.ProfileManager</code></td></tr>
+<tr><td>キー割り当て一覧をコピー</td><td><kbd>Ctrl+Q</kbd></td><td><code>Tools.CopyKeyBindings</code></td></tr>
+</tbody>
+</table>
+</div>
+<h2 id="window">ウィンドウ</h2>
+<div class="table">
+<table class="commands">
+<thead><tr><th>機能</th><th>キー</th><th>識別名</th></tr></thead>
+<tbody>
+<tr><td>次のウィンドウ</td><td><kbd>Ctrl+Tab</kbd></td><td><code>Window.NextWindow</code></td></tr>
+<tr><td>前のウィンドウ</td><td><kbd>Shift+Ctrl+Tab</kbd></td><td><code>Window.PreviousWindow</code></td></tr>
+<tr><td>ウィンドウの一覧</td><td></td><td><code>Window.WindowList</code></td></tr>
+<tr><td>ウィンドウの管理</td><td></td><td><code>Window.ManageWindows</code></td></tr>
+<tr><td>アウトプット</td><td></td><td><code>Window.Output</code></td></tr>
+<tr><td>重ねて表示</td><td><kbd>Ctrl+Alt+E</kbd></td><td><code>Window.Cascade</code></td></tr>
+<tr><td>上下に並べて表示</td><td><kbd>Ctrl+Alt+H</kbd></td><td><code>Window.TileStacked</code></td></tr>
+<tr><td>左右に並べて表示</td><td><kbd>Ctrl+Alt+T</kbd></td><td><code>Window.TileSideBySide</code></td></tr>
+<tr><td>縦方向に最大化</td><td><kbd>Shift+Ctrl+Alt+↑</kbd></td><td><code>Window.MaximizeVertically</code></td></tr>
+<tr><td>横方向に最大化</td><td><kbd>Shift+Ctrl+Alt+→</kbd></td><td><code>Window.MaximizeHorizontally</code></td></tr>
+<tr><td>すべて最小化</td><td><kbd>Shift+Ctrl+Alt+↓</kbd></td><td><code>Window.MinimizeAll</code></td></tr>
+<tr><td>常に手前に表示</td><td></td><td><code>Window.AlwaysOnTop</code></td></tr>
+<tr><td>タブ ▸ グループ化</td><td></td><td><code>Window.GroupWindows</code></td></tr>
+<tr><td>タブ ▸ 左のタブをすべて閉じる</td><td></td><td><code>Window.CloseTabsLeft</code></td></tr>
+<tr><td>タブ ▸ 右のタブをすべて閉じる</td><td></td><td><code>Window.CloseTabsRight</code></td></tr>
+<tr><td>タブ ▸ 次のグループ</td><td></td><td><code>Window.NextGroup</code></td></tr>
+<tr><td>タブ ▸ 前のグループ</td><td></td><td><code>Window.PreviousGroup</code></td></tr>
+<tr><td>タブ ▸ タブを左へ移動</td><td></td><td><code>Window.MoveTabLeft</code></td></tr>
+<tr><td>タブ ▸ タブを右へ移動</td><td></td><td><code>Window.MoveTabRight</code></td></tr>
+<tr><td>タブ ▸ 新しいグループに分ける</td><td></td><td><code>Window.MoveToNewGroup</code></td></tr>
+<tr><td>タブ ▸ 前のグループへ移す</td><td></td><td><code>Window.MoveToPreviousGroup</code></td></tr>
+<tr><td>タブ ▸ 次のグループへ移す</td><td></td><td><code>Window.MoveToNextGroup</code></td></tr>
+<tr><td>すべて閉じる</td><td><kbd>Shift+Alt+F4</kbd></td><td><code>Window.CloseAll</code></td></tr>
+<tr><td>このウィンドウ以外を閉じる</td><td></td><td><code>Window.CloseOthers</code></td></tr>
+</tbody>
+</table>
+</div>
+<h2 id="help">ヘルプ</h2>
+<div class="table">
+<table class="commands">
+<thead><tr><th>機能</th><th>キー</th><th>識別名</th></tr></thead>
+<tbody>
+<tr><td>ヘルプの目次</td><td><kbd>Alt+F1</kbd></td><td><code>Help.Contents</code></td></tr>
+<tr><td>ヘルプのキーワード検索</td><td><kbd>Shift+Alt+F1</kbd></td><td><code>Help.Search</code></td></tr>
+<tr><td>コマンド一覧</td><td></td><td><code>Help.CommandList</code></td></tr>
+<tr><td>外部ヘルプ</td><td><kbd>Ctrl+F1</kbd></td><td><code>Help.ExternalHelp</code></td></tr>
+<tr><td>外部 HTML ヘルプ</td><td><kbd>F1</kbd></td><td><code>Help.ExternalHtmlHelp</code></td></tr>
+<tr><td>バージョン情報</td><td><kbd>Shift+Ctrl+F1</kbd></td><td><code>Help.About</code></td></tr>
+<tr><td>説明をコピー</td><td></td><td><code>Help.CopyKeywordHelp</code></td></tr>
+<tr><td>辞書を開く</td><td></td><td><code>Help.OpenKeywordDictionary</code></td></tr>
+</tbody>
+</table>
+</div>
+<h2 id="menu">メニュー</h2>
+<div class="table">
+<table class="commands">
+<thead><tr><th>機能</th><th>キー</th><th>識別名</th></tr></thead>
+<tbody>
+<tr><td>右クリックメニュー</td><td><kbd>Apps</kbd>（Shift・Ctrl・Alt を足しても同じ） <kbd>右クリック</kbd>（Shift・Ctrl・Alt を足しても同じ）</td><td><code>Menu.ContextMenu</code></td></tr>
+<tr><td>タブメニュー</td><td><kbd>Shift+Ctrl+4</kbd></td><td><code>Menu.TabMenu</code></td></tr>
+<tr><td>メニュー1</td><td><kbd>Alt+1</kbd></td><td><code>Menu.Menu1</code></td></tr>
+<tr><td>メニュー2</td><td><kbd>Alt+2</kbd></td><td><code>Menu.Menu2</code></td></tr>
+<tr><td>メニュー3</td><td><kbd>Alt+3</kbd></td><td><code>Menu.Menu3</code></td></tr>
+<tr><td>メニュー4</td><td><kbd>Alt+4</kbd></td><td><code>Menu.Menu4</code></td></tr>
+<tr><td>メニュー5</td><td><kbd>Alt+5</kbd></td><td><code>Menu.Menu5</code></td></tr>
+<tr><td>メニュー6</td><td><kbd>Alt+6</kbd></td><td><code>Menu.Menu6</code></td></tr>
+<tr><td>メニュー7</td><td><kbd>Alt+7</kbd></td><td><code>Menu.Menu7</code></td></tr>
+<tr><td>メニュー8</td><td><kbd>Alt+8</kbd></td><td><code>Menu.Menu8</code></td></tr>
+<tr><td>メニュー9</td><td><kbd>Alt+9</kbd></td><td><code>Menu.Menu9</code></td></tr>
+<tr><td>メニュー10</td><td><kbd>Alt+0</kbd></td><td><code>Menu.Menu10</code></td></tr>
+<tr><td>メニュー11</td><td><kbd>Shift+Alt+1</kbd></td><td><code>Menu.Menu11</code></td></tr>
+<tr><td>メニュー12</td><td><kbd>Shift+Alt+2</kbd></td><td><code>Menu.Menu12</code></td></tr>
+<tr><td>メニュー13</td><td><kbd>Shift+Alt+3</kbd></td><td><code>Menu.Menu13</code></td></tr>
+<tr><td>メニュー14</td><td><kbd>Shift+Alt+4</kbd></td><td><code>Menu.Menu14</code></td></tr>
+<tr><td>メニュー15</td><td><kbd>Shift+Alt+5</kbd></td><td><code>Menu.Menu15</code></td></tr>
+<tr><td>メニュー16</td><td><kbd>Shift+Alt+6</kbd></td><td><code>Menu.Menu16</code></td></tr>
+<tr><td>メニュー17</td><td><kbd>Shift+Alt+7</kbd></td><td><code>Menu.Menu17</code></td></tr>
+<tr><td>メニュー18</td><td><kbd>Shift+Alt+8</kbd></td><td><code>Menu.Menu18</code></td></tr>
+<tr><td>メニュー19</td><td><kbd>Shift+Alt+9</kbd></td><td><code>Menu.Menu19</code></td></tr>
+<tr><td>メニュー20</td><td><kbd>Shift+Alt+0</kbd></td><td><code>Menu.Menu20</code></td></tr>
+<tr><td>メニュー21</td><td><kbd>Shift+Ctrl+1</kbd></td><td><code>Menu.Menu21</code></td></tr>
+<tr><td>メニュー22</td><td></td><td><code>Menu.Menu22</code></td></tr>
+<tr><td>メニュー23</td><td><kbd>Shift+Ctrl+3</kbd></td><td><code>Menu.Menu23</code></td></tr>
+</tbody>
+</table>
+</div>
+<h2 id="table">表形式表示</h2>
+<div class="table">
+<table class="commands">
+<thead><tr><th>機能</th><th>キー</th><th>識別名</th></tr></thead>
+<tbody>
+<tr><td>表 ▸ 行か列を挿入</td><td><kbd>Ctrl+Num +</kbd> <kbd>Shift+Ctrl+=</kbd> <kbd>Shift+Ctrl+Num +</kbd></td><td><code>Table.InsertRowsOrColumns</code></td></tr>
+<tr><td>表 ▸ 行か列を削除</td><td><kbd>Ctrl+-</kbd> <kbd>Ctrl+Num -</kbd></td><td><code>Table.DeleteRowsOrColumns</code></td></tr>
+<tr><td>セルの移動 ▸ 左へ</td><td><kbd>←</kbd></td><td><code>Table.CellLeft</code></td></tr>
+<tr><td>セルの移動 ▸ 右へ</td><td><kbd>→</kbd></td><td><code>Table.CellRight</code></td></tr>
+<tr><td>セルの移動 ▸ 上へ</td><td><kbd>↑</kbd></td><td><code>Table.CellUp</code></td></tr>
+<tr><td>セルの移動 ▸ 下へ</td><td><kbd>↓</kbd></td><td><code>Table.CellDown</code></td></tr>
+<tr><td>セルの移動 ▸ 左端へ</td><td><kbd>Ctrl+←</kbd></td><td><code>Table.CellLeftEdge</code></td></tr>
+<tr><td>セルの移動 ▸ 右端へ</td><td><kbd>Ctrl+→</kbd></td><td><code>Table.CellRightEdge</code></td></tr>
+<tr><td>セルの移動 ▸ 上端へ</td><td><kbd>Ctrl+↑</kbd></td><td><code>Table.CellTopEdge</code></td></tr>
+<tr><td>セルの移動 ▸ 下端へ</td><td><kbd>Ctrl+↓</kbd></td><td><code>Table.CellBottomEdge</code></td></tr>
+<tr><td>セルの移動 ▸ 行の先頭へ</td><td><kbd>Home</kbd></td><td><code>Table.CellRowStart</code></td></tr>
+<tr><td>セルの移動 ▸ 表の先頭へ</td><td><kbd>Ctrl+Home</kbd></td><td><code>Table.CellTableStart</code></td></tr>
+<tr><td>セルの移動 ▸ 表の末尾へ</td><td><kbd>Ctrl+End</kbd></td><td><code>Table.CellTableEnd</code></td></tr>
+<tr><td>セルの移動 ▸ 前のページへ</td><td><kbd>PageUp</kbd></td><td><code>Table.CellPageUp</code></td></tr>
+<tr><td>セルの移動 ▸ 次のページへ</td><td><kbd>PageDown</kbd></td><td><code>Table.CellPageDown</code></td></tr>
+<tr><td>セルの移動 ▸ 左のページへ</td><td><kbd>Alt+PageUp</kbd></td><td><code>Table.CellPageLeft</code></td></tr>
+<tr><td>セルの移動 ▸ 右のページへ</td><td><kbd>Alt+PageDown</kbd></td><td><code>Table.CellPageRight</code></td></tr>
+<tr><td>セルの移動 ▸ 次のセルへ(Enter)</td><td><kbd>Enter</kbd></td><td><code>Table.CellNextEnter</code></td></tr>
+<tr><td>セルの移動 ▸ 前のセルへ(Enter)</td><td><kbd>Shift+Enter</kbd></td><td><code>Table.CellPreviousEnter</code></td></tr>
+<tr><td>セルの移動 ▸ 次のセルへ(Tab)</td><td><kbd>Tab</kbd></td><td><code>Table.CellNextTab</code></td></tr>
+<tr><td>セルの移動 ▸ 前のセルへ(Tab)</td><td><kbd>Shift+Tab</kbd></td><td><code>Table.CellPreviousTab</code></td></tr>
+<tr><td>セルの選択を広げる ▸ 左へ</td><td><kbd>Shift+←</kbd></td><td><code>Table.ExtendLeft</code></td></tr>
+<tr><td>セルの選択を広げる ▸ 右へ</td><td><kbd>Shift+→</kbd></td><td><code>Table.ExtendRight</code></td></tr>
+<tr><td>セルの選択を広げる ▸ 上へ</td><td><kbd>Shift+↑</kbd></td><td><code>Table.ExtendUp</code></td></tr>
+<tr><td>セルの選択を広げる ▸ 下へ</td><td><kbd>Shift+↓</kbd></td><td><code>Table.ExtendDown</code></td></tr>
+<tr><td>セルの選択を広げる ▸ 左端へ</td><td><kbd>Shift+Ctrl+←</kbd></td><td><code>Table.ExtendLeftEdge</code></td></tr>
+<tr><td>セルの選択を広げる ▸ 右端へ</td><td><kbd>Shift+Ctrl+→</kbd></td><td><code>Table.ExtendRightEdge</code></td></tr>
+<tr><td>セルの選択を広げる ▸ 上端へ</td><td><kbd>Shift+Ctrl+↑</kbd></td><td><code>Table.ExtendTopEdge</code></td></tr>
+<tr><td>セルの選択を広げる ▸ 下端へ</td><td><kbd>Shift+Ctrl+↓</kbd></td><td><code>Table.ExtendBottomEdge</code></td></tr>
+<tr><td>セルの選択を広げる ▸ 行の先頭へ</td><td><kbd>Shift+Home</kbd></td><td><code>Table.ExtendRowStart</code></td></tr>
+<tr><td>セルの選択を広げる ▸ 表の先頭へ</td><td><kbd>Shift+Ctrl+Home</kbd></td><td><code>Table.ExtendTableStart</code></td></tr>
+<tr><td>セルの選択を広げる ▸ 表の末尾へ</td><td><kbd>Shift+Ctrl+End</kbd></td><td><code>Table.ExtendTableEnd</code></td></tr>
+<tr><td>セルの選択を広げる ▸ 前のページへ</td><td><kbd>Shift+PageUp</kbd></td><td><code>Table.ExtendPageUp</code></td></tr>
+<tr><td>セルの選択を広げる ▸ 次のページへ</td><td><kbd>Shift+PageDown</kbd></td><td><code>Table.ExtendPageDown</code></td></tr>
+<tr><td>セルの選択を広げる ▸ 左のページへ</td><td><kbd>Shift+Alt+PageUp</kbd></td><td><code>Table.ExtendPageLeft</code></td></tr>
+<tr><td>セルの選択を広げる ▸ 右のページへ</td><td><kbd>Shift+Alt+PageDown</kbd></td><td><code>Table.ExtendPageRight</code></td></tr>
+<tr><td>表 ▸ 列を選ぶ</td><td><kbd>Ctrl+Space</kbd></td><td><code>Table.SelectColumn</code></td></tr>
+<tr><td>表 ▸ 行を選ぶ</td><td><kbd>Shift+Space</kbd></td><td><code>Table.SelectRow</code></td></tr>
+<tr><td>表 ▸ 表の全体を選ぶ</td><td><kbd>Ctrl+A</kbd></td><td><code>Table.SelectAll</code></td></tr>
+<tr><td>表 ▸ 選択を解く</td><td><kbd>Esc</kbd></td><td><code>Table.ClearSelection</code></td></tr>
+<tr><td>表 ▸ セルを編集</td><td><kbd>F2</kbd></td><td><code>Table.EditCell</code></td></tr>
+<tr><td>表 ▸ 空にして入力</td><td><kbd>Backspace</kbd></td><td><code>Table.ClearAndType</code></td></tr>
+<tr><td>表 ▸ セルの値を消す</td><td><kbd>Delete</kbd></td><td><code>Table.ClearCells</code></td></tr>
+</tbody>
+</table>
+</div>
+<!-- generated:end -->
+</main>
+</body>
+</html>

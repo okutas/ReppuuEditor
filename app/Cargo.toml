@@ -1,0 +1,35 @@
+# 烈風エディタのワークスペース。
+[workspace]
+resolver = "3"
+members = ["crates/*"]
+
+[workspace.package]
+version = "1.0.0"
+edition = "2024"
+publish = false
+
+# 全クレート共通の lint。unsafe ブロックには安全性の根拠を `// SAFETY:` で記述する
+[workspace.lints.clippy]
+undocumented_unsafe_blocks = "warn"
+
+[workspace.dependencies]
+winit = { version = "0.30", default-features = false }
+raw-window-handle = { version = "0.6", default-features = false }
+unicode-width = { version = "0.2", default-features = false }
+unicode-segmentation = { version = "1", default-features = false }
+encoding_rs = { version = "0.8", default-features = false }
+memchr = { version = "2", default-features = false }
+# 正規表現。高速化用の perf は追加しない。Unicode 機能は search 側で有効にする
+fancy-regex = { version = "0.14", default-features = false }
+# 使用する API の features は各クレート側で追加する
+windows = { version = "0.62", default-features = false }
+# #[implement] が生成するコードが直接参照するため(windows の依存に含まれるためサイズ増はない)
+windows-core = { version = "0.62", default-features = false }
+
+# 実行ファイルを小さくするための設定
+[profile.release]
+opt-level = "z"
+lto = true
+codegen-units = 1
+panic = "abort"
+strip = true

@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>文字コードと改行 - 烈風エディタ ヘルプ</title>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="top">
+<nav>
+<span class="product">烈風エディタ ヘルプ</span>
+<a href="index.html">目次</a>
+<a href="search.html">キーワード検索</a>
+<a href="commands.html">コマンド一覧</a>
+</nav>
+</header>
+<main>
+<h1>文字コードと改行</h1>
+<p>文字コードは、文字をファイルに書くときの決まりです。開くときの決まりが違うと文字化けします。ここでは、文字コードと改行コードの調べ方と変え方を説明します。</p>
+<!-- generated:begin -->
+<nav class="toc">
+<p>このページの内容</p>
+<ul>
+<li><a href="#see">今の文字コードを見る</a></li>
+<li><a href="#garbled">文字化けを直す</a></li>
+<li><a href="#auto">自動の判別</a></li>
+<li><a href="#change">文字コードを変えて保存する</a></li>
+<li><a href="#list">使える文字コード</a></li>
+<li><a href="#eol">改行コード</a></li>
+<li><a href="#convert">選んだ文字だけを変換する</a></li>
+<li><a href="#gaiji">外字と特別な漢字</a></li>
+</ul>
+</nav>
+<!-- generated:end -->
+
+<h2 id="see">今の文字コードを見る</h2>
+<p>ステータスバーの右に、「UTF-8」「SJIS」などの文字コードと、「CRLF」などの改行コードが出ています。「BOM付」と出ているときは、ファイルの先頭に BOM という印が付いています。</p>
+
+<h2 id="garbled">文字化けを直す</h2>
+<ol>
+<li>「ファイル ▸ 開き直す」を開きます。</li>
+<li>正しそうな文字コードを選びます。日本語の古いファイルなら「SJIS」（<kbd>Ctrl+Alt+F12</kbd>）、新しいファイルや Web のファイルなら「UTF-8」（<kbd>Ctrl+Alt+F8</kbd>）を試してください。</li>
+<li>読めるようになるまで、ほかの文字コードも試します。</li>
+</ol>
+<p class="note">文字化けしたまま文字を直して保存しないでください。先に開き直してから直します。</p>
+
+<h2 id="auto">自動の判別</h2>
+<p>ファイルを開くとき、文字コードは中身から自動で決めます。英数字だけのファイルは、どの文字コードでも同じなので UTF-8 とみなします。短いファイルでは、間違えることもあります。</p>
+<p>前に開いたときと違う文字コードに決まったときは、どちらで開くかを聞きます。「開く」の画面の「文字コードセット」で、はじめから文字コードを決めて開くこともできます。</p>
+
+<h2 id="change">文字コードを変えて保存する</h2>
+<div class="table">
+<table>
+<thead><tr><th>したいこと</th><th>操作</th></tr></thead>
+<tbody>
+<tr><td>同じファイルのまま、文字コードを変える</td><td>「ファイル ▸ 文字コードを指定...」か、ステータスバーの文字コードをダブルクリックして選び、上書き保存する</td></tr>
+<tr><td>別のファイルとして保存する</td><td>「ファイル ▸ 名前を付けて保存...」（<kbd>Shift+Ctrl+S</kbd>）の「文字コードセット」で選ぶ</td></tr>
+</tbody>
+</table>
+</div>
+<p>選んだ文字コードで書けない文字があるときは、保存する前に、最初の場所を示して確認します。「はい」を選ぶと、その文字は「?」になります。「キャンセル」を選ぶと、保存せずにその場所へ移ります。</p>
+
+<h2 id="list">使える文字コード</h2>
+<div class="table">
+<table>
+<thead><tr><th>名前</th><th>説明</th><th>BOM</th></tr></thead>
+<tbody>
+<tr><td>UTF-8</td><td>今いちばん広く使われています。世界中の文字を書けます</td><td>付けられる</td></tr>
+<tr><td>SJIS</td><td>日本語の Windows で昔から使われています。Shift_JIS とも呼びます</td><td>—</td></tr>
+<tr><td>EUC-JP</td><td>UNIX で使われていた日本語の文字コードです</td><td>—</td></tr>
+<tr><td>JIS</td><td>メールで使われていた日本語の文字コードです</td><td>—</td></tr>
+<tr><td>UTF-16・UTF-16BE</td><td>一部の Windows のファイルで使われています</td><td>付けられる</td></tr>
+<tr><td>Latin1</td><td>英語や西ヨーロッパの言葉の文字コードです。自動では選ばれません</td><td>—</td></tr>
+<tr><td>CESU-8・UTF-7</td><td>一部のソフトが使う特別な文字コードです</td><td>付けられる</td></tr>
+<tr><td>コードページ...</td><td>そのほかの言葉の文字コードを、Windows にある一覧から選びます</td><td>—</td></tr>
+</tbody>
+</table>
+</div>
+<p>新しい文書の文字コードは、<a href="type-window.html#encoding">タイプ別設定の「ウィンドウ」</a>で決めます。</p>
+
+<h2 id="eol">改行コード</h2>
+<p>行の終わりの印には、CRLF（Windows）・LF（UNIX や Mac）・CR（古い Mac）の 3 種類があります。本文の改行の印は、CRLF が「↵」、LF が「↓」、CR が「←」の形です。</p>
+<div class="table">
+<table>
+<thead><tr><th>したいこと</th><th>操作</th></tr></thead>
+<tbody>
+<tr><td>ファイル全体の改行を変える</td><td>「ファイル ▸ 名前を付けて保存...」の「改行コード」で選んで保存する</td></tr>
+<tr><td>これから <kbd>Enter</kbd> で入る改行だけを変える</td><td>「編集 ▸ 入力の改行コード」か、ステータスバーの改行コードを右クリック</td></tr>
+</tbody>
+</table>
+</div>
+<p>1 つのファイルに種類の違う改行が混ざっていると、ステータスバーに「CRLF(混在)」のように出ます。保存するとき、1 つにそろえるかを聞きます。「いいえ」を選ぶと、混ざったまま保存します。</p>
+
+<h2 id="convert">選んだ文字だけを変換する</h2>
+<p>ファイルの一部だけが文字化けしているときは、その部分を選んで「編集 ▸ 変換 ▸ 文字コード変換」を使います。まず「自動判別して SJIS に」（<kbd>Alt+F12</kbd>）を試してください。メールの添付の中身を取り出す「Base64 をデコードして保存...」「uudecode して保存...」もここにあります。</p>
+
+<h2 id="gaiji">外字と特別な漢字</h2>
+<p>SJIS のファイルの外字は、パソコンに登録してある字の形で出ます。そのまま保存しても、元の値は変わりません。EUC-JP や JIS に変えて保存すると外字は消えるので、保存の前に確認が出ます。</p>
+</main>
+</body>
+</html>

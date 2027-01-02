@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Grep と Grep 置換 - 烈風エディタ ヘルプ</title>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="top">
+<nav>
+<span class="product">烈風エディタ ヘルプ</span>
+<a href="index.html">目次</a>
+<a href="search.html">キーワード検索</a>
+<a href="commands.html">コマンド一覧</a>
+</nav>
+</header>
+<main>
+<h1>Grep と Grep 置換</h1>
+<p>Grep（グレップ）は、フォルダーの中のファイルをまとめて探す機能です。Grep 置換は、見つけた文字をまとめて置き換えます。</p>
+<!-- generated:begin -->
+<nav class="toc">
+<p>このページの内容</p>
+<ul>
+<li><a href="#grep">Grep で探す</a></li>
+<li><a href="#result">結果の見方</a></li>
+<li><a href="#files">ファイルとフォルダーの書き方</a></li>
+<li><a href="#options">そのほかの項目</a></li>
+<li><a href="#replace">Grep 置換</a></li>
+</ul>
+</nav>
+<!-- generated:end -->
+
+<h2 id="grep">Grep で探す</h2>
+<ol>
+<li>「検索 ▸ Grep...」（<kbd>Ctrl+G</kbd>）で、パネルを出します。</li>
+<li>「条件」に探す文字、「検索場所」に探すフォルダーを入れます。「...」でフォルダーを選べます。「現フォルダー」を押すと、今のファイルのあるフォルダーになります。</li>
+<li>「対象ファイル」に、探すファイルの種類を書きます。すべてのファイルなら <code>*.*</code> です。</li>
+<li>「検索」を押すと、新しいウィンドウに結果が出ます。</li>
+</ol>
+<p>探している間は、結果のウィンドウで <kbd>Esc</kbd> を押すと止まります。</p>
+
+<h2 id="result">結果の見方</h2>
+<p>はじめの形では、1 行に 1 つずつ、次のように出ます。</p>
+<pre>C:\work\memo.txt(12,5)  [UTF-8]: 見つけた行の中身</pre>
+<p>かっこの中は、行と桁です。この行をダブルクリックするか <kbd>Enter</kbd> を押すと、そのファイルのその場所が開きます。「移動 ▸ タグジャンプから戻る」（<kbd>Shift+F12</kbd>）で、結果に戻ります。</p>
+
+<h2 id="files">ファイルとフォルダーの書き方</h2>
+<div class="table">
+<table>
+<thead><tr><th>欄</th><th>書き方</th><th>例</th></tr></thead>
+<tbody>
+<tr><td>検索場所</td><td>いくつも書くときは <code>;</code> で区切る</td><td><code>C:\work;D:\data</code></td></tr>
+<tr><td>対象ファイル</td><td><code>*</code> は何文字でも、<code>?</code> は 1 文字。いくつも書くときは空白か <code>;</code> で区切る</td><td><code>*.txt *.md</code></td></tr>
+<tr><td>除外ファイル</td><td>探さないファイル。<code>;</code> で区切る</td><td><code>*.bak;*.log</code></td></tr>
+<tr><td>除外フォルダー</td><td>中を探さないフォルダーの名前。<code>;</code> で区切る</td><td><code>.git;node_modules</code></td></tr>
+</tbody>
+</table>
+</div>
+<ul>
+<li>「除外ファイル」の横の「正規表現」にチェックを付けると、フルパスに当てる正規表現で書けます。</li>
+<li>「条件」を空にして探すと、中身を見ずに、当てはまるファイルのパスだけを一覧にします。</li>
+<li>画像やプログラムなど、文字でないファイルは自動で飛ばします。</li>
+</ul>
+
+<h2 id="options">そのほかの項目</h2>
+<div class="table">
+<table>
+<thead><tr><th>項目</th><th>働き</th></tr></thead>
+<tbody>
+<tr><td>このファイルだけを検索</td><td>今のファイルだけを探します。保存していない変更は、探す対象になりません</td></tr>
+<tr><td>サブフォルダーも検索</td><td>フォルダーの中のフォルダーも探します</td></tr>
+<tr><td>カレントフォルダーが初期値</td><td>次にパネルを出したとき、「検索場所」を今のファイルのあるフォルダーにします</td></tr>
+<tr><td>文字コードセット</td><td>普通は「自動選択」のままにします。見つかるはずの日本語が見つからないときは、ファイルの文字コードを選びます</td></tr>
+<tr><td>ファイル毎最初のみ検索</td><td>1 つのファイルで 1 つ見つけたら、次のファイルへ進みます</td></tr>
+<tr><td>結果出力</td><td>「該当行」は見つけた行、「該当部分」は見つけた文字だけ、「否該当行」は当てはまらない行を出します</td></tr>
+<tr><td>結果出力形式</td><td>「ノーマル」は 1 行ずつ、「ファイル毎」はファイルごとにまとめて、「結果のみ」は中身だけを出します。「結果のみ」では、ファイルを開けません</td></tr>
+<tr><td>フォルダー毎に表示・ベースフォルダー表示</td><td>フォルダーの名前を見出しにして、ファイルのパスを短く出します</td></tr>
+</tbody>
+</table>
+</div>
+
+<h2 id="replace">Grep 置換</h2>
+<p>「検索 ▸ Grep 置換...」で、いくつものファイルをまとめて置き換えます。</p>
+<p class="note"><strong>Grep 置換は「元に戻す」で戻せません。</strong>「バックアップ作成」を入にしておくと、書き換える前のファイルを <code>元の名前.bak</code> で残します。先に Grep で、置き換わる場所を確かめておくと安心です。</p>
+<ul>
+<li>確認の画面は出ません。「置換」を押すと、すぐに始まります。</li>
+<li>烈風エディタで開いていて、保存していない変更のあるファイルは書き換えません。</li>
+<li>読み取り専用などで書けなかったファイルは、飛ばして、結果の最後に出します。</li>
+<li>途中で止めたとき、もう書き換えたファイルはそのままです。</li>
+</ul>
+</main>
+</body>
+</html>

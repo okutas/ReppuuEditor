@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Comparing files - Reppuu Editor Help</title>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="top">
+<nav>
+<span class="product">Reppuu Editor Help</span>
+<a href="index.html">Contents</a>
+<a href="search.html">Search</a>
+<a href="commands.html">Command List</a>
+</nav>
+</header>
+<main>
+<h1>Comparing files</h1>
+<p>There are two ways to find out how two files differ. Use <b>Compare files</b> to find just the first place that differs, and <b>Show differences</b> to mark every line that differs.</p>
+<!-- generated:begin -->
+<nav class="toc">
+<p>On this page</p>
+<ul>
+<li><a href="#compare">Compare files</a></li>
+<li><a href="#diff">Show differences</a></li>
+<li><a href="#options">Ignore small differences</a></li>
+</ul>
+</nav>
+<!-- generated:end -->
+
+<h2 id="compare">Compare files</h2>
+<ol>
+<li>Open the two files you want to compare.</li>
+<li>In each window, put the cursor where you want to start comparing. To compare the whole files, press <kbd>Ctrl+Home</kbd> to go to the top.</li>
+<li>Choose <b>Tools ▸ Compare files...</b> (<kbd>Ctrl+Enter</kbd>), select the other file, and click <b>OK</b>.</li>
+</ol>
+<p>When a difference is found, the cursors in both windows move there. To find the next difference, put both cursors after the difference and compare again. If you select <b>Display side-by-side</b>, the two windows are placed next to each other.</p>
+
+<h2 id="diff">Show differences</h2>
+<ol>
+<li>Open one of the files.</li>
+<li>Choose <b>Tools ▸ Show differences...</b>.</li>
+<li>Select the other file. If it is open, use <b>Other Open Editor Files</b>. If it is not, use <b>Using External File</b>.</li>
+<li>Select <b>New File</b> if the current file is the newer one, or <b>Old File</b> if it is the older one, and click <b>OK</b>.</li>
+</ol>
+<p>The lines that differ in the current file are marked and colored.</p>
+<div class="table">
+<table>
+<thead><tr><th>Mark</th><th>Meaning when New File is selected</th><th>Meaning when Old File is selected</th></tr></thead>
+<tbody>
+<tr><td>＋</td><td>A line that was added in the current file</td><td>—</td></tr>
+<tr><td>－</td><td>—</td><td>A line that is gone from the other file</td></tr>
+<tr><td>！</td><td>A line that was changed</td><td>A line that was changed</td></tr>
+<tr><td>↑, ↓</td><td>A place where lines were removed</td><td>A place where lines were added in the other file</td></tr>
+</tbody>
+</table>
+</div>
+<ul>
+<li>Go through the differences with <b>Go ▸ Next difference</b> and <b>Previous difference</b>.</li>
+<li>Remove the marks with <b>Tools ▸ Clear differences</b>.</li>
+<li>The files are not compared again automatically when you edit. Choose <b>Show differences...</b> again.</li>
+<li>If you choose the current file itself under <b>Using External File</b>, you can see what has changed since you last saved.</li>
+</ul>
+
+<h2 id="options">Ignore small differences</h2>
+<p>You can select these in the dialog for <b>Show differences</b>.</p>
+<div class="table">
+<table>
+<thead><tr><th>Check box</th><th>What it does</th></tr></thead>
+<tbody>
+<tr><td>Case Insensitive</td><td>Treats "ABC" and "abc" as the same</td></tr>
+<tr><td>Ignore Whitespace</td><td>Ignores whether there are spaces or not</td></tr>
+<tr><td>Ignore diff in whitespace</td><td>Ignores differences in the number of spaces, and spaces at the end of lines</td></tr>
+<tr><td>Ignore Blank Lines</td><td>Does not mark places where only empty lines were added or removed</td></tr>
+<tr><td>Tab whitespace diff</td><td>Treats a tab and spaces of the same width as the same</td></tr>
+</tbody>
+</table>
+</div>
+<p>Neither way of comparing checks for differences in line endings (such as CRLF and LF).</p>
+</main>
+</body>
+</html>

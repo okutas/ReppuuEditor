@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>表示 - 烈風エディタ ヘルプ</title>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="top">
+<nav>
+<span class="product">烈風エディタ ヘルプ</span>
+<a href="index.html">目次</a>
+<a href="search.html">キーワード検索</a>
+<a href="commands.html">コマンド一覧</a>
+</nav>
+</header>
+<main>
+<h1>表示</h1>
+<p>折り返し、画面の分割、行番号などの出し方と、文字の大きさや明るさの変え方を説明します。</p>
+<!-- generated:begin -->
+<nav class="toc">
+<p>このページの内容</p>
+<ul>
+<li><a href="#wrap">折り返し</a></li>
+<li><a href="#split">画面を分ける</a></li>
+<li><a href="#marks">行番号・ルーラー・記号</a></li>
+<li><a href="#zoom">文字の大きさとフォント</a></li>
+<li><a href="#theme">明るい画面・暗い画面</a></li>
+<li><a href="#minimap">ミニマップ</a></li>
+<li><a href="#bars">画面に出す帯</a></li>
+<li><a href="#status">ステータスバーの見方</a></li>
+</ul>
+</nav>
+<!-- generated:end -->
+
+<h2 id="wrap">折り返し</h2>
+<p>長い行を、画面の中で次の行に送ります。ファイルの中身は変わりません。「表示 ▸ 折り返し」で選びます。</p>
+<div class="table">
+<table>
+<thead><tr><th>項目</th><th>キー</th><th>動き</th></tr></thead>
+<tbody>
+<tr><td>折り返さない</td><td><kbd>Ctrl+Alt+X</kbd></td><td>長い行は、横に動かして読みます</td></tr>
+<tr><td>指定の桁で折り返す</td><td><kbd>Ctrl+Alt+S</kbd></td><td>決めた桁数で折り返します</td></tr>
+<tr><td>ウィンドウの幅で折り返す</td><td><kbd>Ctrl+Alt+W</kbd></td><td>ウィンドウの大きさに合わせて折り返します</td></tr>
+<tr><td>折り返し桁数を切り替え</td><td><kbd>Ctrl+Alt+U</kbd></td><td>ウィンドウの幅、いちばん長い桁、設定の桁数を順に切り替えます</td></tr>
+</tbody>
+</table>
+</div>
+<p>メニューとキーで変えたものは、今の文書だけに効きます。いつもの折り返し方と桁数、「。」や「）」を行の先頭に置かない決まり（禁則）は、<a href="type-screen.html">タイプ別設定の「スクリーン」</a>で決めます。</p>
+
+<h2 id="split">画面を分ける</h2>
+<p>1 つの文書の、離れた 2 か所を並べて見られます。</p>
+<div class="table">
+<table>
+<thead><tr><th>分け方</th><th>操作</th></tr></thead>
+<tbody>
+<tr><td>上下</td><td>表示 ▸ 分割 ▸ 上下に分割（<kbd>F4</kbd>）</td></tr>
+<tr><td>左右</td><td>表示 ▸ 分割 ▸ 左右に分割（<kbd>Shift+F4</kbd>）</td></tr>
+<tr><td>4 つ</td><td>表示 ▸ 分割 ▸ 縦横に分割（<kbd>Shift+Ctrl+;</kbd>）</td></tr>
+</tbody>
+</table>
+</div>
+<ul>
+<li>もう一度同じ操作をすると、元に戻ります。</li>
+<li>境目をドラッグすると、大きさを変えられます。境目をダブルクリックすると、分けるのをやめます。</li>
+<li>となりの画面へは、クリックか <kbd>Ctrl+Tab</kbd> で移ります。</li>
+<li>左右に並べた画面は、はじめは一緒に上下に動きます。別々に動かしたいときは、<a href="settings-window.html#split">共通設定の「ウィンドウ」</a>で「垂直スクロールを同期する」を切にします。</li>
+</ul>
+
+<h2 id="marks">行番号・ルーラー・記号</h2>
+<p>行番号、ルーラー、タブや改行の印、カーソル行の下線などは、ファイルの種類ごとに出す・出さないを決めます。<a href="type-color.html#colors">タイプ別設定の「カラー」</a>の一覧で、項目の左のチェックを切り替えてください。</p>
+<div class="table">
+<table>
+<thead><tr><th>印</th><th>意味</th></tr></thead>
+<tbody>
+<tr><td><code>^</code></td><td>タブ</td></tr>
+<tr><td>□</td><td>全角の空白</td></tr>
+<tr><td>↵・↓・←</td><td>改行。順に CRLF・LF・CR</td></tr>
+<tr><td>[EOF]</td><td>ファイルの終わり</td></tr>
+</tbody>
+</table>
+</div>
+<p>印は見えるだけで、ファイルには書かれません。</p>
+
+<h2 id="zoom">文字の大きさとフォント</h2>
+<ul>
+<li>少しの間だけ大きくするときは、<kbd>Ctrl</kbd> を押しながらホイールを回します。今のウィンドウだけに効き、ステータスバーに倍率が出ます。</li>
+<li>いつもの大きさとフォントは、「ツール ▸ フォント...」（<kbd>Ctrl+7</kbd>）で変えます。</li>
+<li>ファイルの種類ごとにフォントを変えるときや、文字と行の間をあけるときは、<a href="type-window.html#display">タイプ別設定の「ウィンドウ」</a>で決めます。</li>
+</ul>
+
+<h2 id="theme">明るい画面・暗い画面</h2>
+<p><a href="settings-window.html">共通設定の「ウィンドウ」</a>の「テーマ」で、ライト（明るい）・ダーク（暗い）・OS に従う、から選びます。色を細かく変えるときは、<a href="type-color.html">タイプ別設定の「カラー」</a>を使います。</p>
+
+<h2 id="minimap">ミニマップ</h2>
+<p>「表示 ▸ ミニマップ」で、本文の右に、文書の全体を小さくした図を出します。今見えている範囲に色が付きます。クリックすると、その場所へ移ります。マウスを乗せると、その行の中身が出ます。</p>
+
+<h2 id="bars">画面に出す帯</h2>
+<div class="table">
+<table>
+<thead><tr><th>帯</th><th>操作</th></tr></thead>
+<tbody>
+<tr><td>ツールバー</td><td>表示 ▸ ツールバー（<kbd>Ctrl+1</kbd>）</td></tr>
+<tr><td>ファンクションキー</td><td>表示 ▸ ファンクションキー（<kbd>Ctrl+2</kbd>）。<kbd>F1</kbd>〜<kbd>F12</kbd> の機能をボタンで出します</td></tr>
+<tr><td>ステータスバー</td><td>表示 ▸ ステータスバー（<kbd>Ctrl+3</kbd>）</td></tr>
+<tr><td>タブバー</td><td>表示 ▸ タブバー</td></tr>
+</tbody>
+</table>
+</div>
+
+<h2 id="status">ステータスバーの見方</h2>
+<p>右側に、左から順に次のものが出ます。</p>
+<div class="table">
+<table>
+<thead><tr><th>欄</th><th>中身</th><th>できること</th></tr></thead>
+<tbody>
+<tr><td>行・桁</td><td>カーソルの場所</td><td></td></tr>
+<tr><td>選択</td><td>選んでいる行の数と文字の数</td><td></td></tr>
+<tr><td>文字の値</td><td>カーソルの位置の文字の番号</td><td></td></tr>
+<tr><td>文字コード</td><td>UTF-8 など</td><td>ダブルクリックで変える</td></tr>
+<tr><td>改行コード</td><td>これから入る改行</td><td>右クリックで変える</td></tr>
+<tr><td>挿入・上書き</td><td>打った文字の入り方</td><td>ダブルクリックで切り替える</td></tr>
+</tbody>
+</table>
+</div>
+</main>
+</body>
+</html>

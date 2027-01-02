@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>共通設定: ステータスバー - 烈風エディタ ヘルプ</title>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="top">
+<nav>
+<span class="product">烈風エディタ ヘルプ</span>
+<a href="index.html">目次</a>
+<a href="search.html">キーワード検索</a>
+<a href="commands.html">コマンド一覧</a>
+</nav>
+</header>
+<main>
+<h1>共通設定: ステータスバー</h1>
+<p>ウィンドウの下のステータスバーに出す、文字コードの値と文字数の数え方を決めます。「ツール ▸ 共通設定...」（<kbd>Ctrl+6</kbd>）の「ステータスバー」で開きます。</p>
+<!-- generated:begin -->
+<h2 id="status-code">文字コードの表示</h2>
+<div class="table">
+<table class="settings">
+<thead><tr><th>項目</th><th>説明</th><th>はじめの値</th><th>設定ファイルのキー</th></tr></thead>
+<tbody>
+<tr><td>SJIS・Latin1 などの文字コード値を Unicode で表示</td><td>文字コードが SJIS や Latin1 などの文書で、カーソルの位置の文字の値を Unicode で出します。切のときは、その文字コードの値で出します。</td><td>切</td><td><code>status.unicode_sjis</code></td></tr>
+<tr><td>JIS の文字コード値を Unicode で表示</td><td>JIS の文書で、文字の値を Unicode で出します。</td><td>切</td><td><code>status.unicode_jis</code></td></tr>
+<tr><td>EUC の文字コード値を Unicode で表示</td><td>EUC の文書で、文字の値を Unicode で出します。</td><td>切</td><td><code>status.unicode_euc</code></td></tr>
+<tr><td>UTF-8・CESU-8 をコードポイントで表示</td><td>UTF-8 と CESU-8 の文書で、文字の値を <code>U+3042</code> のような番号で出します。切のときは、ファイルに書かれるバイトの並び（<code>E38182</code> など）で出します。</td><td>入</td><td><code>status.utf8_codepoint</code></td></tr>
+<tr><td>サロゲートペアをコードポイントで表示</td><td>絵文字など、UTF-16 で 2 つの値に分かれる文字を、1 つの番号で出します。すぐ上の項目が入のときだけ選べます。</td><td>入</td><td><code>status.surrogate_codepoint</code></td></tr>
+</tbody>
+</table>
+</div>
+<h2 id="status-count">文字数の表示</h2>
+<div class="table">
+<table class="settings">
+<thead><tr><th>項目</th><th>説明</th><th>はじめの値</th><th>設定ファイルのキー</th></tr></thead>
+<tbody>
+<tr><td>選択範囲をバイト数で表示　※高負荷のため非推奨</td><td>選んだ範囲の大きさを、文字数でなくバイト数で出します。広い範囲を選ぶと、数えるのに時間がかかります。「表示 ▸ 選択範囲をバイト数で数える」で、今のウィンドウだけ切り替えることもできます。</td><td>切</td><td><code>status.selection_bytes</code></td></tr>
+<tr><td>現在桁を、ルーラーの桁でなく文字数で表示</td><td>カーソルの桁を、行の先頭からの文字数で出します。切のときは、ルーラーと同じ桁（半角 1、全角 2）で出します。</td><td>切</td><td><code>status.column_by_char</code></td></tr>
+</tbody>
+</table>
+</div>
+<!-- generated:end -->
+</main>
+</body>
+</html>

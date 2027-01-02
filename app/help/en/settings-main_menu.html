@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Common settings: Main menu - Reppuu Editor Help</title>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="top">
+<nav>
+<span class="product">Reppuu Editor Help</span>
+<a href="index.html">Contents</a>
+<a href="search.html">Search</a>
+<a href="commands.html">Command List</a>
+</nav>
+</header>
+<main>
+<h1>Common settings: Main menu</h1>
+<p>Rearranges the menu at the top of the window to suit you. To open this page, choose <b>Tools ▸ Common settings...</b> (<kbd>Ctrl+6</kbd>) and select <b>Main menu</b>.</p>
+<!-- generated:begin -->
+<nav class="toc">
+<p>On this page</p>
+<ul>
+<li><a href="#main-menu">Main menu</a></li>
+<li><a href="#edit">Change the layout</a></li>
+<li><a href="#name">Names and access keys</a></li>
+<li><a href="#check">Check the layout</a></li>
+</ul>
+</nav>
+<h2 id="main-menu">Main menu</h2>
+<div class="table">
+<table class="settings">
+<thead><tr><th>Item</th><th>Description</th><th>Default</th><th>Settings file key</th></tr></thead>
+<tbody>
+<tr><td>Always show access keys in parentheses</td><td>Always adds the character for choosing a menu item to the end of the item in the form "(X)". When this is off, and the name of the item contains the character, that character is underlined instead.</td><td>On</td><td><code>menu.access_key_parentheses</code></td></tr>
+</tbody>
+</table>
+</div>
+<!-- generated:end -->
+
+<h2 id="edit">Change the layout</h2>
+<p><b>Function</b> on the left shows the commands you can add, and <b>Menu</b> on the right shows the current layout. Your changes take effect when you click <b>OK</b>.</p>
+<ol>
+<li>In <b>Category</b>, choose the kind of command. Choose <b>Lists</b> to see items whose contents change, such as <b>Recent files</b>.</li>
+<li>Select a command on the left and the place to add it on the right.</li>
+<li>Add it with the buttons.</li>
+</ol>
+<div class="table">
+<table>
+<thead><tr><th>Button</th><th>What it does</th></tr></thead>
+<tbody>
+<tr><td>Add before, Add after</td><td>Adds the command selected on the left before or after the item selected on the right</td></tr>
+<tr><td>Add at bottom</td><td>If a heading is selected on the right, adds the command at the end of that heading. If an item is selected, adds it at the end of the same level</td></tr>
+<tr><td>Insert separator</td><td>Adds a separator line before the selected item</td></tr>
+<tr><td>New submenu</td><td>Creates a new heading. You can name it right away</td></tr>
+<tr><td>Delete</td><td>Deletes the selected item. You can also press <kbd>Delete</kbd>. A heading that contains items is deleted together with them after you confirm</td></tr>
+<tr><td>Move up, Move down</td><td>Moves the item within the same heading</td></tr>
+<tr><td>Raise level, Lower level</td><td>Takes the item out of its heading, or puts it in the heading just above it</td></tr>
+<tr><td>Show all levels, Top level only</td><td>Opens or closes all the headings in <b>Menu</b></td></tr>
+<tr><td>Check</td><td>See "Check the layout" below</td></tr>
+<tr><td>Clear</td><td>Removes all the items after you confirm</td></tr>
+<tr><td>Reset to default</td><td>Goes back to the default layout after you confirm</td></tr>
+<tr><td>Import..., Export...</td><td>Reads the layout from a file, or writes it to a file</td></tr>
+</tbody>
+</table>
+</div>
+<p>Only headings can be placed at the level that is always visible on the menu bar. You cannot put commands there directly.</p>
+
+<h2 id="name">Names and access keys</h2>
+<ul>
+<li>You can change the name of a heading in <b>Name</b> (press <kbd>F2</kbd> to move to the box). If you empty the name of an original heading, it goes back to its default name. The names of commands cannot be changed.</li>
+<li><b>Access key</b> is the single character that chooses the item while the menu is open. If it is empty, the item has no access key.</li>
+</ul>
+
+<h2 id="check">Check the layout</h2>
+<p>Click <b>Check</b> to look for the following and see where they are.</p>
+<ul>
+<li>Common settings is not in the menu</li>
+<li>The same access key is used more than once at the same level</li>
+<li>An item has no access key</li>
+<li>A heading is empty (it is not shown in the menu)</li>
+</ul>
+<p>If Common settings is not in the menu, the dialog does not close when you click <b>OK</b>. This is because you would no longer be able to open this dialog. You can leave the other three as they are.</p>
+</main>
+</body>
+</html>

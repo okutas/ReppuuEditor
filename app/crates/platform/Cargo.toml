@@ -1,0 +1,14 @@
+# OS ごとに差し替える機能のトレイトと、描画命令リストの型(OS に依存しない)
+[package]
+name = "reppuu-platform"
+version.workspace = true
+edition.workspace = true
+publish.workspace = true
+
+[features]
+testkit = []
+
+[dependencies]
+
+[lints]
+workspace = true

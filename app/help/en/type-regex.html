@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>File type settings: Regex keywords - Reppuu Editor Help</title>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="top">
+<nav>
+<span class="product">Reppuu Editor Help</span>
+<a href="index.html">Contents</a>
+<a href="search.html">Search</a>
+<a href="commands.html">Command List</a>
+</nav>
+</header>
+<main>
+<h1>File type settings: Regex keywords</h1>
+<p>Colors text that matches a regular expression. Use this to make dates, numbers in a certain form, and so on stand out. To open this page, choose <b>Tools ▸ File type settings...</b> (<kbd>Ctrl+5</kbd>) and select <b>Regex keywords</b>.</p>
+<!-- generated:begin -->
+<nav class="toc">
+<p>On this page</p>
+<ul>
+<li><a href="#regex">Regex keywords</a></li>
+<li><a href="#edit">Add to the list</a></li>
+<li><a href="#notes">Good to know</a></li>
+</ul>
+</nav>
+<h2 id="regex">Regex keywords</h2>
+<div class="table">
+<table class="settings">
+<thead><tr><th>Item</th><th>Description</th><th>Default</th><th>Settings file key</th></tr></thead>
+<tbody>
+<tr><td>Use regex keywords</td><td>Uses the colors in the list below. The list is kept even if you turn this off.</td><td></td><td></td></tr>
+</tbody>
+</table>
+</div>
+<!-- generated:end -->
+
+<h2 id="edit">Add to the list</h2>
+<ol>
+<li>In <b>Regular expression</b>, write the pattern in the form <code>/pattern/k</code>.</li>
+<li>Choose a color in <b>Color</b>.</li>
+<li>Click <b>Add</b>. To change an item, select it in the list, edit the boxes, and click <b>Update</b>.</li>
+</ol>
+<div class="table">
+<table>
+<thead><tr><th>Write this</th><th>Meaning</th></tr></thead>
+<tbody>
+<tr><td><code>/pattern/k</code></td><td>Distinguishes uppercase and lowercase</td></tr>
+<tr><td><code>/pattern/ki</code></td><td>Treats uppercase and lowercase the same</td></tr>
+<tr><td><code>m#pattern#k</code></td><td>Use this form when the pattern contains <code>/</code></td></tr>
+</tbody>
+</table>
+</div>
+<p>Example: <code>/\d{4}-\d\d-\d\d/k</code> colors dates such as "2026-04-05", and <code>/ERROR|FAILED/ki</code> colors "ERROR", "error", and "failed". For how to write patterns, see <a href="regex.html">Regular expressions</a>.</p>
+
+<h2 id="notes">Good to know</h2>
+<ul>
+<li>If two or more items match the same place, the color of the one higher in the list is used. You can change the order with <b>Move up</b>, <b>Move down</b>, and so on.</li>
+<li>Patterns that span more than one line cannot be used.</li>
+<li>You can add up to 100 items to one type.</li>
+<li>If you choose <b>URL</b> in <b>Color</b>, you can open the matched text by double-clicking it.</li>
+<li>The colors themselves are changed with <b>Regex keyword 1</b> to <b>10</b> on the <a href="type-color.html#colors">Colors</a> page.</li>
+<li><b>Import...</b> replaces the list with the contents of a file. <b>Export...</b> writes the list to a file.</li>
+</ul>
+</main>
+</body>
+</html>

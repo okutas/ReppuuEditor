@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Common settings: Format - Reppuu Editor Help</title>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="top">
+<nav>
+<span class="product">Reppuu Editor Help</span>
+<a href="index.html">Contents</a>
+<a href="search.html">Search</a>
+<a href="commands.html">Command List</a>
+</nav>
+</header>
+<main>
+<h1>Common settings: Format</h1>
+<p>The form of the date and time inserted with <b>Edit ▸ Insert</b>, the quotation mark, and what counts as a heading in the outline. To open this page, choose <b>Tools ▸ Common settings...</b> (<kbd>Ctrl+6</kbd>) and select <b>Format</b>.</p>
+<!-- generated:begin -->
+<nav class="toc">
+<p>On this page</p>
+<ul>
+<li><a href="#date-format">Date format</a></li>
+<li><a href="#time-format">Time format</a></li>
+<li><a href="#header-numbering">Heading marks</a></li>
+<li><a href="#quote">Quotation mark</a></li>
+<li><a href="#outline">Outline</a></li>
+<li><a href="#date-time">Date and time formats</a></li>
+</ul>
+</nav>
+<h2 id="date-format">Date format</h2>
+<div class="table">
+<table class="settings">
+<thead><tr><th>Item</th><th>Description</th><th>Default</th><th>Settings file key</th></tr></thead>
+<tbody>
+<tr><td>Date format</td><td><b>Standard</b> is the long date format of Windows. <b>Custom</b> lets you decide freely with the format below.</td><td>Standard</td><td><code>format.date_kind</code></td></tr>
+<tr><td>Format</td><td>The format of the date when <b>Custom</b> is selected. An example with today's date is shown below it.</td><td>yyyy'年'M'月'd'日('dddd')'</td><td><code>format.date</code></td></tr>
+</tbody>
+</table>
+</div>
+<h2 id="time-format">Time format</h2>
+<div class="table">
+<table class="settings">
+<thead><tr><th>Item</th><th>Description</th><th>Default</th><th>Settings file key</th></tr></thead>
+<tbody>
+<tr><td>Time format</td><td><b>Standard</b> is the time format of Windows. <b>Custom</b> lets you decide freely with the format below.</td><td>Standard</td><td><code>format.time_kind</code></td></tr>
+<tr><td>Format</td><td>The format of the time when <b>Custom</b> is selected. An example with the current time is shown below it.</td><td>tthh'時'mm'分'ss'秒'</td><td><code>format.time</code></td></tr>
+</tbody>
+</table>
+</div>
+<h2 id="header-numbering">Heading marks</h2>
+<div class="table">
+<table class="settings">
+<thead><tr><th>Item</th><th>Description</th><th>Default</th><th>Settings file key</th></tr></thead>
+<tbody>
+<tr><td>Outline heading marks</td><td>The first characters of lines that are used as headings when an outline is made from ordinary text. Lines that begin with any of these characters become headings.</td><td>■□◆◇●○◎▲△▼▽★☆※§【［[</td><td><code>outline.heading_marks</code></td></tr>
+<tr><td>Also treat lines starting with a number as headings</td><td>Lines that begin with a number such as "1.", "(1)", or "第1章" also become headings.</td><td>On</td><td><code>outline.numbered_headings</code></td></tr>
+</tbody>
+</table>
+</div>
+<h2 id="quote">Quotation mark</h2>
+<div class="table">
+<table class="settings">
+<thead><tr><th>Item</th><th>Description</th><th>Default</th><th>Settings file key</th></tr></thead>
+<tbody>
+<tr><td>Quotation mark</td><td>The text added to the start of each line by <b>Edit ▸ Copy as ▸ Copy quoted</b> (<kbd>Ctrl+.</kbd>).</td><td>&gt;</td><td><code>format.quote</code></td></tr>
+</tbody>
+</table>
+</div>
+<h2 id="outline">Outline</h2>
+<div class="table">
+<table class="settings">
+<thead><tr><th>Item</th><th>Description</th><th>Default</th><th>Settings file key</th></tr></thead>
+<tbody>
+<tr><td>Close the outline window after selecting an item</td><td>Closes the outline window when you select an item in it.</td><td>Off</td><td><code>outline.auto_close</code></td></tr>
+<tr><td>Move focus to the text after selecting an item</td><td>When you select an item in the outline window, you can start writing in the text right away. When this is off, you can keep selecting items in the window. Not available when the window closes automatically.</td><td>On</td><td><code>outline.focus_on_jump</code></td></tr>
+<tr><td>Outline sort order</td><td>Whether the outline items are listed in the order they appear in the document or by name.</td><td>Order of appearance</td><td><code>outline.sort</code></td></tr>
+<tr><td>Ignore blank lines in the bookmark list</td><td>Leaves empty lines out of the list of bookmarks.</td><td>Off</td><td><code>outline.ignore_blank_bookmarks</code></td></tr>
+</tbody>
+</table>
+</div>
+<!-- generated:end -->
+
+<h2 id="date-time">Date and time formats</h2>
+<div class="table">
+<table>
+<thead><tr><th>Write this</th><th>Meaning</th><th>Example</th></tr></thead>
+<tbody>
+<tr><td><code>yyyy</code>, <code>yy</code></td><td>Year with 4 digits, with 2 digits</td><td>2026, 26</td></tr>
+<tr><td><code>M</code>, <code>MM</code></td><td>Month</td><td>4, 04</td></tr>
+<tr><td><code>d</code>, <code>dd</code></td><td>Day</td><td>5, 05</td></tr>
+<tr><td><code>ddd</code>, <code>dddd</code></td><td>Day of the week</td><td>Sun, Sunday</td></tr>
+<tr><td><code>H</code>, <code>HH</code></td><td>Hour (24-hour clock)</td><td>9, 09</td></tr>
+<tr><td><code>h</code>, <code>hh</code></td><td>Hour (12-hour clock)</td><td>9, 09</td></tr>
+<tr><td><code>m</code>, <code>mm</code></td><td>Minute</td><td>7, 07</td></tr>
+<tr><td><code>s</code>, <code>ss</code></td><td>Second</td><td>3, 03</td></tr>
+<tr><td><code>tt</code></td><td>AM or PM</td><td>AM</td></tr>
+<tr><td><code>'text'</code></td><td>Shows the text inside the marks as it is</td><td></td></tr>
+</tbody>
+</table>
+</div>
+<p>The names of days and "AM" and "PM" are shown in the language of Windows. The month is an uppercase <code>M</code>, and the minute is a lowercase <code>m</code>. Example: <code>yyyy/MM/dd</code> becomes "2026/04/05", and <code>yyyy'-'M'-'d</code> becomes "2026-4-5".</p>
+</main>
+</body>
+</html>

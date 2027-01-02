@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>File type settings: Assistance - Reppuu Editor Help</title>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="top">
+<nav>
+<span class="product">Reppuu Editor Help</span>
+<a href="index.html">Contents</a>
+<a href="search.html">Search</a>
+<a href="commands.html">Command List</a>
+</nav>
+</header>
+<main>
+<h1>File type settings: Assistance</h1>
+<p>The candidates for autocomplete, the help used with this type, and details of C/C++ indentation. To open this page, choose <b>Tools ▸ File type settings...</b> (<kbd>Ctrl+5</kbd>) and select <b>Assistance</b>.</p>
+<!-- generated:begin -->
+<nav class="toc">
+<p>On this page</p>
+<ul>
+<li><a href="#complete">Autocomplete</a></li>
+<li><a href="#ext-help">External help</a></li>
+<li><a href="#ext-html-help">External HTML help</a></li>
+<li><a href="#smart-indent">C/C++ indent details</a></li>
+<li><a href="#saving">Saving</a></li>
+</ul>
+</nav>
+<h2 id="complete">Autocomplete</h2>
+<div class="table">
+<table class="settings">
+<thead><tr><th>Item</th><th>Description</th><th>Default</th><th>Settings file key</th></tr></thead>
+<tbody>
+<tr><td>Word list file (relative to the settings folder)</td><td>A file with words to use as autocomplete candidates, one on each line.</td><td>(empty)</td><td><code>word_file</code></td></tr>
+<tr><td>Ignore case</td><td>Treats uppercase and lowercase letters the same when comparing what you type with the candidates.</td><td>Off</td><td><code>complete_ignore_case</code></td></tr>
+<tr><td>Candidates: current file</td><td>Uses the words in the current document as candidates.</td><td>On</td><td><code>complete_from_file</code></td></tr>
+<tr><td>Candidates: keyword set</td><td>Uses the highlighted keywords of this type as candidates.</td><td>Off</td><td><code>complete_keywords</code></td></tr>
+</tbody>
+</table>
+</div>
+<h2 id="ext-help">External help</h2>
+<div class="table">
+<table class="settings">
+<thead><tr><th>Item</th><th>Description</th><th>Default</th><th>Settings file key</th></tr></thead>
+<tbody>
+<tr><td>File</td><td>The file that opens when you choose <b>Help ▸ External help</b> (<kbd>Ctrl+F1</kbd>) with this type. If this is empty, the file in Common settings is used.</td><td>(empty)</td><td><code>ext_help</code></td></tr>
+</tbody>
+</table>
+</div>
+<h2 id="ext-html-help">External HTML help</h2>
+<div class="table">
+<table class="settings">
+<thead><tr><th>Item</th><th>Description</th><th>Default</th><th>Settings file key</th></tr></thead>
+<tbody>
+<tr><td>File</td><td>The file that opens when you choose <b>Help ▸ External HTML help</b> (<kbd>F1</kbd>) with this type. If this is empty, the file in Common settings is used.</td><td>(empty)</td><td><code>ext_html_help</code></td></tr>
+<tr><td>Use one viewer</td><td>Uses the same help window whichever window you open it from. This applies when a file is entered under External HTML help above.</td><td>On</td><td><code>html_help_single</code></td></tr>
+</tbody>
+</table>
+</div>
+<h2 id="smart-indent">C/C++ indent details</h2>
+<div class="table">
+<table class="settings">
+<thead><tr><th>Item</th><th>Description</th><th>Default</th><th>Settings file key</th></tr></thead>
+<tbody>
+<tr><td>Ignore characters in strings</td><td>Ignores brackets inside strings when working out the indent.</td><td>On</td><td><code>smart_indent_ignore_strings</code></td></tr>
+<tr><td>Ignore characters in comments</td><td>Ignores brackets inside comments when working out the indent.</td><td>On</td><td><code>smart_indent_ignore_comments</code></td></tr>
+<tr><td>Undo separately from editing</td><td>After the indent has been adjusted automatically, the first Undo reverses only the indent, and the second one reverses what you typed. When this is off, one Undo reverses both.</td><td>Off</td><td><code>smart_indent_split_undo</code></td></tr>
+</tbody>
+</table>
+</div>
+<h2 id="saving">Saving</h2>
+<div class="table">
+<table class="settings">
+<thead><tr><th>Item</th><th>Description</th><th>Default</th><th>Settings file key</th></tr></thead>
+<tbody>
+<tr><td>Warn about mixed line endings when saving</td><td>If a file contains different kinds of line endings, tells you before saving and asks whether to convert them all to one kind.</td><td>On</td><td><code>confirm_mixed_eol</code></td></tr>
+</tbody>
+</table>
+</div>
+<!-- generated:end -->
+<ul>
+<li>For how to use autocomplete, see <a href="edit.html#complete">Editing</a>.</li>
+<li>The three items under C/C++ indent details apply when <b>Smart indent</b> on the <a href="type-screen.html#indent">Screen</a> page is set to <b>C/C++</b>.</li>
+<li>Enter files as a full path or as a path from the settings folder.</li>
+</ul>
+</main>
+</body>
+</html>

@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Common settings: File name display - Reppuu Editor Help</title>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="top">
+<nav>
+<span class="product">Reppuu Editor Help</span>
+<a href="index.html">Contents</a>
+<a href="search.html">Search</a>
+<a href="commands.html">Command List</a>
+</nav>
+</header>
+<main>
+<h1>Common settings: File name display</h1>
+<p>How to shorten long paths in menus and lists. To open this page, choose <b>Tools ▸ Common settings...</b> (<kbd>Ctrl+6</kbd>) and select <b>File name display</b>. These settings only affect how paths look. The names and locations of the files do not change.</p>
+<!-- generated:begin -->
+<nav class="toc">
+<p>On this page</p>
+<ul>
+<li><a href="#items">Item</a></li>
+<li><a href="#replace">Replace part of a path with other words</a></li>
+<li><a href="#meta">Names in the form %name%</a></li>
+</ul>
+</nav>
+<h2 id="items">Item</h2>
+<div class="table">
+<table class="settings">
+<thead><tr><th>Item</th><th>Description</th><th>Default</th><th>Settings file key</th></tr></thead>
+<tbody>
+<tr><td>Shorten long paths with an ellipsis</td><td>Shortens long paths by replacing the middle with "...".</td><td>On</td><td><code>display.path_ellipsis</code></td></tr>
+<tr><td>Number of characters</td><td>The length at which paths are shortened, counted in half-width characters (a full-width character counts as 2).</td><td>60 (20 to 260)</td><td><code>display.path_ellipsis_chars</code></td></tr>
+</tbody>
+</table>
+</div>
+<!-- generated:end -->
+<p>Paths are shortened in <b>Recent files</b>, <b>Recent folders</b>, the list of open windows, the list of tab paths, <b>Manage windows</b>, and the menu of the notification area icon. To show shortened paths on the title bar and the tabs too, use <code>$N</code> or <code>$E</code> in the <a href="settings-window.html#title-format">title formats</a>.</p>
+
+<h2 id="replace">Replace part of a path with other words</h2>
+<p>If you add <b>Replace</b> and <b>With</b> to the list at the bottom, the text in <b>Replace</b> is shown as the text in <b>With</b> wherever it appears in a path. You can add up to 16 items, and they are applied from top to bottom. Uppercase and lowercase are treated the same.</p>
+<div class="table">
+<table>
+<thead><tr><th>Replace</th><th>With</th><th>How it looks</th></tr></thead>
+<tbody>
+<tr><td><code>D:\work\project\</code></td><td><code>[Work]\</code></td><td><code>[Work]\memo.txt</code></td></tr>
+<tr><td><code>%MyDoc%\</code></td><td><code>Docs\</code></td><td><code>Docs\memo.txt</code></td></tr>
+</tbody>
+</table>
+</div>
+
+<h2 id="meta">Names in the form %name%</h2>
+<p>In <b>Replace</b>, you can write certain folders in the form <code>%name%</code>. You can also use this in <b>Specific folder</b> on the <a href="settings-edit.html">Editing</a> page and in the boxes for excluding files and folders in Grep.</p>
+<div class="table">
+<table>
+<thead><tr><th>Write this</th><th>Meaning</th></tr></thead>
+<tbody>
+<tr><td><code>%Desktop%</code></td><td>Desktop</td></tr>
+<tr><td><code>%MyDoc%</code>, <code>%MyPict%</code>, <code>%MyMusic%</code>, <code>%MyVideo%</code></td><td>Documents, Pictures, Music, Videos</td></tr>
+<tr><td><code>%ComDesktop%</code>, <code>%ComDoc%</code>, <code>%ComPict%</code>, <code>%ComMusic%</code>, <code>%ComVideo%</code></td><td>The desktop, documents, and other folders shared by everyone who uses the computer</td></tr>
+<tr><td><code>%AppData%</code>, <code>%Local AppData%</code></td><td>Folders where programs keep their data</td></tr>
+<tr><td><code>%REPPUU%</code></td><td>The folder that contains the Reppuu Editor program file</td></tr>
+<tr><td><code>%REPPUUDATA%</code></td><td>The Reppuu Editor settings folder</td></tr>
+<tr><td><code>%environment variable%</code></td><td>The value of a Windows environment variable</td></tr>
+<tr><td><code>%%</code></td><td>The character <code>%</code></td></tr>
+</tbody>
+</table>
+</div>
+</main>
+</body>
+</html>

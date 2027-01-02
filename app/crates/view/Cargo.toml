@@ -1,0 +1,25 @@
+# 桁の計算、描画命令リストの生成(OS に依存しない。windows crate は使わない)
+[package]
+name = "reppuu-view"
+version.workspace = true
+edition.workspace = true
+publish.workspace = true
+
+[dependencies]
+reppuu-platform = { path = "../platform" }
+reppuu-core = { path = "../core" }
+# UI の文字列の表(日本語・英語)
+reppuu-config = { path = "../config" }
+# 退避した文字かの判定と、往復変換しない SJIS コードを表す文字の本来の文字
+reppuu-encoding = { path = "../encoding" }
+# 列の桁揃えで、次の列の開始桁を参照する
+reppuu-csv = { path = "../csv" }
+unicode-width.workspace = true
+unicode-segmentation.workspace = true
+
+[dev-dependencies]
+reppuu-platform = { path = "../platform", features = ["testkit"] }
+unicode-width = { workspace = true, features = ["cjk"] }
+
+[lints]
+workspace = true

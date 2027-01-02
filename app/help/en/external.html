@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Working with other programs - Reppuu Editor Help</title>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="top">
+<nav>
+<span class="product">Reppuu Editor Help</span>
+<a href="index.html">Contents</a>
+<a href="search.html">Search</a>
+<a href="commands.html">Command List</a>
+</nav>
+</header>
+<main>
+<h1>Working with other programs</h1>
+<p>This page explains how to run other programs and commands, open files while looking through folders, and look up words in help files and dictionaries on your computer.</p>
+<!-- generated:begin -->
+<nav class="toc">
+<p>On this page</p>
+<ul>
+<li><a href="#command">Run external commands</a></li>
+<li><a href="#file-tree">File tree</a></li>
+<li><a href="#terminal">Open in a terminal</a></li>
+<li><a href="#sqlplus">SQL*Plus</a></li>
+<li><a href="#ext-help">External help</a></li>
+<li><a href="#keyword-help">Keyword help</a></li>
+<li><a href="#association">Open files from File Explorer</a></li>
+</ul>
+</nav>
+<!-- generated:end -->
+
+<h2 id="command">Run external commands</h2>
+<p><b>Tools ▸ External command...</b> (<kbd>Ctrl+F5</kbd>) runs a command and receives its result. Use it for building programs or processing text.</p>
+<ol>
+<li>In <b>Command</b>, enter the command to run. Click ▼ to choose one you used before.</li>
+<li>Click <b>Run</b>. Press <kbd>Esc</kbd> to stop the command while it is running.</li>
+</ol>
+<div class="table">
+<table>
+<thead><tr><th>Item</th><th>What it does</th></tr></thead>
+<tbody>
+<tr><td>Capture output</td><td>Reppuu Editor receives the text the command produces. When this is off, the command opens in its own window</td></tr>
+<tr><td>Show in output</td><td>Shows the text in a separate window called Output. Double-click an error line to go to that place</td></tr>
+<tr><td>Insert into the editor</td><td>Inserts the text at the cursor in the current document. If text is selected, it is replaced</td></tr>
+<tr><td>Send to standard input</td><td>Passes the selected text to the command, or the whole document if nothing is selected</td></tr>
+<tr><td>Working folder</td><td>The folder the command runs in. When this is off, it is the folder that contains the current file</td></tr>
+</tbody>
+</table>
+</div>
+<p>In the command, <code>$F</code> is replaced with the full path of the current file, and <code>$f</code> with its name. To write the character <code>$</code>, use <code>$$</code>. The other symbols are the same as in <a href="settings-window.html#title-format">title formats</a>.</p>
+<div class="table">
+<table>
+<thead><tr><th>Example</th><th>Command</th><th>What to select</th></tr></thead>
+<tbody>
+<tr><td>Run the current file with Python</td><td><code>python "$F"</code></td><td>Capture output, Show in output</td></tr>
+<tr><td>Sort the selected lines</td><td><code>sort</code></td><td>Capture output, Insert into the editor, Send to standard input</td></tr>
+</tbody>
+</table>
+</div>
+<p>If the result is garbled, change the encoding next to <b>Capture output</b>. The command reads the file as it was last saved, so save it before running the command.</p>
+
+<h2 id="file-tree">File tree</h2>
+<p><b>View ▸ File tree</b> shows the files in a folder as a tree. Double-click a file to open it. At first, the folder that contains the current file is shown.</p>
+<p>Click <b>Settings...</b> in the window to choose which folders and files to show.</p>
+<div class="table">
+<table>
+<thead><tr><th>Kind</th><th>What is shown</th></tr></thead>
+<tbody>
+<tr><td>Folder tree</td><td>The folder in <b>Path</b> and everything under it. To limit the files shown, enter something like <code>*.c *.h</code> in <b>Files</b>. A path of <code>.</code> means the folder that contains the current file</td></tr>
+<tr><td>File</td><td>One particular file. You can list the files you use often</td></tr>
+<tr><td>Group</td><td>A heading that holds other items. Use <b>→</b> to put an item in it</td></tr>
+</tbody>
+</table>
+</div>
+<ul>
+<li>Fill in the boxes on the right, and then add the item with <b>Add at end</b> or a similar button. To change an item, select it, edit the boxes, and click <b>Update</b>.</li>
+<li>If you turn on <b>Read settings files in folders</b>, <code>_reppuu_filetree.toml</code> is looked for from the folder of the current file upward, and the contents of that file are shown. Use this to have a different tree for each project. You can create the file with <b>Export...</b>.</li>
+<li>You can attach the window to an edge and keep it visible, in the same way as the <a href="jump.html#outline-dock">outline</a>.</li>
+</ul>
+
+<h2 id="terminal">Open in a terminal</h2>
+<p><b>File ▸ Open in terminal</b> opens the folder that contains the current file in Command Prompt or PowerShell. The items marked "(admin)" open it as an administrator.</p>
+
+<h2 id="sqlplus">SQL*Plus</h2>
+<p>Start SQL*Plus (<code>sqlplus.exe</code>) first. <b>Tools ▸ Run in SQL*Plus</b> then runs the SQL in the current file in SQL*Plus. If there are unsaved changes, you are asked whether to save them first. <b>Switch to SQL*Plus</b> (<kbd>Shift+F11</kbd>) brings the SQL*Plus window to the front.</p>
+
+<h2 id="ext-help">External help</h2>
+<p>If you set a help file, such as one for a programming language, you can look up the word at the cursor in it.</p>
+<div class="table">
+<table>
+<thead><tr><th>Command</th><th>Key</th><th>Files you can use</th></tr></thead>
+<tbody>
+<tr><td>Help ▸ External HTML help</td><td><kbd>F1</kbd></td><td><code>.chm</code>, <code>.col</code></td></tr>
+<tr><td>Help ▸ External help</td><td><kbd>Ctrl+F1</kbd></td><td>The above and <code>.hlp</code>. An <code>.hlp</code> file is only opened. The word is not looked up</td></tr>
+</tbody>
+</table>
+</div>
+<p>Set the file on the <a href="settings-assist.html#ext-help">Assistance page of Common settings</a>, or, for a certain type of file, on the <a href="type-support.html#ext-help">Assistance page of File type settings</a>. If you choose the command when no file is set, you are asked whether to open the settings.</p>
+
+<h2 id="keyword-help">Keyword help</h2>
+<p>Keyword help shows the description of the selected word, taken from a dictionary you have made, in a small box near the text.</p>
+<ol>
+<li>Create a dictionary. On each line, write a word and its description, separated by <code>///</code> with a space on each side.</li>
+<li>On the <a href="type-keyword_help.html">Keyword help page of File type settings</a>, turn on <b>Use keyword help</b> and add the dictionary.</li>
+<li>Select a word in the text to see its description. If you turn on <b>View ▸ Show keyword help automatically</b>, you only need to put the cursor on the word.</li>
+</ol>
+<pre>; Terms used in our company
+quote,quotation /// A document that states the price in advance.\nValid for 30 days
+deadline /// The day the goods must be delivered</pre>
+<ul>
+<li>The first line is shown in the list as the description of the dictionary.</li>
+<li>Separate words with <code>,</code> to give several words the same description.</li>
+<li><code>\n</code> in a description becomes a line break.</li>
+<li>Lines that begin with <code>;</code> are comments and are skipped.</li>
+</ul>
+
+<h2 id="association">Open files from File Explorer</h2>
+<p>Choose <b>Tools ▸ File type list...</b> (<kbd>Ctrl+4</kbd>) and select a type of file to set this up.</p>
+<div class="table">
+<table>
+<thead><tr><th>Item</th><th>What it does</th></tr></thead>
+<tbody>
+<tr><td>Add to the right-click menu</td><td>Adds an item that opens the file in Reppuu Editor to the menu that appears when you right-click a file in File Explorer</td></tr>
+<tr><td>Register as a default app candidate</td><td>Shows Reppuu Editor under "Open with" in Windows</td></tr>
+<tr><td>Open default apps settings...</td><td>Opens the settings of Windows. To open files in Reppuu Editor by double-clicking them, first turn on "Register as a default app candidate" above, and then select Reppuu Editor there</td></tr>
+</tbody>
+</table>
+</div>
+<p>If you move the Reppuu Editor program file to another folder, clear the check boxes and select them again.</p>
+<p class="note">If you installed Reppuu Editor from the Microsoft Store, the two check boxes are not available. Reppuu Editor already appears under "Open with" for common types of files.</p>
+</main>
+</body>
+</html>

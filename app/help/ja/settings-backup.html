@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>共通設定: バックアップ - 烈風エディタ ヘルプ</title>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="top">
+<nav>
+<span class="product">烈風エディタ ヘルプ</span>
+<a href="index.html">目次</a>
+<a href="search.html">キーワード検索</a>
+<a href="commands.html">コマンド一覧</a>
+</nav>
+</header>
+<main>
+<h1>共通設定: バックアップ</h1>
+<p>保存するとき、書き換える前のファイルを残す方法を決めます。「ツール ▸ 共通設定...」（<kbd>Ctrl+6</kbd>）の「バックアップ」で開きます。</p>
+<!-- generated:begin -->
+<nav class="toc">
+<p>このページの内容</p>
+<ul>
+<li><a href="#backup-create">バックアップの作成</a></li>
+<li><a href="#names">名前の付け方</a></li>
+<li><a href="#format">詳細の書式</a></li>
+</ul>
+</nav>
+<h2 id="backup-create">バックアップの作成</h2>
+<div class="table">
+<table class="settings">
+<thead><tr><th>項目</th><th>説明</th><th>はじめの値</th><th>設定ファイルのキー</th></tr></thead>
+<tbody>
+<tr><td>保存時にバックアップを作成する</td><td>すでにあるファイルに保存するとき、書き換える前のファイルを別の名前で残します。新しいファイルを作るときは残しません。切のときは、下の項目は選べません。</td><td>切</td><td><code>backup.enabled</code></td></tr>
+<tr><td>バックアップの名前の付け方</td><td>「拡張子を .bak にする」「拡張子を連番にする」「ファイル名に保存時の日時を付ける」「ファイル名に前回保存時の日時を付ける」から選びます。例は下の表にあります。</td><td>ファイル名に保存時の日時を付ける</td><td><code>backup.kind</code></td></tr>
+<tr><td>元の拡張子を残す</td><td>.bak を選んだとき、元の拡張子を残して後ろに付けます（<code>メモ.txt.bak</code>）。</td><td>切</td><td><code>backup.retain_extension</code></td></tr>
+<tr><td>世代数(1-99)</td><td>連番を選んだとき、いくつ前まで残すかです。</td><td>10（1〜99）</td><td><code>backup.generations</code></td></tr>
+<tr><td>名前に付ける日時の項目</td><td>日時を選んだとき、名前に付けるものを、西暦・月・日・時・分・秒から選びます。同じ名前になると、前のバックアップは上書きされます。日だけのときは 1 日に 1 つ、秒まで付けると保存のたびに 1 つ残ります。</td><td>西暦・月・日</td><td><code>backup.date_parts</code></td></tr>
+<tr><td>詳細に指定する</td><td>名前を、下の「詳細の書式」で自由に決めます。入れると、上の選び方は使いません。</td><td></td><td></td></tr>
+<tr><td>詳細の書式</td><td>バックアップの名前の書き方です。使える記号は下の表にあります。</td><td>.\$0_%Y%m%d.*</td><td><code>backup.format</code></td></tr>
+<tr><td>日時の基準</td><td>名前に使う日時を、保存したときにするか、ファイルの前の更新日時にするかです。</td><td>保存時の日時を使う</td><td><code>backup.date_base</code></td></tr>
+<tr><td>指定フォルダーに作成する</td><td>バックアップを、下のフォルダーに作ります。切のときは、元のファイルと同じフォルダーに作ります。</td><td>入</td><td><code>backup.use_folder</code></td></tr>
+<tr><td>フォルダー名</td><td>バックアップを作るフォルダーです。無ければ作ります。空のときは、元のファイルと同じフォルダーです。</td><td>（空）</td><td><code>backup.folder</code></td></tr>
+<tr><td>リムーバブルメディアのみ</td><td>元のファイルが USB メモリーなどにあるときだけ、指定したフォルダーを使います。</td><td>切</td><td><code>backup.folder_removable_only</code></td></tr>
+<tr><td>バックアップファイルをごみ箱へ移す</td><td>作ったバックアップをごみ箱に入れます。USB メモリーやネットワークの場所では、ごみ箱が無いので、そのまま残します。</td><td>切</td><td><code>backup.recycle</code></td></tr>
+<tr><td>作成前に確認する</td><td>作る前に、バックアップの名前を見せて確認します。「いいえ」を選ぶと、バックアップを作らずに保存します。</td><td>入</td><td><code>backup.confirm</code></td></tr>
+</tbody>
+</table>
+</div>
+<!-- generated:end -->
+
+<h2 id="names">名前の付け方</h2>
+<p><code>メモ.txt</code> を 2026 年 4 月 5 日に保存したときの例です。</p>
+<div class="table">
+<table>
+<thead><tr><th>付け方</th><th>バックアップの名前</th></tr></thead>
+<tbody>
+<tr><td>.bak</td><td><code>メモ.bak</code>（「元の拡張子を残す」が入なら <code>メモ.txt.bak</code>）</td></tr>
+<tr><td>連番</td><td><code>メモ.b00</code>、その前が <code>メモ.b01</code>、さらに前が <code>メモ.b02</code>。番号が小さいほど新しいものです</td></tr>
+<tr><td>日時</td><td><code>メモ_20260405.txt</code></td></tr>
+</tbody>
+</table>
+</div>
+
+<h2 id="format">詳細の書式</h2>
+<div class="table">
+<table>
+<thead><tr><th>記号</th><th>置き換わるもの</th></tr></thead>
+<tbody>
+<tr><td><code>$0</code></td><td>ファイル名（拡張子なし）</td></tr>
+<tr><td><code>$1</code>〜<code>$9</code></td><td>ファイルのあるフォルダーの名前、その 1 つ上のフォルダーの名前…</td></tr>
+<tr><td><code>*</code></td><td>拡張子</td></tr>
+<tr><td><code>%Y</code>・<code>%y</code></td><td>西暦 4 けた、下 2 けた</td></tr>
+<tr><td><code>%m</code>・<code>%d</code></td><td>月、日</td></tr>
+<tr><td><code>%H</code>・<code>%M</code>・<code>%S</code></td><td>時、分、秒</td></tr>
+<tr><td><code>%%</code></td><td><code>%</code> の文字</td></tr>
+</tbody>
+</table>
+</div>
+<p>例: <code>.\old\$0_%Y%m%d.*</code> と書くと、バックアップを作る場所の下の <code>old</code> フォルダーに、<code>メモ_20260405.txt</code> ができます。</p>
+</main>
+</body>
+</html>

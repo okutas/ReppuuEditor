@@ -1,0 +1,22 @@
+# 設定・履歴(OS に依存しない。windows crate は使わない)
+[package]
+name = "reppuu-config"
+version.workspace = true
+edition.workspace = true
+publish.workspace = true
+
+[dependencies]
+# 安全な保存のための OS 依存トレイト(FileStore)のみ利用する。OS の機能自体は持たない
+reppuu-platform = { path = "../platform" }
+# タイプ定義と、組み込みタイプ・キーワードセット
+reppuu-syntax = { path = "../syntax" }
+# UI の言語と文字列テーブル
+reppuu-lang = { path = "../lang" }
+# タイプの正規表現キーワードをコンパイルできるか読み込み時に検証する(検索と同じ構文)
+fancy-regex = { workspace = true, features = ["std", "unicode"] }
+
+[dev-dependencies]
+reppuu-platform = { path = "../platform", features = ["testkit"] }
+
+[lints]
+workspace = true

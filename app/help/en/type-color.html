@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>File type settings: Colors - Reppuu Editor Help</title>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="top">
+<nav>
+<span class="product">Reppuu Editor Help</span>
+<a href="index.html">Contents</a>
+<a href="search.html">Search</a>
+<a href="commands.html">Command List</a>
+</nav>
+</header>
+<main>
+<h1>File type settings: Colors</h1>
+<p>The colors of the text, and whether to show line numbers, marks, the cursor line, and so on. To open this page, choose <b>Tools ▸ File type settings...</b> (<kbd>Ctrl+5</kbd>) and select <b>Colors</b>.</p>
+<!-- generated:begin -->
+<nav class="toc">
+<p>On this page</p>
+<ul>
+<li><a href="#heredoc">Here document</a></li>
+<li><a href="#colors">Colors</a></li>
+<li><a href="#keywords">Keyword highlighting</a></li>
+<li><a href="#comments">Comments</a></li>
+<li><a href="#strings">String escape</a></li>
+</ul>
+</nav>
+<h2 id="heredoc">Here document</h2>
+<div class="table">
+<table class="settings">
+<thead><tr><th>Item</th><th>Description</th><th>Default</th><th>Settings file key</th></tr></thead>
+<tbody>
+<tr><td>Here document style</td><td>How a here document begins. To color here documents, also select the check box of <b>Here document</b> in the <b>Colors</b> list.</td><td>None</td><td><code>heredoc</code></td></tr>
+</tbody>
+</table>
+</div>
+<!-- generated:end -->
+
+<h2 id="colors">Colors</h2>
+<p>Each row of the color list is one item. The row itself is shown as a sample of how the item looks.</p>
+<div class="table">
+<table>
+<thead><tr><th>To do this</th><th>Do this</th></tr></thead>
+<tbody>
+<tr><td>Show or hide an item</td><td>Use the check box on the left of the row. This is where you switch line numbers, the ruler, line break marks, full-width spaces, the underline of the cursor line, and so on</td></tr>
+<tr><td>Change the text or background color</td><td>Click the colored square in the row, or use <b>Text color...</b> or <b>Background color...</b> at the bottom</td></tr>
+<tr><td>Make the text bold</td><td>Double-click the row, or use <b>Bold</b> at the bottom</td></tr>
+<tr><td>Underline the text</td><td>Right-click the row, or use <b>Underline</b> at the bottom</td></tr>
+<tr><td>Give several items the same color</td><td>Select the row whose color you want to use, and click <b>Unify text colors...</b> or <b>Unify background colors...</b>. In the list that appears, select the items to give the same color</td></tr>
+<tr><td>Write the colors to a file or read them</td><td><b>Export...</b>, <b>Import...</b>. The file contains the colors for both light and dark</td></tr>
+</tbody>
+</table>
+</div>
+<ul>
+<li>There are two sets of colors, one for the light screen and one for the dark screen. Choose which one to change with <b>Theme to edit</b>.</li>
+<li><strong>The colors are shared by all file types.</strong> If you change a color in one type, it changes in the others too. The check boxes on the left are set for each type.</li>
+<li>You cannot turn the coloring of <b>Regex keyword 1</b> to <b>10</b> on or off here. Use the <a href="type-regex.html">Regex keywords</a> page.</li>
+</ul>
+
+<h2 id="keywords">Keyword highlighting</h2>
+<p>Choose the sets of words to color. With <b>Sets 2 to 10...</b>, you can use up to 10 sets in total. If the same word is in two sets, the color of the set with the smaller number is used.</p>
+<p>To change the words in a set, click <b>Common keyword settings...</b>. Your changes on this page are saved, and then the <a href="settings-keywords.html">Keyword highlight</a> page of Common settings opens.</p>
+
+<h2 id="comments">Comments</h2>
+<div class="table">
+<table>
+<thead><tr><th>Box</th><th>What to enter</th></tr></thead>
+<tbody>
+<tr><td>Block comment</td><td>The text that begins and ends a comment. Example: <code>/*</code> and <code>*/</code>. You can enter up to two pairs. You cannot enter only one of a pair</td></tr>
+<tr><td>Line</td><td>The text that makes the rest of the line a comment. Example: <code>//</code>. You can enter up to three</td></tr>
+<tr><td>Column</td><td>If you select this, the text begins a comment only when it is at that column. Use this for notations such as <code>*</code> in column 7 of COBOL</td></tr>
+</tbody>
+</table>
+</div>
+
+<h2 id="strings">String escape</h2>
+<p>Choose how to write a quotation mark itself inside a string enclosed in <code>'</code> or <code>"</code>.</p>
+<div class="table">
+<table>
+<thead><tr><th>Choice</th><th>How it is written in a string</th></tr></thead>
+<tbody>
+<tr><td>C/C++ style</td><td>Put <code>\</code> before it, as in <code>\"</code></td></tr>
+<tr><td>PL/SQL style</td><td>Write it twice, as in <code>""</code></td></tr>
+<tr><td>HTML/XML style</td><td>Only a quotation mark directly after <code>=</code> is treated as the start of a string</td></tr>
+<tr><td>C# style</td><td>The same as C/C++ style, and <code>@"..."</code> can also be used</td></tr>
+<tr><td>Python style</td><td>The same as C/C++ style, and <code>"""..."""</code> can also be used</td></tr>
+</tbody>
+</table>
+</div>
+<ul>
+<li>If you turn on <b>Single line only</b>, a string always ends at the end of the line.</li>
+<li>If you turn on <b>Color to end of line if there is no closing mark</b>, a line without the closing quotation mark is colored as a string up to the end of the line.</li>
+</ul>
+</main>
+</body>
+</html>

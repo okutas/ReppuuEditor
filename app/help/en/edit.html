@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Editing - Reppuu Editor Help</title>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="top">
+<nav>
+<span class="product">Reppuu Editor Help</span>
+<a href="index.html">Contents</a>
+<a href="search.html">Search</a>
+<a href="commands.html">Command List</a>
+</nav>
+</header>
+<main>
+<h1>Editing</h1>
+<p>This page explains how to delete, copy, and change text. For moving the cursor and selecting text, see <a href="select.html">Moving and selecting</a>.</p>
+<!-- generated:begin -->
+<nav class="toc">
+<p>On this page</p>
+<ul>
+<li><a href="#undo">Undo and redo</a></li>
+<li><a href="#overwrite">Insert and overwrite</a></li>
+<li><a href="#copy">Copy and paste</a></li>
+<li><a href="#drag">Move text by dragging</a></li>
+<li><a href="#line">Line operations</a></li>
+<li><a href="#indent">Indentation and spaces</a></li>
+<li><a href="#convert">Convert characters</a></li>
+<li><a href="#insert">Insert</a></li>
+<li><a href="#complete">Autocomplete</a></li>
+</ul>
+</nav>
+<!-- generated:end -->
+
+<h2 id="undo">Undo and redo</h2>
+<p><b>Edit ▸ Undo</b> (<kbd>Ctrl+Z</kbd>) reverses your actions one at a time. If you go back too far, use <b>Redo</b> (<kbd>Ctrl+Y</kbd>). Characters typed in a row are undone together.</p>
+<p>When you change a very large amount of text at once, you may see a message that the operation cannot be undone.</p>
+
+<h2 id="overwrite">Insert and overwrite</h2>
+<p>Press <kbd>Insert</kbd> to switch between insert mode, which adds characters between others, and overwrite mode, which replaces the characters after the cursor. The current mode is shown at the right end of the status bar.</p>
+
+<h2 id="copy">Copy and paste</h2>
+<div class="table">
+<table>
+<thead><tr><th>Command</th><th>Key</th><th>What it does</th></tr></thead>
+<tbody>
+<tr><td>Cut</td><td><kbd>Ctrl+X</kbd></td><td rowspan="2">When nothing is selected, the whole line at the cursor is used</td></tr>
+<tr><td>Copy</td><td><kbd>Ctrl+C</kbd></td></tr>
+<tr><td>Paste</td><td><kbd>Ctrl+V</kbd></td><td>If a whole line was copied, it is inserted above the line at the cursor</td></tr>
+<tr><td>Paste as box</td><td><kbd>Shift+F9</kbd></td><td>Pastes the lines one below another, starting at the column of the cursor</td></tr>
+</tbody>
+</table>
+</div>
+<p>You can change details such as how lines are handled on the <a href="settings-edit.html">Editing page of Common settings</a>.</p>
+
+<h3 id="copy-as">Copy formats</h3>
+<p><b>Edit ▸ Copy as</b> has commands that copy text in a different form.</p>
+<div class="table">
+<table>
+<thead><tr><th>Command</th><th>Key</th><th>What is copied</th></tr></thead>
+<tbody>
+<tr><td>Copy with CRLF</td><td><kbd>Shift+F8</kbd></td><td>The text with all line endings changed to the Windows form</td></tr>
+<tr><td>Copy with wrap breaks</td><td></td><td>The text with line breaks added where lines are wrapped on the screen</td></tr>
+<tr><td>Copy selected lines</td><td><kbd>Ctrl+@</kbd></td><td>The whole of every line that the selection touches</td></tr>
+<tr><td>Copy quoted</td><td><kbd>Ctrl+.</kbd></td><td>The text with <code>&gt;</code> at the start of each line. Handy for replying to email</td></tr>
+<tr><td>Copy with line numbers</td><td><kbd>Ctrl+:</kbd></td><td>The text with the line number at the start of each line</td></tr>
+<tr><td>Copy as colored HTML</td><td></td><td>The text with the colors on the screen, for pasting into a word processor or an email</td></tr>
+<tr><td>Copy as colored HTML with line numbers</td><td></td><td>The same as above, with line numbers</td></tr>
+<tr><td>Copy file name</td><td><kbd>Ctrl+-</kbd></td><td>The name of the current file</td></tr>
+<tr><td>Copy path</td><td><kbd>Ctrl+\</kbd></td><td>The full path of the current file</td></tr>
+<tr><td>Copy path and position</td><td><kbd>Ctrl+^</kbd></td><td>Text in the form <code>C:\work\a.txt(12,5)</code>. After pasting it, you can return to that place with <a href="jump.html#tag">tag jump</a></td></tr>
+</tbody>
+</table>
+</div>
+
+<h2 id="drag">Move text by dragging</h2>
+<p>Drag the selected text with the mouse to move it to another place. Hold down <kbd>Ctrl</kbd> when you release the button to copy it instead. You can also drop it on a window of another program. If you drag a file here with the right mouse button and drop it, a menu appears that lets you insert its name or path as text.</p>
+
+<h2 id="line">Line operations</h2>
+<p>These commands are in <b>Edit ▸ Line</b> and <b>Edit ▸ Delete and cut</b>.</p>
+<div class="table">
+<table>
+<thead><tr><th>To do this</th><th>Command</th><th>Key</th></tr></thead>
+<tbody>
+<tr><td>Make another copy of a line</td><td>Duplicate line</td><td><kbd>Ctrl+I</kbd></td></tr>
+<tr><td>Move lines up or down</td><td>Move line up, Move line down</td><td><kbd>Shift+Alt+↑</kbd>, <kbd>Shift+Alt+↓</kbd></td></tr>
+<tr><td>Delete or cut a line</td><td>Delete line, Cut line</td><td><kbd>Shift+Ctrl+E</kbd>, <kbd>Ctrl+E</kbd></td></tr>
+<tr><td>Delete to the beginning or end of the line</td><td>Delete to line beginning, Delete to line end</td><td><kbd>Shift+Ctrl+U</kbd>, <kbd>Shift+Ctrl+K</kbd></td></tr>
+<tr><td>Delete or cut a word</td><td>Delete word, Cut word</td><td><kbd>Shift+Ctrl+D</kbd>, <kbd>Ctrl+D</kbd></td></tr>
+<tr><td>Sort the selected lines</td><td>Sort ascending, Sort descending</td><td><kbd>Alt+A</kbd>, <kbd>Alt+D</kbd></td></tr>
+<tr><td>Combine identical lines in a row into one</td><td>Remove consecutive duplicates</td><td><kbd>Alt+M</kbd></td></tr>
+</tbody>
+</table>
+</div>
+<ul>
+<li>When lines are wrapped on the screen, duplicating, deleting, and cutting work on one line as you see it.</li>
+<li>If you sort with a box selection, the text inside the box is compared and the whole lines are sorted.</li>
+<li>Removing duplicates deletes only lines that are the same as the line directly above. To remove identical lines that are apart, sort the lines first.</li>
+</ul>
+
+<h2 id="indent">Indentation and spaces</h2>
+<div class="table">
+<table>
+<thead><tr><th>To do this</th><th>Do this</th></tr></thead>
+<tbody>
+<tr><td>Indent several lines</td><td>Select two or more lines and press <kbd>Tab</kbd> (a tab) or <kbd>Space</kbd> (one space)</td></tr>
+<tr><td>Reduce the indent</td><td>Select two or more lines and press <kbd>Shift+Tab</kbd> or <kbd>Shift+Space</kbd></td></tr>
+<tr><td>Remove spaces at the start of lines</td><td>Edit ▸ Indent and whitespace ▸ Trim leading whitespace (<kbd>Alt+L</kbd>)</td></tr>
+<tr><td>Remove spaces at the end of lines</td><td>Edit ▸ Indent and whitespace ▸ Trim trailing whitespace (<kbd>Alt+R</kbd>)</td></tr>
+<tr><td>Change tabs in the selection to spaces</td><td>Edit ▸ Indent and whitespace ▸ Convert tabs to spaces (<kbd>Ctrl+Alt+F5</kbd>)</td></tr>
+<tr><td>Change spaces in the selection to tabs</td><td>Edit ▸ Indent and whitespace ▸ Convert spaces to tabs (<kbd>Shift+Ctrl+Alt+F5</kbd>)</td></tr>
+</tbody>
+</table>
+</div>
+<p>When you press <kbd>Enter</kbd>, the new line gets the same indent as the line above. The tab width, and whether to insert spaces instead of tabs, are set on the <a href="type-screen.html">Screen page of File type settings</a>.</p>
+
+<h2 id="convert">Convert characters</h2>
+<p>Select text and choose a command from <b>Edit ▸ Convert</b>. If nothing is selected, nothing changes.</p>
+<div class="table">
+<table>
+<thead><tr><th>Command</th><th>Key</th><th>Example</th></tr></thead>
+<tbody>
+<tr><td>Lowercase</td><td><kbd>Ctrl+F6</kbd></td><td>ABC → abc</td></tr>
+<tr><td>Uppercase</td><td><kbd>Ctrl+F7</kbd></td><td>abc → ABC</td></tr>
+<tr><td>Full width to half width</td><td><kbd>Ctrl+F8</kbd></td><td>ＡＢＣ　カナ　かな → ABC ｶﾅ ｶﾅ</td></tr>
+<tr><td>To full-width katakana</td><td><kbd>Ctrl+F9</kbd></td><td>ｶﾅ　かな → カナ　カナ</td></tr>
+<tr><td>To full-width hiragana</td><td><kbd>Ctrl+F10</kbd></td><td>ｶﾅ　カナ → かな　かな</td></tr>
+<tr><td>Alphanumerics to half width</td><td></td><td>ＡＢＣ１２３ → ABC123</td></tr>
+<tr><td>Alphanumerics to full width</td><td></td><td>ABC123 → ＡＢＣ１２３</td></tr>
+<tr><td>Katakana to half width</td><td></td><td>カナ → ｶﾅ</td></tr>
+<tr><td>Half-width katakana to full width</td><td><kbd>Ctrl+F11</kbd></td><td>ｶﾞﾅ → ガナ</td></tr>
+<tr><td>Half-width katakana to hiragana</td><td><kbd>Ctrl+F12</kbd></td><td>ｶﾞﾅ → がな</td></tr>
+</tbody>
+</table>
+</div>
+<p><b>Reconvert (IME)</b> lets you convert text you have already entered again with the Japanese input method.</p>
+
+<h2 id="insert">Insert</h2>
+<ul>
+<li><b>Edit ▸ Insert ▸ Date</b> (<kbd>Alt+;</kbd>) and <b>Time</b> (<kbd>Alt+:</kbd>) insert today's date and the current time. You can change their form on the <a href="settings-format.html">Format page of Common settings</a>.</li>
+<li><b>Control code...</b> lets you choose special characters that cannot be typed with the keyboard.</li>
+<li><b>Recent files list</b> and <b>Recent folders list</b> insert paths, one on each line.</li>
+</ul>
+
+<h2 id="complete">Autocomplete</h2>
+<p>Type the beginning of a word and press <kbd>Ctrl+Space</kbd> to see how it could continue. If there is only one candidate, it is inserted right away.</p>
+<ul>
+<li>Select a candidate with <kbd>↑</kbd> and <kbd>↓</kbd>, and accept it with <kbd>Enter</kbd> or <kbd>→</kbd>. Press <kbd>Esc</kbd> to cancel. You can change the keys that accept a candidate on the <a href="settings-assist.html">Assistance page of Common settings</a>.</li>
+<li>Candidates come from the words in the current document. You can also use your own word list file and the highlighted keywords (see the <a href="type-support.html">Assistance page of File type settings</a>).</li>
+</ul>
+</main>
+</body>
+</html>

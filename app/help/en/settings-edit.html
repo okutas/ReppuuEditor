@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Common settings: Editing - Reppuu Editor Help</title>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="top">
+<nav>
+<span class="product">Reppuu Editor Help</span>
+<a href="index.html">Contents</a>
+<a href="search.html">Search</a>
+<a href="commands.html">Command List</a>
+</nav>
+</header>
+<main>
+<h1>Common settings: Editing</h1>
+<p>How copying and pasting, overwriting, dragging, and the dialogs for choosing files work. To open this page, choose <b>Tools ▸ Common settings...</b> (<kbd>Ctrl+6</kbd>) and select <b>Editing</b>.</p>
+<!-- generated:begin -->
+<nav class="toc">
+<p>On this page</p>
+<ul>
+<li><a href="#copy">Copy</a></li>
+<li><a href="#file-dialogs">File dialogs</a></li>
+<li><a href="#file-dialog-start">Initial folder for file dialogs</a></li>
+<li><a href="#dnd">Drag and drop</a></li>
+<li><a href="#overwrite">Overwrite mode</a></li>
+<li><a href="#etc">Other</a></li>
+</ul>
+</nav>
+<h2 id="copy">Copy</h2>
+<div class="table">
+<table class="settings">
+<thead><tr><th>Item</th><th>Description</th><th>Default</th><th>Settings file key</th></tr></thead>
+<tbody>
+<tr><td>Insert line breaks at wrap points when copying</td><td>When you copy or cut, line breaks are also added where lines are wrapped on the screen. The text can then be pasted into other programs just as it looks here.</td><td>Off</td><td><code>edit.copy_wrap_breaks</code></td></tr>
+<tr><td>Deselect after copying</td><td>Clears the selection after copying.</td><td>Off</td><td><code>edit.copy_deselect</code></td></tr>
+<tr><td>Copy the current line when nothing is selected</td><td>If you copy or cut without selecting anything, the whole line at the cursor is used. When this is off, nothing happens unless something is selected.</td><td>On</td><td><code>edit.copy_no_selection</code></td></tr>
+<tr><td>Paste copied lines at the start of the line</td><td>When you paste a whole line you copied, it is inserted above the current line even if the cursor is in the middle of the line.</td><td>On</td><td><code>edit.line_mode_paste</code></td></tr>
+<tr><td>Convert line endings when pasting</td><td>Changes the line endings of the pasted text to the <b>Input line ending</b> of the document. When this is off, the line endings stay as they were when copied.</td><td>Off</td><td><code>edit.paste_convert_eol</code></td></tr>
+</tbody>
+</table>
+</div>
+<h2 id="file-dialogs">File dialogs</h2>
+<div class="table">
+<table class="settings">
+<thead><tr><th>Item</th><th>Description</th><th>Default</th><th>Settings file key</th></tr></thead>
+<tbody>
+<tr><td>Use Vista-style file dialogs</td><td>Shows the Open and Save As dialogs in the current Windows style. When this is off, the old style is used.</td><td>On</td><td><code>file.vista_dialog</code></td></tr>
+</tbody>
+</table>
+</div>
+<h2 id="file-dialog-start">Initial folder for file dialogs</h2>
+<div class="table">
+<table class="settings">
+<thead><tr><th>Item</th><th>Description</th><th>Default</th><th>Settings file key</th></tr></thead>
+<tbody>
+<tr><td>Initial folder for file dialogs</td><td>The folder shown first in the Open and Save As dialogs. <b>Current folder</b> is the folder that contains the current file.</td><td>Current folder</td><td><code>file.dialog_start</code></td></tr>
+<tr><td>Specific folder</td><td>The folder to use when <b>Specific folder</b> is selected above. You can also use <a href="settings-display.html#meta">names such as <code>%MyDoc%</code></a>.</td><td>(empty)</td><td><code>file.dialog_folder</code></td></tr>
+</tbody>
+</table>
+</div>
+<h2 id="dnd">Drag and drop</h2>
+<div class="table">
+<table class="settings">
+<thead><tr><th>Item</th><th>Description</th><th>Default</th><th>Settings file key</th></tr></thead>
+<tbody>
+<tr><td>Edit by dragging and dropping</td><td>Lets you move and copy the selected text by dragging it with the mouse.</td><td>On</td><td><code>edit.dnd_edit</code></td></tr>
+<tr><td>Allow dragging to other apps</td><td>Lets you drag the selected text to windows of other programs.</td><td>On</td><td><code>edit.dnd_source</code></td></tr>
+</tbody>
+</table>
+</div>
+<h2 id="overwrite">Overwrite mode</h2>
+<div class="table">
+<table class="settings">
+<thead><tr><th>Item</th><th>Description</th><th>Default</th><th>Settings file key</th></tr></thead>
+<tbody>
+<tr><td>Don't overwrite line breaks</td><td>When you reach the end of a line in overwrite mode, characters are added without deleting the line break. When this is off, the line break is overwritten too, so the next line is joined.</td><td>On</td><td><code>edit.overwrite_keep_eol</code></td></tr>
+<tr><td>Fill with a space when overwriting a full-width character with a half-width one</td><td>When you replace a full-width character with a half-width one in overwrite mode, the remaining width is filled with a space so that the characters after it do not move.</td><td>Off</td><td><code>edit.overwrite_fill_space</code></td></tr>
+<tr><td>Delete the selection when typing in a box selection</td><td>When you type with a box selection, the selected text is deleted first. When this is off, the text is kept, and what you type is inserted at the left edge of the box on each line.</td><td>Off</td><td><code>edit.box_input_deletes</code></td></tr>
+</tbody>
+</table>
+</div>
+<h2 id="etc">Other</h2>
+<div class="table">
+<table class="settings">
+<thead><tr><th>Item</th><th>Description</th><th>Default</th><th>Settings file key</th></tr></thead>
+<tbody>
+<tr><td>Treat Unicode line breaks (NEL, LS, PS) as line endings</td><td>Also treats the special characters NEL, LS, and PS as line breaks. This applies to documents you open after changing it.</td><td>Off</td><td><code>edit.unicode_eol</code></td></tr>
+<tr><td>Lock the selection when moving a box selection</td><td>Stays in box selection mode after you use a command in <b>Go ▸ Box select while moving</b>. You can then keep extending the box with the arrow keys alone.</td><td>On</td><td><code>edit.box_move_lock</code></td></tr>
+<tr><td>Select the URL with a single click</td><td>Selects a whole URL when you click it once. To open it, double-click it.</td><td>Off</td><td><code>edit.select_url_on_click</code></td></tr>
+</tbody>
+</table>
+</div>
+<!-- generated:end -->
+</main>
+</body>
+</html>

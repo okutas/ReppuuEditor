@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>困ったとき - 烈風エディタ ヘルプ</title>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="top">
+<nav>
+<span class="product">烈風エディタ ヘルプ</span>
+<a href="index.html">目次</a>
+<a href="search.html">キーワード検索</a>
+<a href="commands.html">コマンド一覧</a>
+</nav>
+</header>
+<main>
+<h1>困ったとき</h1>
+<p>よくある困りごとと、直し方をまとめました。</p>
+<!-- generated:begin -->
+<nav class="toc">
+<p>このページの内容</p>
+<ul>
+<li><a href="#open">開く・読む</a></li>
+<li><a href="#edit">書く・保存する</a></li>
+<li><a href="#search">探す</a></li>
+<li><a href="#keys">キーと画面</a></li>
+<li><a href="#reset">設定を元に戻す</a></li>
+</ul>
+</nav>
+<!-- generated:end -->
+
+<h2 id="open">開く・読む</h2>
+<h3 id="garbled">文字化けする</h3>
+<p>文字コードが違っています。「ファイル ▸ 開き直す」で、「SJIS」や「UTF-8」を選んでください。くわしくは<a href="encoding.html#garbled">文字コードと改行</a>にあります。</p>
+<h3 id="black-dots">文字の間に、知らない印が出る</h3>
+<p>タブ、全角の空白、改行の場所に付く印です。ファイルには書かれていません。消し方は<a href="view.html#marks">表示</a>にあります。</p>
+<h3 id="long-line">長い行が画面の外に出る・途中で折り返される</h3>
+<p>「表示 ▸ 折り返し」で選びます。いつもの形は、<a href="type-screen.html">タイプ別設定の「スクリーン」</a>で決めます。</p>
+<h3 id="columns">桁がそろわない</h3>
+<p>「○」「α」などの文字の幅が合っていないことがあります。<a href="settings-window.html#font">共通設定の「ウィンドウ」</a>の「あいまい幅の文字」を変えてみてください。</p>
+
+<h2 id="edit">書く・保存する</h2>
+<h3 id="cannot-type">文字を打てない</h3>
+<ul>
+<li>タイトルバーに「(ビューモード)」と出ているとき: 「編集 ▸ ビューモード」を選んで切にします。</li>
+<li>タイトルバーに「(上書き禁止)」と出ているとき: ファイルが読み取り専用か、ほかのソフトが使っています。このとき編集もできないようにする設定が、<a href="settings-file.html">共通設定の「ファイル」</a>にあります（「上書き禁止を検出したら編集も禁止にする」）。</li>
+<li>ステータスバーに「読み込み中」などと出ているとき: 終わるまで待ってください。</li>
+</ul>
+<h3 id="overwrite">打つと、後ろの文字が消える</h3>
+<p>「上書き」になっています。<kbd>Insert</kbd> を押すと「挿入」に戻ります。</p>
+<h3 id="cannot-save">保存できない</h3>
+<p>読み取り専用のファイルや、書き込む権利の無いフォルダーには保存できません。「ファイル ▸ 名前を付けて保存...」で、別の場所に保存してください。書いた内容は、保存できなくても残っています。</p>
+<h3 id="locked">ほかのソフトで、ファイルを書き換えられない</h3>
+<p>烈風エディタで開いている間は、ほかのソフトに上書きさせないようになっています。ファイルを閉じるか、<a href="settings-file.html#lock">排他制御</a>を「しない」にしてください。</p>
+<h3 id="lost">保存する前に終わってしまった</h3>
+<p>もう一度起動すると、書きかけの文書を復元するかを聞きます。「はい」を選んでください。くわしくは<a href="files.html#recovery">ファイル</a>にあります。</p>
+
+<h2 id="search">探す</h2>
+<h3 id="not-found">あるはずの文字が見つからない</h3>
+<ul>
+<li>検索のパネルの「単語単位で探す」「英大文字と小文字を区別する」「正規表現」のチェックを見てください。</li>
+<li>カーソルより上は探しません。「先頭(末尾)から再検索する」を入にすると、全体を探します。</li>
+<li>Grep では、「対象ファイル」と「文字コードセット」も見てください。</li>
+</ul>
+
+<h2 id="keys">キーと画面</h2>
+<h3 id="key-dead">キーが効かない</h3>
+<ul>
+<li>ほかのソフトが、先に同じキーを使っていることがあります。画面を録画するソフトなどを確かめるか、<a href="settings-keys.html">キー割り当て</a>で別のキーに変えてください。</li>
+<li>CSV を表として見ているときは、キーの働きが変わります。</li>
+</ul>
+<h3 id="no-bar">ツールバーやステータスバーが消えた</h3>
+<p>「表示」メニューから選び直してください。<kbd>Ctrl+1</kbd> でツールバー、<kbd>Ctrl+3</kbd> でステータスバーを切り替えます。</p>
+<h3 id="f1">F1 を押しても、このヘルプが出ない</h3>
+<p>本文での <kbd>F1</kbd> は、<a href="external.html#ext-help">外部 HTML ヘルプ</a>を引くキーです。このヘルプは、「ヘルプ ▸ ヘルプの目次」（<kbd>Alt+F1</kbd>）で開きます。</p>
+
+<h2 id="reset">設定を元に戻す</h2>
+<div class="table">
+<table>
+<thead><tr><th>戻したいもの</th><th>操作</th></tr></thead>
+<tbody>
+<tr><td>キー割り当て</td><td>共通設定の「キー割り当て」で「すべて既定に戻す」</td></tr>
+<tr><td>メニュー、ツールバー</td><td>共通設定の「メインメニュー」「カスタムメニュー」「ツールバー」で「既定に戻す」</td></tr>
+<tr><td>ファイルの種類ごとの設定</td><td>「ツール ▸ タイプ別設定一覧...」で選んで「初期化」</td></tr>
+<tr><td>すべて</td><td>下を見てください</td></tr>
+</tbody>
+</table>
+</div>
+<ol>
+<li>共通設定の左下の「設定フォルダー &gt;&gt;」から「開く」を選びます。</li>
+<li>烈風エディタを終えます。</li>
+<li>開いたフォルダーの <code>settings.toml</code> の名前を、<code>settings-old.toml</code> のように変えます。タイプ別設定も戻すときは <code>types.toml</code> も同じようにします。</li>
+<li>烈風エディタを起動すると、はじめの設定に戻ります。前の設定が必要なときは、名前を元に戻します。</li>
+</ol>
+<p class="note">烈風エディタの実行ファイルと同じフォルダーに <code>settings.toml</code> を置いて<a href="settings.html#portable">持ち歩いている</a>ときは、名前を変える代わりに、中身を空にしてください。名前を変えると、設定の置き場所が変わってしまいます。</p>
+</main>
+</body>
+</html>

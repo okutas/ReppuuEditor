@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Common settings: Assistance - Reppuu Editor Help</title>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="top">
+<nav>
+<span class="product">Reppuu Editor Help</span>
+<a href="index.html">Contents</a>
+<a href="search.html">Search</a>
+<a href="commands.html">Command List</a>
+</nav>
+</header>
+<main>
+<h1>Common settings: Assistance</h1>
+<p>Autocomplete, external help, keyword help, and MIGEMO. To open this page, choose <b>Tools ▸ Common settings...</b> (<kbd>Ctrl+6</kbd>) and select <b>Assistance</b>.</p>
+<!-- generated:begin -->
+<nav class="toc">
+<p>On this page</p>
+<ul>
+<li><a href="#complete">Autocomplete</a></li>
+<li><a href="#ext-help">External help</a></li>
+<li><a href="#ext-html-help">External HTML help</a></li>
+<li><a href="#keyword-help">Keyword help</a></li>
+<li><a href="#migemo">Migemo</a></li>
+</ul>
+</nav>
+<h2 id="complete">Autocomplete</h2>
+<div class="table">
+<table class="settings">
+<thead><tr><th>Item</th><th>Description</th><th>Default</th><th>Settings file key</th></tr></thead>
+<tbody>
+<tr><td>Accept with the Enter key</td><td>Accepts an autocomplete candidate with <kbd>Enter</kbd>.</td><td>On</td><td><code>complete.key_enter</code></td></tr>
+<tr><td>Accept with the Tab key</td><td>Accepts an autocomplete candidate with <kbd>Tab</kbd>.</td><td>Off</td><td><code>complete.key_tab</code></td></tr>
+<tr><td>Accept with the Right arrow key</td><td>Accepts an autocomplete candidate with <kbd>→</kbd>.</td><td>On</td><td><code>complete.key_right</code></td></tr>
+</tbody>
+</table>
+</div>
+<h2 id="ext-help">External help</h2>
+<div class="table">
+<table class="settings">
+<thead><tr><th>Item</th><th>Description</th><th>Default</th><th>Settings file key</th></tr></thead>
+<tbody>
+<tr><td>File</td><td>The file that opens with <b>Help ▸ External help</b> (<kbd>Ctrl+F1</kbd>).</td><td>(empty)</td><td><code>assist.ext_help</code></td></tr>
+</tbody>
+</table>
+</div>
+<h2 id="ext-html-help">External HTML help</h2>
+<div class="table">
+<table class="settings">
+<thead><tr><th>Item</th><th>Description</th><th>Default</th><th>Settings file key</th></tr></thead>
+<tbody>
+<tr><td>File</td><td>The file that opens with <b>Help ▸ External HTML help</b> (<kbd>F1</kbd>). You can use <code>.chm</code> and <code>.col</code> files.</td><td>(empty)</td><td><code>assist.ext_html_help</code></td></tr>
+<tr><td>Use one viewer</td><td>Uses the same help window whichever window you open it from. When this is off, each window opens its own help window.</td><td>On</td><td><code>assist.html_help_single</code></td></tr>
+</tbody>
+</table>
+</div>
+<h2 id="keyword-help">Keyword help</h2>
+<div class="table">
+<table class="settings">
+<thead><tr><th>Item</th><th>Description</th><th>Default</th><th>Settings file key</th></tr></thead>
+<tbody>
+<tr><td>Font face</td><td>The font of the descriptions in keyword help. Click <b>Reset to default</b> to empty it again.</td><td>(empty)</td><td><code>assist.keyword_help_font_face</code></td></tr>
+<tr><td>Font size</td><td>The size of the text of the descriptions in keyword help. 0 means the same size as the find panel.</td><td>0 (0 to 72)</td><td><code>assist.keyword_help_font_size</code></td></tr>
+</tbody>
+</table>
+</div>
+<h2 id="migemo">Migemo</h2>
+<div class="table">
+<table class="settings">
+<thead><tr><th>Item</th><th>Description</th><th>Default</th><th>Settings file key</th></tr></thead>
+<tbody>
+<tr><td>DLL</td><td>The location of <code>migemo.dll</code>. If this is empty, the one in the same folder as Reppuu Editor is used. Only the 64-bit version can be used.</td><td>(empty)</td><td><code>migemo.dll</code></td></tr>
+<tr><td>Dictionary folder</td><td>The folder that contains the MIGEMO dictionary. If this is empty, <code>dict</code> in the same folder as Reppuu Editor is used.</td><td>(empty)</td><td><code>migemo.dict</code></td></tr>
+</tbody>
+</table>
+</div>
+<!-- generated:end -->
+<ul>
+<li>For how to use autocomplete, see <a href="edit.html#complete">Editing</a>.</li>
+<li>For how to use external help and keyword help, see <a href="external.html#ext-help">Working with other programs</a>. To use different help for each type of file, set it on the <a href="type-support.html">Assistance page of File type settings</a>. If a file is set there, it is used first.</li>
+<li>MIGEMO lets you find Japanese text by typing it in the Latin alphabet. For how to use it, see <a href="search-replace.html#migemo">Find and replace</a>.</li>
+</ul>
+</main>
+</body>
+</html>

@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Key macros - Reppuu Editor Help</title>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="top">
+<nav>
+<span class="product">Reppuu Editor Help</span>
+<a href="index.html">Contents</a>
+<a href="search.html">Search</a>
+<a href="commands.html">Command List</a>
+</nav>
+</header>
+<main>
+<h1>Key macros</h1>
+<p>A key macro records actions you repeat often, so that you can do them all with a single key.</p>
+<!-- generated:begin -->
+<nav class="toc">
+<p>On this page</p>
+<ul>
+<li><a href="#record">Record and run</a></li>
+<li><a href="#example">Example: add "- " to the start of a line</a></li>
+<li><a href="#what">What is recorded</a></li>
+<li><a href="#stop">When a macro stops partway</a></li>
+<li><a href="#file">Keep a macro in a file</a></li>
+</ul>
+</nav>
+<!-- generated:end -->
+
+<h2 id="record">Record and run</h2>
+<ol>
+<li>Choose <b>Tools ▸ Key macro ▸ Start recording</b> (<kbd>Shift+Ctrl+M</kbd>). "REC" is shown on the status bar.</li>
+<li>Do what you want to record.</li>
+<li>Press <kbd>Shift+Ctrl+M</kbd> again to stop recording.</li>
+<li>Choose <b>Tools ▸ Key macro ▸ Run</b> (<kbd>Shift+Ctrl+L</kbd>) to repeat the same actions.</li>
+</ol>
+<p>A single Undo (<kbd>Ctrl+Z</kbd>) reverses everything done by one run.</p>
+
+<h2 id="example">Example: add "- " to the start of a line</h2>
+<ol>
+<li>Put the cursor on the line and press <kbd>Shift+Ctrl+M</kbd> to start recording.</li>
+<li>Press <kbd>Home</kbd>, type "- ", and press <kbd>↓</kbd>.</li>
+<li>Press <kbd>Shift+Ctrl+M</kbd> to stop recording.</li>
+<li>Each time you press <kbd>Shift+Ctrl+L</kbd>, "- " is added to the next line.</li>
+</ol>
+
+<h2 id="what">What is recorded</h2>
+<div class="table">
+<table>
+<thead><tr><th>Recorded</th><th>Not recorded</th></tr></thead>
+<tbody>
+<tr><td>Typing, moving the cursor, selecting</td><td>Clicking and dragging with the mouse</td></tr>
+<tr><td>Copying, pasting, conversion, line operations</td><td>Opening and saving files</td></tr>
+<tr><td>Finding, replacing, going to a line</td><td>Changing settings, working with windows and tabs</td></tr>
+<tr><td>Grep, running external commands</td><td>Opening and closing dialogs</td></tr>
+</tbody>
+</table>
+</div>
+<p>Only actions in the window where you started recording are recorded.</p>
+
+<h2 id="stop">When a macro stops partway</h2>
+<ul>
+<li>Press <kbd>Esc</kbd> while a macro is running to stop it.</li>
+<li>If the macro cannot continue, for example because a search finds nothing, it stops there, and the status bar shows the number of the step where it stopped.</li>
+</ul>
+
+<h2 id="file">Keep a macro in a file</h2>
+<p>A recording is kept until you exit Reppuu Editor. To use it later, save it to a file with <b>Tools ▸ Key macro ▸ Save...</b> (<kbd>Ctrl+M</kbd>). To use it again, load it with <b>Load...</b> (<kbd>Ctrl+L</kbd>), and then choose <b>Run</b>.</p>
+<p>Each time you stop recording, the macro is also written to <code>recorded.rkm</code> in the <a href="settings-macro.html">macro folder</a>. The next recording replaces it.</p>
+
+<h3 id="file-format">Contents of the file</h3>
+<p>The file is plain text with one action on each line. You can open it in Reppuu Editor and edit it.</p>
+<pre># Add "- " to the start of the line
+Go.CursorLineStart
+Edit.Text "- "
+Go.CursorDown</pre>
+<p>The names of the actions are the identifiers in the <a href="commands.html">Command List</a>. To enter text, write <code>Edit.Text</code> followed by the text in <code>"</code>. Lines that begin with <code>#</code> are skipped.</p>
+</main>
+</body>
+</html>

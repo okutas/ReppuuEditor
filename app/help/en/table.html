@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CSV and TSV tables - Reppuu Editor Help</title>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="top">
+<nav>
+<span class="product">Reppuu Editor Help</span>
+<a href="index.html">Contents</a>
+<a href="search.html">Search</a>
+<a href="commands.html">Command List</a>
+</nav>
+</header>
+<main>
+<h1>CSV and TSV tables</h1>
+<p>You can view and edit CSV (comma-separated) and TSV (tab-separated) files as tables.</p>
+<!-- generated:begin -->
+<nav class="toc">
+<p>On this page</p>
+<ul>
+<li><a href="#show">View as a table</a></li>
+<li><a href="#move">Move between and select cells</a></li>
+<li><a href="#edit">Edit cells</a></li>
+<li><a href="#copy">Copy and paste</a></li>
+<li><a href="#rows">Add and delete rows and columns</a></li>
+<li><a href="#sort">Sort</a></li>
+<li><a href="#filter">Filter</a></li>
+<li><a href="#text">Make plain text easier to read</a></li>
+</ul>
+</nav>
+<!-- generated:end -->
+
+<h2 id="show">View as a table</h2>
+<p><b>View ▸ Table view</b> (<kbd>Shift+F5</kbd>) switches between plain text and the table. A file is always shown as plain text when you open it.</p>
+<ul>
+<li>The delimiter is determined automatically. If it is wrong, choose the right one from <b>View ▸ CSV delimiter</b> and <b>CSV quote</b>.</li>
+<li>The first row is used as the header and always stays at the top. If the file has no header, turn off <b>View ▸ Freeze header row</b>.</li>
+<li>If you <a href="view.html#split">split the screen</a>, you can show one part as a table and the other as plain text.</li>
+</ul>
+
+<h2 id="move">Move between and select cells</h2>
+<div class="table">
+<table>
+<thead><tr><th>To do this</th><th>Press</th></tr></thead>
+<tbody>
+<tr><td>Move to the next cell</td><td>The arrow keys. You can also press <kbd>Tab</kbd> to move right and <kbd>Enter</kbd> to move down</td></tr>
+<tr><td>Move to the edge of the table</td><td><kbd>Ctrl</kbd> + arrow keys</td></tr>
+<tr><td>Select a range</td><td><kbd>Shift</kbd> + arrow keys, or drag</td></tr>
+<tr><td>Select a whole column</td><td><kbd>Ctrl+Space</kbd>, or click the column number</td></tr>
+<tr><td>Select a whole row</td><td><kbd>Shift+Space</kbd>, or click the row number</td></tr>
+<tr><td>Select the whole table</td><td><kbd>Ctrl+A</kbd></td></tr>
+</tbody>
+</table>
+</div>
+
+<h2 id="edit">Edit cells</h2>
+<ul>
+<li>Select a cell and start typing to replace its value.</li>
+<li>To edit the current value, press <kbd>F2</kbd> or double-click the cell.</li>
+<li>Press <kbd>Enter</kbd> or <kbd>Tab</kbd> to finish. Press <kbd>Esc</kbd> to cancel.</li>
+<li>To start a new line inside a cell, press <kbd>Alt+Enter</kbd>.</li>
+<li>Press <kbd>Delete</kbd> to clear the values of the selected cells.</li>
+</ul>
+<p>The quotation marks that are needed when a value contains commas or line breaks are added automatically.</p>
+
+<h2 id="copy">Copy and paste</h2>
+<p>You can copy and paste directly to and from a spreadsheet program. If you copy a single value and paste it into a larger selection, every cell in the selection gets that value.</p>
+
+<h2 id="rows">Add and delete rows and columns</h2>
+<p>Choose a command from <b>Edit ▸ Table rows and columns</b>, or from the menu that appears when you right-click.</p>
+<div class="table">
+<table>
+<thead><tr><th>To do this</th><th>Do this</th></tr></thead>
+<tbody>
+<tr><td>Add or delete rows</td><td>Insert rows, Delete rows. As many rows as you have selected are added above</td></tr>
+<tr><td>Add or delete columns</td><td>Insert columns, Delete columns. As many columns as you have selected are added to the left</td></tr>
+<tr><td>Fit the width of a column</td><td>Autofit column width. Or double-click the border between column numbers</td></tr>
+</tbody>
+</table>
+</div>
+<p>Drag the border between column numbers to set any width. The widths are not saved in the file.</p>
+
+<h2 id="sort">Sort</h2>
+<p>Select a cell in the column to sort by, and press <kbd>Alt+A</kbd> (ascending) or <kbd>Alt+D</kbd> (descending).</p>
+<ul>
+<li>Numbers and dates are sorted by their value. Empty cells always come last.</li>
+<li>If two or more rows are selected, only those rows are sorted.</li>
+<li>The header row does not move.</li>
+<li>Sorting also changes the order of the lines in the file. To go back to the original order, use Undo (<kbd>Ctrl+Z</kbd>).</li>
+</ul>
+
+<h2 id="filter">Filter</h2>
+<p>A filter shows only the rows that meet a condition. The other rows are just hidden. They are not removed from the file.</p>
+<ol>
+<li>Select a cell in the column to filter by, and press <kbd>Alt+↓</kbd>.</li>
+<li>Under <b>Select values</b>, select the check boxes of the values to show. Type in <b>Search</b> to shorten the list.</li>
+<li>To use a condition such as "Contains" or "Is greater than or equal to", select <b>Match a condition</b>.</li>
+<li>Click <b>OK</b>.</li>
+</ol>
+<ul>
+<li>If you turn on <b>Edit ▸ Table sort and filter ▸ Filter</b>, buttons appear next to the column numbers. You can also set conditions from there.</li>
+<li>If you set conditions on several columns, only the rows that meet all of them are shown.</li>
+<li><b>Filter by selected cell value</b> shows only the rows that have the same value as the current cell.</li>
+<li>To show all the rows, choose <b>Remove filter</b>.</li>
+<li>If you change a value while a filter is on, the row is not hidden right away. To apply the conditions again, choose <b>Reapply filter</b>.</li>
+</ul>
+<p class="note">Find and replace also work on hidden rows.</p>
+
+<h2 id="text">Make plain text easier to read</h2>
+<ul>
+<li>In CSV and TSV files, each column is shown in a different color.</li>
+<li>To line up the starts of the columns, set <b>TSV/CSV mode</b> on the <a href="type-screen.html#layout">Screen page of File type settings</a> to TSV or CSV.</li>
+</ul>
+</main>
+</body>
+</html>

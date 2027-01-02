@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>共通設定: 検索 - 烈風エディタ ヘルプ</title>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="top">
+<nav>
+<span class="product">烈風エディタ ヘルプ</span>
+<a href="index.html">目次</a>
+<a href="search.html">キーワード検索</a>
+<a href="commands.html">コマンド一覧</a>
+</nav>
+</header>
+<main>
+<h1>共通設定: 検索</h1>
+<p>検索・Grep・タグジャンプの動きを決めます。「ツール ▸ 共通設定...」（<kbd>Ctrl+6</kbd>）の「検索」で開きます。</p>
+<!-- generated:begin -->
+<nav class="toc">
+<p>このページの内容</p>
+<ul>
+<li><a href="#search-all">検索・置換・Grep</a></li>
+<li><a href="#grep">Grep</a></li>
+<li><a href="#tag-jump">Grep 結果からのタグジャンプ</a></li>
+<li><a href="#tag-files">タグファイル</a></li>
+<li><a href="#regex-status">正規表現ライブラリの状態</a></li>
+<li><a href="#tag-range">タグファイルを探す範囲</a></li>
+</ul>
+</nav>
+<h2 id="search-all">検索・置換・Grep</h2>
+<div class="table">
+<table class="settings">
+<thead><tr><th>項目</th><th>説明</th><th>はじめの値</th><th>設定ファイルのキー</th></tr></thead>
+<tbody>
+<tr><td>カーソル位置の文字列を検索文字列の初期値にする</td><td>検索・置換・Grep を開いたとき、選んでいる文字か、カーソルの位置の単語を、探す文字の欄に入れます。切のときは、前に探した文字が入ります。</td><td>入</td><td><code>search.default_from_cursor</code></td></tr>
+<tr><td>次・前を検索するとき、ほかのビューでの条件変更を引き継ぐ</td><td>探す文字と条件を、すべてのウィンドウで同じにします。あるウィンドウで探した文字を、別のウィンドウの <kbd>F3</kbd> で続けて探せます。</td><td>入</td><td><code>search.share_conditions</code></td></tr>
+<tr><td>正規表現ライブラリ</td><td>正規表現の検索に使う <code>bregonig.dll</code> の場所です。空のときは、烈風エディタと同じフォルダーにあれば使い、無ければ内蔵の正規表現を使います。64 ビット版だけを使えます。</td><td>（空）</td><td><code>search.regex_library</code></td></tr>
+</tbody>
+</table>
+</div>
+<h2 id="grep">Grep</h2>
+<div class="table">
+<table class="settings">
+<thead><tr><th>項目</th><th>説明</th><th>はじめの値</th><th>設定ファイルのキー</th></tr></thead>
+<tbody>
+<tr><td>Grep 結果を閉じるとき、保存を確認する</td><td>Grep の結果を保存せずに閉じるとき、保存するかを確認します。</td><td>切</td><td><code>grep.confirm_on_close</code></td></tr>
+<tr><td>結果をリアルタイムで表示する</td><td>見つかったものから順に、結果に出します。切のときは、探し終わってからまとめて出します。</td><td>入</td><td><code>grep.realtime</code></td></tr>
+</tbody>
+</table>
+</div>
+<h2 id="tag-jump">Grep 結果からのタグジャンプ</h2>
+<div class="table">
+<table class="settings">
+<thead><tr><th>項目</th><th>説明</th><th>はじめの値</th><th>設定ファイルのキー</th></tr></thead>
+<tbody>
+<tr><td>Enter キーでタグジャンプ</td><td>Grep の結果の行で <kbd>Enter</kbd> を押すと、そのファイルのその場所を開きます。</td><td>入</td><td><code>grep.tagjump_enter</code></td></tr>
+<tr><td>ダブルクリックでタグジャンプ</td><td>Grep の結果の行をダブルクリックすると、そのファイルのその場所を開きます。</td><td>入</td><td><code>grep.tagjump_dblclick</code></td></tr>
+</tbody>
+</table>
+</div>
+<h2 id="tag-files">タグファイル</h2>
+<div class="table">
+<table class="settings">
+<thead><tr><th>項目</th><th>説明</th><th>はじめの値</th><th>設定ファイルのキー</th></tr></thead>
+<tbody>
+<tr><td>タグファイルの検索</td><td>「移動 ▸ ダイレクトタグジャンプ」で、上のフォルダーのタグファイルまで探すかです。</td><td>見つかったら次のタグファイルは探さない</td><td><code>search.tagfile_search</code></td></tr>
+<tr><td>キーワード指定のタグファイルの検索</td><td>「移動 ▸ キーワードを指定してタグジャンプ...」での、同じ項目です。</td><td>見つかったら次のタグファイルは探さない</td><td><code>search.tagfile_search_keyword</code></td></tr>
+</tbody>
+</table>
+</div>
+<!-- generated:end -->
+
+<h2 id="regex-status">正規表現ライブラリの状態</h2>
+<p>「正規表現ライブラリ」の下の「状態」に、今どちらの正規表現を使っているかが出ます。ファイルを読めなかったときは、その理由が出て、内蔵の正規表現で動きます。</p>
+<p>この設定は、検索・置換・Grep と、アウトラインのルールファイルに効きます。<a href="type-regex.html">正規表現キーワード</a>の色分けは、いつも内蔵の正規表現を使います。</p>
+
+<h2 id="tag-range">タグファイルを探す範囲</h2>
+<p>タグファイル（<code>tags</code>）は、今のファイルのあるフォルダーから、上のフォルダーへ順に探します。タグファイルが見つかったあと、さらに上も探すかを選びます。</p>
+<div class="table">
+<table>
+<thead><tr><th>選ぶもの</th><th>動き</th></tr></thead>
+<tbody>
+<tr><td>次のタグファイルは探さない</td><td>最初のタグファイルだけを見ます</td></tr>
+<tr><td>見つかったら次のタグファイルは探さない</td><td>探す名前が見つかるまで、上へ進みます</td></tr>
+<tr><td>完全一致で見つかったら次のタグファイルは探さない</td><td>名前がぴったり同じものが見つかるまで、上へ進みます</td></tr>
+<tr><td>次のタグファイルも探す</td><td>すべてのタグファイルを見ます</td></tr>
+</tbody>
+</table>
+</div>
+<p>タグジャンプの使い方は、<a href="jump.html#tag">ジャンプ</a>にあります。</p>
+</main>
+</body>
+</html>

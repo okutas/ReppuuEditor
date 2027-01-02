@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>共通設定: 編集 - 烈風エディタ ヘルプ</title>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="top">
+<nav>
+<span class="product">烈風エディタ ヘルプ</span>
+<a href="index.html">目次</a>
+<a href="search.html">キーワード検索</a>
+<a href="commands.html">コマンド一覧</a>
+</nav>
+</header>
+<main>
+<h1>共通設定: 編集</h1>
+<p>コピーと貼り付け、上書き、ドラッグ、ファイルを選ぶ画面の動きを決めます。「ツール ▸ 共通設定...」（<kbd>Ctrl+6</kbd>）の「編集」で開きます。</p>
+<!-- generated:begin -->
+<nav class="toc">
+<p>このページの内容</p>
+<ul>
+<li><a href="#copy">コピー</a></li>
+<li><a href="#file-dialogs">ファイルダイアログ</a></li>
+<li><a href="#file-dialog-start">ファイルダイアログの初期位置</a></li>
+<li><a href="#dnd">ドラッグドロップ</a></li>
+<li><a href="#overwrite">上書きモード</a></li>
+<li><a href="#etc">その他</a></li>
+</ul>
+</nav>
+<h2 id="copy">コピー</h2>
+<div class="table">
+<table class="settings">
+<thead><tr><th>項目</th><th>説明</th><th>はじめの値</th><th>設定ファイルのキー</th></tr></thead>
+<tbody>
+<tr><td>折り返し位置に改行を入れてコピー</td><td>コピーと切り取りのとき、画面の折り返しの位置にも改行を入れます。見えているとおりの形で、ほかのソフトに貼り付けられます。</td><td>切</td><td><code>edit.copy_wrap_breaks</code></td></tr>
+<tr><td>コピー後に選択を解除する</td><td>コピーしたあと、選んだ状態をやめます。</td><td>切</td><td><code>edit.copy_deselect</code></td></tr>
+<tr><td>選択なしでも現在行をコピーできる</td><td>何も選ばずにコピーか切り取りをすると、カーソルのある行の全体が対象になります。切のときは、選んでいなければ何もしません。</td><td>入</td><td><code>edit.copy_no_selection</code></td></tr>
+<tr><td>ライン単位のコピーを行頭に貼り付ける</td><td>行の全体をコピーしたものを貼り付けるとき、カーソルが行の途中にあっても、その行の上に入れます。</td><td>入</td><td><code>edit.line_mode_paste</code></td></tr>
+<tr><td>改行コードを変換して貼り付ける</td><td>貼り付ける文字の改行を、文書の「入力の改行コード」にそろえます。切のときは、コピーしたときの改行のまま入ります。</td><td>切</td><td><code>edit.paste_convert_eol</code></td></tr>
+</tbody>
+</table>
+</div>
+<h2 id="file-dialogs">ファイルダイアログ</h2>
+<div class="table">
+<table class="settings">
+<thead><tr><th>項目</th><th>説明</th><th>はじめの値</th><th>設定ファイルのキー</th></tr></thead>
+<tbody>
+<tr><td>Vista スタイルのファイルダイアログを使う</td><td>「開く」「名前を付けて保存」の画面を、今の Windows の形で出します。切のときは、古い形で出します。</td><td>入</td><td><code>file.vista_dialog</code></td></tr>
+</tbody>
+</table>
+</div>
+<h2 id="file-dialog-start">ファイルダイアログの初期位置</h2>
+<div class="table">
+<table class="settings">
+<thead><tr><th>項目</th><th>説明</th><th>はじめの値</th><th>設定ファイルのキー</th></tr></thead>
+<tbody>
+<tr><td>ファイルダイアログの初期位置</td><td>「開く」「名前を付けて保存」の画面で、最初に出すフォルダーです。「カレントフォルダー」は、今のファイルのあるフォルダーです。</td><td>カレントフォルダー</td><td><code>file.dialog_start</code></td></tr>
+<tr><td>指定フォルダー</td><td>上で「指定フォルダー」を選んだときのフォルダーです。<a href="settings-display.html#meta"><code>%MyDoc%</code> のような書き方</a>も使えます。</td><td>（空）</td><td><code>file.dialog_folder</code></td></tr>
+</tbody>
+</table>
+</div>
+<h2 id="dnd">ドラッグドロップ</h2>
+<div class="table">
+<table class="settings">
+<thead><tr><th>項目</th><th>説明</th><th>はじめの値</th><th>設定ファイルのキー</th></tr></thead>
+<tbody>
+<tr><td>ドラッグドロップで編集する</td><td>選んだ文字をマウスで引っぱって、移動やコピーができます。</td><td>入</td><td><code>edit.dnd_edit</code></td></tr>
+<tr><td>ほかのアプリへドラッグできるようにする</td><td>選んだ文字を、ほかのソフトのウィンドウへ引っぱって入れられます。</td><td>入</td><td><code>edit.dnd_source</code></td></tr>
+</tbody>
+</table>
+</div>
+<h2 id="overwrite">上書きモード</h2>
+<div class="table">
+<table class="settings">
+<thead><tr><th>項目</th><th>説明</th><th>はじめの値</th><th>設定ファイルのキー</th></tr></thead>
+<tbody>
+<tr><td>改行コードは上書きしない</td><td>上書きモードで行の終わりまで来たとき、改行を消さずに文字を足します。切のときは、改行も上書きするので、次の行とつながります。</td><td>入</td><td><code>edit.overwrite_keep_eol</code></td></tr>
+<tr><td>全角文字を半角で上書きするとき、空白で埋める</td><td>上書きモードで全角の文字を半角の文字に変えたとき、余った幅を空白で埋めて、後ろの文字がずれないようにします。</td><td>切</td><td><code>edit.overwrite_fill_space</code></td></tr>
+<tr><td>矩形入力で選択範囲を削除する</td><td>四角く選んで文字を打ったとき、選んだ中身を消してから入れます。切のときは、中身を残して、各行の左端に入れます。</td><td>切</td><td><code>edit.box_input_deletes</code></td></tr>
+</tbody>
+</table>
+</div>
+<h2 id="etc">その他</h2>
+<div class="table">
+<table class="settings">
+<thead><tr><th>項目</th><th>説明</th><th>はじめの値</th><th>設定ファイルのキー</th></tr></thead>
+<tbody>
+<tr><td>Unicode の改行(NEL・LS・PS)を改行として扱う</td><td>NEL・LS・PS という特別な文字も、改行として扱います。変えたあとに開いた文書から効きます。</td><td>切</td><td><code>edit.unicode_eol</code></td></tr>
+<tr><td>矩形選択移動で選択をロックする</td><td>「移動 ▸ 矩形で選択しながら移動」を使ったあと、矩形選択モードのままにします。続けて矢印キーだけで広げられます。</td><td>入</td><td><code>edit.box_move_lock</code></td></tr>
+<tr><td>クリックで URL を選択する</td><td>URL を 1 回クリックすると、URL の全体を選びます。開くときはダブルクリックです。</td><td>切</td><td><code>edit.select_url_on_click</code></td></tr>
+</tbody>
+</table>
+</div>
+<!-- generated:end -->
+</main>
+</body>
+</html>

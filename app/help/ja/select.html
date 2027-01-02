@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>移動と選択 - 烈風エディタ ヘルプ</title>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="top">
+<nav>
+<span class="product">烈風エディタ ヘルプ</span>
+<a href="index.html">目次</a>
+<a href="search.html">キーワード検索</a>
+<a href="commands.html">コマンド一覧</a>
+</nav>
+</header>
+<main>
+<h1>移動と選択</h1>
+<p>カーソルの動かし方と、文字の範囲の選び方を説明します。四角く選ぶ方法と、カーソルをいくつも置く方法もここにあります。</p>
+<!-- generated:begin -->
+<nav class="toc">
+<p>このページの内容</p>
+<ul>
+<li><a href="#move">カーソルを動かす</a></li>
+<li><a href="#select">範囲を選ぶ</a></li>
+<li><a href="#box">四角く選ぶ（矩形選択）</a></li>
+<li><a href="#multi">カーソルをいくつも置く（複数カーソル）</a></li>
+<li><a href="#mouse">マウスでできること</a></li>
+</ul>
+</nav>
+<!-- generated:end -->
+
+<h2 id="move">カーソルを動かす</h2>
+<div class="table">
+<table>
+<thead><tr><th>行き先</th><th>キー</th></tr></thead>
+<tbody>
+<tr><td>1 文字、1 行</td><td><kbd>←</kbd>・<kbd>→</kbd>・<kbd>↑</kbd>・<kbd>↓</kbd></td></tr>
+<tr><td>となりの単語</td><td><kbd>Ctrl+←</kbd>・<kbd>Ctrl+→</kbd></td></tr>
+<tr><td>行の先頭・終わり</td><td><kbd>Home</kbd>・<kbd>End</kbd></td></tr>
+<tr><td>1 ページ上・下</td><td><kbd>PageUp</kbd>・<kbd>PageDown</kbd></td></tr>
+<tr><td>半ページ上・下</td><td><kbd>Ctrl+PageUp</kbd>・<kbd>Ctrl+PageDown</kbd></td></tr>
+<tr><td>ファイルの先頭・末尾</td><td><kbd>Ctrl+Home</kbd>・<kbd>Ctrl+End</kbd></td></tr>
+</tbody>
+</table>
+</div>
+<ul>
+<li>カーソルを動かさずに画面だけを動かすときは、<kbd>Ctrl+↑</kbd>・<kbd>Ctrl+↓</kbd> か、マウスのホイールを使います。</li>
+<li>「移動 ▸ カーソルの移動 ▸ カーソル行を中央へ」（<kbd>Ctrl+H</kbd>）で、今の行を画面の真ん中に出します。</li>
+<li>段落ごとの移動も「移動 ▸ カーソルの移動」にあります。段落は、空の行で区切られたまとまりです。</li>
+<li>決まった行やブックマークへ飛ぶ方法は、<a href="jump.html">ジャンプ</a>にあります。</li>
+</ul>
+
+<h2 id="select">範囲を選ぶ</h2>
+<div class="table">
+<table>
+<thead><tr><th>選ぶもの</th><th>マウス</th><th>キー</th></tr></thead>
+<tbody>
+<tr><td>好きな範囲</td><td>ドラッグ。または、始まりをクリックして、終わりを <kbd>Shift</kbd> を押しながらクリック</td><td><kbd>Shift</kbd> を押しながら移動のキー</td></tr>
+<tr><td>単語</td><td>ダブルクリック</td><td><kbd>Ctrl+W</kbd></td></tr>
+<tr><td>1 行</td><td>トリプルクリック。または行番号をクリック</td><td></td></tr>
+<tr><td>いくつもの行</td><td>行番号をドラッグ</td><td></td></tr>
+<tr><td>全体</td><td>4 回続けてクリック</td><td><kbd>Ctrl+A</kbd></td></tr>
+</tbody>
+</table>
+</div>
+<p><kbd>Esc</kbd> で、選ぶのをやめます。</p>
+<h3 id="select-mode">範囲選択モード</h3>
+<p><kbd>F6</kbd> を押すと、<kbd>Shift</kbd> を押し続けなくても、移動のキーだけで範囲が広がります。広い範囲を選ぶときに便利です。もう一度 <kbd>F6</kbd> か <kbd>Esc</kbd> で終わります。</p>
+
+<h2 id="box">四角く選ぶ（矩形選択）</h2>
+<p>表のように縦にそろった部分だけを選べます。</p>
+<ul>
+<li>マウス: <kbd>Alt</kbd> を押しながらドラッグします。</li>
+<li>キー: <kbd>Alt</kbd> を押しながら矢印キーを押します。<kbd>Shift+F6</kbd> を押すと、矢印キーだけで広げられるようになります。</li>
+</ul>
+<p>選んだあとは、次のことができます。</p>
+<div class="table">
+<table>
+<thead><tr><th>操作</th><th>動き</th></tr></thead>
+<tbody>
+<tr><td>文字を打つ</td><td>選んだすべての行に、同じ文字が入ります。幅の無い四角（縦の線）でも打てるので、行の途中にまとめて文字を足せます</td></tr>
+<tr><td><kbd>Delete</kbd></td><td>四角の中だけを消し、右の文字を詰めます</td></tr>
+<tr><td>コピーして貼り付け</td><td>四角の形のまま入ります</td></tr>
+<tr><td>並べ替え</td><td>四角の中の文字を比べて、行を並べ替えます</td></tr>
+</tbody>
+</table>
+</div>
+
+<h2 id="multi">カーソルをいくつも置く（複数カーソル）</h2>
+<p>離れた場所に、同じ文字を一度に打てます。</p>
+<div class="table">
+<table>
+<thead><tr><th>したいこと</th><th>操作</th></tr></thead>
+<tbody>
+<tr><td>好きな場所に足す</td><td><kbd>Ctrl</kbd> を押しながらクリック。もう一度クリックすると外れます</td></tr>
+<tr><td>範囲を選んだカーソルを足す</td><td><kbd>Ctrl</kbd> を押しながらドラッグかダブルクリック</td></tr>
+<tr><td>同じ文字を順に選ぶ</td><td>編集 ▸ 同じ文字を次も選択（<kbd>Shift+Ctrl+W</kbd>）。押すたびに 1 つ増えます</td></tr>
+<tr><td>選んだすべての行の終わりに置く</td><td>編集 ▸ 各行の行末にカーソルを置く（<kbd>Shift+Alt+I</kbd>）</td></tr>
+<tr><td>1 つに戻す</td><td><kbd>Esc</kbd>、または普通にクリック</td></tr>
+</tbody>
+</table>
+</div>
+<ul>
+<li>打つ、消す、動かす、コピー、貼り付けは、すべてのカーソルで動きます。コピーした行の数とカーソルの数が同じときは、1 行ずつ分けて貼り付けます。</li>
+<li>検索や並べ替えなど、ほかの機能を使うと、カーソルは 1 つに戻ります。</li>
+<li>1 回の「元に戻す」で、すべてのカーソルの分が戻ります。</li>
+</ul>
+
+<h2 id="mouse">マウスでできること</h2>
+<div class="table">
+<table>
+<thead><tr><th>操作</th><th>動き</th></tr></thead>
+<tbody>
+<tr><td>ホイール</td><td>上下に動く</td></tr>
+<tr><td><kbd>Shift</kbd> ＋ホイール</td><td>左右に動く</td></tr>
+<tr><td><kbd>Ctrl</kbd> ＋ホイール</td><td>文字を大きく・小さくする</td></tr>
+<tr><td>中ボタン（ホイールを押す）</td><td>マウスを動かした向きに、画面が動き続ける。何か押すと止まる</td></tr>
+<tr><td>URL をダブルクリック</td><td>ブラウザーなどで開く</td></tr>
+<tr><td>右クリック</td><td>メニューを出す</td></tr>
+</tbody>
+</table>
+</div>
+<p>ボタンの割り当ては、<a href="settings-keys.html#mouse">キー割り当て</a>で変えられます。</p>
+</main>
+</body>
+</html>

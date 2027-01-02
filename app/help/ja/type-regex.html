@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>タイプ別設定: 正規表現キーワード - 烈風エディタ ヘルプ</title>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="top">
+<nav>
+<span class="product">烈風エディタ ヘルプ</span>
+<a href="index.html">目次</a>
+<a href="search.html">キーワード検索</a>
+<a href="commands.html">コマンド一覧</a>
+</nav>
+</header>
+<main>
+<h1>タイプ別設定: 正規表現キーワード</h1>
+<p>正規表現に当てはまった文字に色を付けます。日付や、決まった形の番号などを目立たせたいときに使います。「ツール ▸ タイプ別設定...」（<kbd>Ctrl+5</kbd>）の「正規表現キーワード」で開きます。</p>
+<!-- generated:begin -->
+<nav class="toc">
+<p>このページの内容</p>
+<ul>
+<li><a href="#regex">正規表現キーワード</a></li>
+<li><a href="#edit">一覧に足す</a></li>
+<li><a href="#notes">知っておくこと</a></li>
+</ul>
+</nav>
+<h2 id="regex">正規表現キーワード</h2>
+<div class="table">
+<table class="settings">
+<thead><tr><th>項目</th><th>説明</th><th>はじめの値</th><th>設定ファイルのキー</th></tr></thead>
+<tbody>
+<tr><td>正規表現キーワードを使用する</td><td>下の一覧の色分けを使います。切にしても、一覧は残ります。</td><td></td><td></td></tr>
+</tbody>
+</table>
+</div>
+<!-- generated:end -->
+
+<h2 id="edit">一覧に足す</h2>
+<ol>
+<li>「正規表現」の欄に、<code>/パターン/k</code> の形で書きます。</li>
+<li>「色指定」で色を選びます。</li>
+<li>「追加」を押します。直すときは、一覧の行を選び、欄を書き換えて「更新」を押します。</li>
+</ol>
+<div class="table">
+<table>
+<thead><tr><th>書き方</th><th>意味</th></tr></thead>
+<tbody>
+<tr><td><code>/パターン/k</code></td><td>大文字と小文字を区別します</td></tr>
+<tr><td><code>/パターン/ki</code></td><td>大文字と小文字を区別しません</td></tr>
+<tr><td><code>m#パターン#k</code></td><td>パターンの中で <code>/</code> を使うときの書き方です</td></tr>
+</tbody>
+</table>
+</div>
+<p>例: <code>/\d{4}-\d\d-\d\d/k</code> は「2026-04-05」のような日付に、<code>/ERROR|失敗/ki</code> は「ERROR」「error」「失敗」に色を付けます。パターンの書き方は、<a href="regex.html">正規表現の書き方</a>にあります。</p>
+
+<h2 id="notes">知っておくこと</h2>
+<ul>
+<li>同じ場所に 2 つ以上が当てはまるときは、一覧で上にあるものの色になります。「上へ」「下へ」などで順番を変えられます。</li>
+<li>行をまたぐパターンは使えません。</li>
+<li>1 つのタイプに 100 個まで足せます。</li>
+<li>「色指定」で「URL」を選ぶと、当てはまった文字をダブルクリックで開けるようになります。</li>
+<li>色そのものは、<a href="type-color.html#colors">カラー</a>の「正規表現キーワード1」〜「10」で変えます。</li>
+<li>「インポート...」は、一覧をファイルの中身に置き換えます。「エクスポート...」は、一覧をファイルに書きます。</li>
+</ul>
+</main>
+</body>
+</html>

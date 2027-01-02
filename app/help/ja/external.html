@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>外部との連携 - 烈風エディタ ヘルプ</title>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="top">
+<nav>
+<span class="product">烈風エディタ ヘルプ</span>
+<a href="index.html">目次</a>
+<a href="search.html">キーワード検索</a>
+<a href="commands.html">コマンド一覧</a>
+</nav>
+</header>
+<main>
+<h1>外部との連携</h1>
+<p>ほかのソフトやコマンドを動かす、フォルダーの中を見ながらファイルを開く、手元のヘルプや辞書を引く、といった機能を説明します。</p>
+<!-- generated:begin -->
+<nav class="toc">
+<p>このページの内容</p>
+<ul>
+<li><a href="#command">外部コマンドを実行する</a></li>
+<li><a href="#file-tree">ファイルツリー</a></li>
+<li><a href="#terminal">ターミナルで開く</a></li>
+<li><a href="#sqlplus">SQL*Plus</a></li>
+<li><a href="#ext-help">外部ヘルプ</a></li>
+<li><a href="#keyword-help">キーワードヘルプ</a></li>
+<li><a href="#association">エクスプローラーから開けるようにする</a></li>
+</ul>
+</nav>
+<!-- generated:end -->
+
+<h2 id="command">外部コマンドを実行する</h2>
+<p>「ツール ▸ 外部コマンドを実行...」（<kbd>Ctrl+F5</kbd>）で、コマンドを動かし、その結果を受け取ります。プログラムを作るときや、文字を加工するときに使います。</p>
+<ol>
+<li>「コマンド」に、動かすコマンドを書きます。前に使ったものは ▼ から選べます。</li>
+<li>「実行」を押します。動いている間は、<kbd>Esc</kbd> で止められます。</li>
+</ol>
+<div class="table">
+<table>
+<thead><tr><th>項目</th><th>働き</th></tr></thead>
+<tbody>
+<tr><td>出力を受け取る</td><td>コマンドが出した文字を、烈風エディタで受け取ります。切のときは、コマンドの画面が別に開きます</td></tr>
+<tr><td>アウトプットに出す</td><td>「アウトプット」という別のウィンドウに出します。エラーの行をダブルクリックすると、その場所へ移れます</td></tr>
+<tr><td>編集中の文書に入れる</td><td>今の文書のカーソルの位置に入れます。文字を選んでいるときは、選んだ文字と置き換えます</td></tr>
+<tr><td>標準入力に送る</td><td>選んだ文字（選んでいなければ文書の全体）を、コマンドに渡します</td></tr>
+<tr><td>作業フォルダー</td><td>コマンドを動かすフォルダーです。切のときは、今のファイルのあるフォルダーです</td></tr>
+</tbody>
+</table>
+</div>
+<p>コマンドの中の <code>$F</code> は今のファイルのフルパス、<code>$f</code> はファイル名に置き換わります。<code>$</code> の文字を書くときは <code>$$</code> です。ほかの記号は<a href="settings-window.html#title-format">タイトルの書き方</a>と同じです。</p>
+<div class="table">
+<table>
+<thead><tr><th>例</th><th>コマンド</th><th>選ぶもの</th></tr></thead>
+<tbody>
+<tr><td>今のファイルを Python で動かす</td><td><code>python "$F"</code></td><td>出力を受け取る、アウトプットに出す</td></tr>
+<tr><td>選んだ行を並べ替える</td><td><code>sort</code></td><td>出力を受け取る、編集中の文書に入れる、標準入力に送る</td></tr>
+</tbody>
+</table>
+</div>
+<p>結果が文字化けするときは、「出力を受け取る」の横の文字コードを変えてください。コマンドは、保存してある内容のファイルを読みます。先に上書き保存してから動かしてください。</p>
+
+<h2 id="file-tree">ファイルツリー</h2>
+<p>「表示 ▸ ファイルツリー」で、フォルダーの中のファイルをツリー形式で表示します。ファイルをダブルクリックすると開きます。はじめは、今のファイルのあるフォルダーが出ます。</p>
+<p>ファイルツリーの「設定...」で、出すフォルダーやファイルを決められます。</p>
+<div class="table">
+<table>
+<thead><tr><th>種類</th><th>出るもの</th></tr></thead>
+<tbody>
+<tr><td>フォルダーから下</td><td>「パス」のフォルダーと、その下のすべて。「ファイル」に <code>*.c *.h</code> のように書くと、出すファイルを絞れます。パスの <code>.</code> は、今のファイルのあるフォルダーです</td></tr>
+<tr><td>ファイル</td><td>決まった 1 つのファイル。よく使うファイルを並べておけます</td></tr>
+<tr><td>まとめのフォルダー</td><td>ほかの項目をまとめる見出しです。「→」で、項目をこの中に入れます</td></tr>
+</tbody>
+</table>
+</div>
+<ul>
+<li>右の欄に書いてから、「末尾に追加」などで追加します。直すときは、項目を選び、欄を書き換えて「更新」を押します。</li>
+<li>「各フォルダーの設定ファイルを読む」を入にすると、今のファイルのフォルダーから上へ <code>_reppuu_filetree.toml</code> を探して、その中身を出します。仕事ごとに違うツリーを表示したいときに使います。このファイルは「エクスポート...」で作れます。</li>
+<li>ウィンドウの端に貼り付けて、いつも表示しておくこともできます。やり方は<a href="jump.html#outline-dock">アウトライン</a>と同じです。</li>
+</ul>
+
+<h2 id="terminal">ターミナルで開く</h2>
+<p>「ファイル ▸ ターミナルで開く」で、今のファイルのあるフォルダーを、コマンドプロンプトか PowerShell で開きます。「(管理者)」の付いた項目は、管理者として開きます。</p>
+
+<h2 id="sqlplus">SQL*Plus</h2>
+<p>先に SQL*Plus（<code>sqlplus.exe</code>）を起動しておきます。「ツール ▸ SQL*Plus で実行」で、今のファイルの SQL を SQL*Plus で動かします。変更があるときは、先に保存するかを聞きます。「SQL*Plus に切り替え」（<kbd>Shift+F11</kbd>）は、SQL*Plus の画面を前に出します。</p>
+
+<h2 id="ext-help">外部ヘルプ</h2>
+<p>プログラミング言語などのヘルプのファイルを決めておくと、カーソルの位置の語をそのヘルプで引けます。</p>
+<div class="table">
+<table>
+<thead><tr><th>項目</th><th>キー</th><th>使えるファイル</th></tr></thead>
+<tbody>
+<tr><td>ヘルプ ▸ 外部 HTML ヘルプ</td><td><kbd>F1</kbd></td><td><code>.chm</code>・<code>.col</code></td></tr>
+<tr><td>ヘルプ ▸ 外部ヘルプ</td><td><kbd>Ctrl+F1</kbd></td><td>上のものと <code>.hlp</code>。<code>.hlp</code> は開くだけで、語は引きません</td></tr>
+</tbody>
+</table>
+</div>
+<p>ファイルは、<a href="settings-assist.html#ext-help">共通設定の「支援」</a>か、ファイルの種類ごとなら<a href="type-support.html#ext-help">タイプ別設定の「支援」</a>で決めます。決めていないときに選ぶと、設定の画面を開くかを聞きます。</p>
+
+<h2 id="keyword-help">キーワードヘルプ</h2>
+<p>自分で作った辞書から、選んだ語の説明を、本文のそばの小さな枠に出します。</p>
+<ol>
+<li>辞書を作ります。1 行に 1 つ、「語」と「説明」を、前後に空白を付けた <code>///</code> で区切って書きます。</li>
+<li><a href="type-keyword_help.html">タイプ別設定の「キーワードヘルプ」</a>で「キーワードヘルプを使う」を入にして、辞書を足します。</li>
+<li>本文で語を選ぶと、説明が出ます。「表示 ▸ キーワードヘルプを自動で表示」を入にすると、カーソルを語の上に置くだけで出ます。</li>
+</ol>
+<pre>; 社内の用語
+見積,見積書 /// 金額を先に知らせる書類。\n有効期限は 30 日
+納期 /// 品物を届ける日</pre>
+<ul>
+<li>1 行目は、辞書の説明として一覧に出ます。</li>
+<li><code>,</code> で区切ると、いくつもの語に同じ説明を付けられます。</li>
+<li>説明の中の <code>\n</code> は改行になります。</li>
+<li>先頭が <code>;</code> の行は、説明の行として読み飛ばします。</li>
+</ul>
+
+<h2 id="association">エクスプローラーから開けるようにする</h2>
+<p>「ツール ▸ タイプ別設定一覧...」（<kbd>Ctrl+4</kbd>）で、ファイルの種類を選んで決めます。</p>
+<div class="table">
+<table>
+<thead><tr><th>項目</th><th>働き</th></tr></thead>
+<tbody>
+<tr><td>右クリックメニューに追加</td><td>エクスプローラーでファイルを右クリックしたメニューに、烈風エディタで開く項目を足します</td></tr>
+<tr><td>既定のアプリの候補に登録</td><td>Windows の「プログラムから開く」に、烈風エディタを出します</td></tr>
+<tr><td>既定のアプリの設定を開く...</td><td>Windows の設定の画面を開きます。ダブルクリックで烈風エディタが開くようにするときは、上の「既定のアプリの候補に登録」を入にしてから、この画面で烈風エディタを選びます</td></tr>
+</tbody>
+</table>
+</div>
+<p>烈風エディタの実行ファイルを別のフォルダーに動かしたときは、チェックを付け直してください。</p>
+<p class="note">Microsoft Store から入れたときは、上の 2 つのチェックは使えません。よく使う種類のファイルは、はじめから「プログラムから開く」に烈風エディタが出ます。</p>
+</main>
+</body>
+</html>

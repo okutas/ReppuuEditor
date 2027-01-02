@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Troubleshooting - Reppuu Editor Help</title>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="top">
+<nav>
+<span class="product">Reppuu Editor Help</span>
+<a href="index.html">Contents</a>
+<a href="search.html">Search</a>
+<a href="commands.html">Command List</a>
+</nav>
+</header>
+<main>
+<h1>Troubleshooting</h1>
+<p>Common problems and how to solve them.</p>
+<!-- generated:begin -->
+<nav class="toc">
+<p>On this page</p>
+<ul>
+<li><a href="#open">Opening and reading</a></li>
+<li><a href="#edit">Writing and saving</a></li>
+<li><a href="#search">Finding</a></li>
+<li><a href="#keys">Keys and the screen</a></li>
+<li><a href="#reset">Go back to the default settings</a></li>
+</ul>
+</nav>
+<!-- generated:end -->
+
+<h2 id="open">Opening and reading</h2>
+<h3 id="garbled">The text is garbled</h3>
+<p>The encoding is wrong. Choose another one, such as SJIS or UTF-8, from <b>File ▸ Reopen</b>. For details, see <a href="encoding.html#garbled">Encodings and line endings</a>.</p>
+<h3 id="black-dots">There are strange marks between the characters</h3>
+<p>These marks show where there are tabs, full-width spaces, and line breaks. They are not written in the file. For how to hide them, see <a href="view.html#marks">View</a>.</p>
+<h3 id="long-line">Long lines run off the screen, or are broken partway</h3>
+<p>Choose how to wrap lines from <b>View ▸ Wrap</b>. The usual way is set on the <a href="type-screen.html">Screen page of File type settings</a>.</p>
+<h3 id="columns">Columns do not line up</h3>
+<p>The width of characters such as "○" and "α" may not match the font. Try changing <b>Ambiguous-width characters</b> on the <a href="settings-window.html#font">Window page of Common settings</a>.</p>
+
+<h2 id="edit">Writing and saving</h2>
+<h3 id="cannot-type">I cannot type</h3>
+<ul>
+<li>If the title bar shows "(View mode)", choose <b>Edit ▸ View mode</b> to turn it off.</li>
+<li>If the title bar shows "(Read only)", the file is read-only or in use by another program. There is a setting that prevents editing in this case on the <a href="settings-file.html">Files page of Common settings</a> (<b>Disable editing when write protection is detected</b>).</li>
+<li>If the status bar shows a message such as "Loading", wait until it finishes.</li>
+</ul>
+<h3 id="overwrite">The characters after the cursor disappear when I type</h3>
+<p>You are in overwrite mode. Press <kbd>Insert</kbd> to go back to insert mode.</p>
+<h3 id="cannot-save">I cannot save</h3>
+<p>You cannot save to a read-only file or to a folder you do not have permission to write to. Save somewhere else with <b>File ▸ Save as...</b>. Your text is not lost even if saving fails.</p>
+<h3 id="locked">Another program cannot change the file</h3>
+<p>While a file is open in Reppuu Editor, other programs are prevented from overwriting it. Close the file, or set <a href="settings-file.html#lock">Locking mode</a> to <b>Don't lock</b>.</p>
+<h3 id="lost">The program ended before I saved</h3>
+<p>When you start the program again, you are asked whether to recover the unsaved documents. Choose <b>Yes</b>. For details, see <a href="files.html#recovery">Files</a>.</p>
+
+<h2 id="search">Finding</h2>
+<h3 id="not-found">Text that should be there is not found</h3>
+<ul>
+<li>Check <b>Match Whole Word</b>, <b>Case Sensitive</b>, and <b>Regex</b> in the find panel.</li>
+<li>The text above the cursor is not searched. Turn on <b>Re-start search from beginning(end)</b> to search the whole document.</li>
+<li>In Grep, also check <b>Filters</b> and <b>Encoding</b>.</li>
+</ul>
+
+<h2 id="keys">Keys and the screen</h2>
+<h3 id="key-dead">A key does not work</h3>
+<ul>
+<li>Another program may already be using the same key. Check programs such as screen recorders, or assign a different key in <a href="settings-keys.html">Key bindings</a>.</li>
+<li>Keys work differently when you are viewing a CSV file as a table.</li>
+</ul>
+<h3 id="no-bar">The toolbar or status bar has disappeared</h3>
+<p>Choose it again from the <b>View</b> menu. <kbd>Ctrl+1</kbd> shows or hides the toolbar, and <kbd>Ctrl+3</kbd> the status bar.</p>
+<h3 id="f1">This help does not open when I press F1</h3>
+<p>In the text, <kbd>F1</kbd> is the key for looking up <a href="external.html#ext-help">External HTML help</a>. Open this help with <b>Help ▸ Help contents</b> (<kbd>Alt+F1</kbd>).</p>
+
+<h2 id="reset">Go back to the default settings</h2>
+<div class="table">
+<table>
+<thead><tr><th>What to reset</th><th>Do this</th></tr></thead>
+<tbody>
+<tr><td>Key bindings</td><td><b>Reset all to defaults</b> on the Key bindings page of Common settings</td></tr>
+<tr><td>Menus and toolbar</td><td><b>Reset to default</b> on the Main menu, Custom menus, and Toolbar pages of Common settings</td></tr>
+<tr><td>Settings for a type of file</td><td>Select it in <b>Tools ▸ File type list...</b> and click <b>Reset</b></td></tr>
+<tr><td>Everything</td><td>See below</td></tr>
+</tbody>
+</table>
+</div>
+<ol>
+<li>Click <b>Settings folder &gt;&gt;</b> at the bottom left of Common settings and choose <b>Open</b>.</li>
+<li>Exit Reppuu Editor.</li>
+<li>In the folder that opened, rename <code>settings.toml</code> to something like <code>settings-old.toml</code>. To reset the file type settings too, do the same with <code>types.toml</code>.</li>
+<li>Start Reppuu Editor. It now has the default settings. If you need the previous settings, change the names back.</li>
+</ol>
+<p class="note">If you keep <code>settings.toml</code> in the same folder as the Reppuu Editor program file to <a href="settings.html#portable">carry your settings with you</a>, delete the contents of the file instead of renaming it. If you rename it, the settings will be kept in a different place.</p>
+</main>
+</body>
+</html>
